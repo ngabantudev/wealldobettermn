@@ -2,22 +2,22 @@
   "schemaVersion": 1,
   "client": "minneapolis",
   "jurisdiction": "Minneapolis City Council",
-  "generatedAt": "2026-11-27T20:56:59.363Z",
+  "generatedAt": "2026-11-28T19:47:11.260Z",
   "status": "ingested",
-  "note": "100 meeting(s) and 146 agenda item(s) ingested for 2026-11-13–2027-02-25.",
+  "note": "100 meeting(s) and 146 agenda item(s) ingested for 2026-11-14–2027-02-26.",
   "provenance": {
     "primarySourceUrl": "https://lims.minneapolismn.gov/",
     "sourceAgency": "City of Minneapolis, Office of the City Clerk",
     "documentType": "LIMS API v1 — meetingCalendar/FileItemSearch",
     "documentId": null,
     "issuedDate": null,
-    "fetchedAt": "2026-11-27T20:56:59.363Z",
+    "fetchedAt": "2026-11-28T19:47:11.260Z",
     "licence": "Public records served via the City of Minneapolis LIMS API; no separate machine-reuse licence published as of this writing.",
     "contentHash": null
   },
   "window": {
-    "startIso": "2026-11-13",
-    "endIso": "2027-02-25"
+    "startIso": "2026-11-14",
+    "endIso": "2027-02-26"
   },
   "meetings": [
     {
@@ -7720,17 +7720,11 @@
     }
   ],
   "diff": {
-    "addedIds": [
-      "lims-minneapolis-meeting-city-council-2027-02-25T09:30:00"
-    ],
-    "removedIds": [
-      "lims-minneapolis-meeting-city-council-2026-11-12T09:30:00",
-      "lims-minneapolis-meeting-minneapolis-advisory-committee-on-housing-2026-11-12T15:00:00",
-      "lims-minneapolis-meeting-heritage-preservation-commission-2026-11-12T15:00:00"
-    ],
+    "addedIds": [],
+    "removedIds": [],
     "changed": []
   },
-  "previousGeneratedAt": "2026-11-26T21:14:15.253Z",
+  "previousGeneratedAt": "2026-11-27T20:56:59.363Z",
   "knownGaps": [
     "Consent-agenda flagging not implemented — LIMS has no field structurally equivalent to Legistar's EventItemConsent; every agenda item ships isConsent: false rather than a guess."
   ]
