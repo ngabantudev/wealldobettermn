@@ -1,34 +1,6 @@
 {
-  "generatedAt": "2026-11-29T20:11:48.357Z",
+  "generatedAt": "2026-12-01T01:32:28.706Z",
   "meetingsThisWeek": [
-    {
-      "client": "hennepinmn",
-      "jurisdiction": "Hennepin County Board",
-      "bodyName": "HHS Quality, Safety, Audit and Compliance Committee",
-      "date": "2026-11-30",
-      "time": "13:00",
-      "location": "Government Ctr Conf Rm A2324",
-      "sourceUrl": "https://hennepinmn.legistar.com/MeetingDetail.aspx?LEGID=1514&GID=953&G=BA9AD5D7-E82F-425B-B72E-ABFEC8B35879",
-      "agendaUrl": "https://hennepinmn.legistar1.com/hennepinmn/meetings/2026/11/1514_A_HHS_Quality%2C_Safety%2C_Audit_and_Compliance_Committee_26-11-30_COMMITTEE_AGENDA.pdf",
-      "isCancelled": false,
-      "members": [
-        {
-          "id": 544,
-          "name": "Kevin Anderson",
-          "type": "Commissioner"
-        },
-        {
-          "id": 508,
-          "name": "Irene Fernando",
-          "type": "Commissioner"
-        },
-        {
-          "id": 490,
-          "name": "Debbie Goettel",
-          "type": "Commissioner"
-        }
-      ]
-    },
     {
       "client": "hennepinmn",
       "jurisdiction": "Hennepin County Board",
@@ -121,6 +93,54 @@
         {
           "id": 544,
           "name": "Kevin Anderson",
+          "type": "Commissioner"
+        }
+      ]
+    },
+    {
+      "client": "hennepinmn",
+      "jurisdiction": "Hennepin County Board",
+      "bodyName": "Board of Hennepin County Commissioners",
+      "date": "2026-12-01",
+      "time": "18:00",
+      "location": "Government Center - County Board Chambers",
+      "sourceUrl": "https://hennepinmn.legistar.com/MeetingDetail.aspx?LEGID=1515&GID=953&G=BA9AD5D7-E82F-425B-B72E-ABFEC8B35879",
+      "agendaUrl": "https://hennepinmn.legistar1.com/hennepinmn/meetings/2026/12/1515_A_Board_of_Hennepin_County_Commissioners_26-12-01_BOARD_AGENDA.pdf",
+      "isCancelled": false,
+      "members": [
+        {
+          "id": 508,
+          "name": "Irene Fernando",
+          "type": "Commissioner"
+        },
+        {
+          "id": 573,
+          "name": "Marion Greene",
+          "type": "Commissioner"
+        },
+        {
+          "id": 454,
+          "name": "Angela Conley",
+          "type": "Commissioner"
+        },
+        {
+          "id": 517,
+          "name": "Jeff Lunde",
+          "type": "Commissioner"
+        },
+        {
+          "id": 698,
+          "name": "Heather Edelson",
+          "type": "Commissioner"
+        },
+        {
+          "id": 544,
+          "name": "Kevin Anderson",
+          "type": "Commissioner"
+        },
+        {
+          "id": 490,
+          "name": "Debbie Goettel",
           "type": "Commissioner"
         }
       ]

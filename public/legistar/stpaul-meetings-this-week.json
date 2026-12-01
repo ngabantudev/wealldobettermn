@@ -1,25 +1,42 @@
 {
-  "generatedAt": "2026-11-29T20:10:51.143Z",
+  "generatedAt": "2026-12-01T01:31:16.382Z",
   "meetingsThisWeek": [
     {
       "client": "stpaul",
       "jurisdiction": "St. Paul City Council",
-      "bodyName": "City Council",
-      "date": "2026-11-30",
-      "time": "18:00",
-      "location": "Council Chambers - 3rd Floor",
-      "sourceUrl": "https://stpaul.legistar.com/MeetingDetail.aspx?LEGID=7837&GID=125&G=EDAB5C5F-1041-4DF4-A894-59E957785E36",
-      "agendaUrl": "https://legistar1.granicus.com/StPaul/meetings/2026/11/7837_A_City_Council_26-11-30_ADA_Meeting_Agenda.pdf",
+      "bodyName": "Legislative Hearings",
+      "date": "2026-12-01",
+      "time": "13:30",
+      "location": "Room 330 City Hall & Court House/Remote",
+      "sourceUrl": "https://stpaul.legistar.com/MeetingDetail.aspx?LEGID=7839&GID=125&G=EDAB5C5F-1041-4DF4-A894-59E957785E36",
+      "agendaUrl": "https://legistar1.granicus.com/StPaul/meetings/2026/12/7839_A_Legislative_Hearings_26-12-01_ADA_Meeting_Agenda.pdf",
+      "isCancelled": false,
+      "members": []
+    },
+    {
+      "client": "stpaul",
+      "jurisdiction": "St. Paul City Council",
+      "bodyName": "Public Safety Committee",
+      "date": "2026-12-02",
+      "time": "10:00",
+      "location": "Council Chambers, City Hall",
+      "sourceUrl": "https://stpaul.legistar.com/MeetingDetail.aspx?LEGID=7842&GID=125&G=EDAB5C5F-1041-4DF4-A894-59E957785E36",
+      "agendaUrl": "https://legistar1.granicus.com/StPaul/meetings/2026/12/7842_A_Public_Safety_Committee_26-12-02_ADA_Meeting_Agenda.pdf",
       "isCancelled": false,
       "members": [
+        {
+          "id": 7038,
+          "name": "Anika Bowie",
+          "type": "Councilmember"
+        },
         {
           "id": 6692,
           "name": "Rebecca Noecker",
           "type": "Councilmember"
         },
         {
-          "id": 6859,
-          "name": "Nelsie Yang",
+          "id": 7039,
+          "name": "Saura Jost",
           "type": "Councilmember"
         },
         {
@@ -28,13 +45,8 @@
           "type": "Councilmember"
         },
         {
-          "id": 7038,
-          "name": "Anika Bowie",
-          "type": "Councilmember"
-        },
-        {
-          "id": 7039,
-          "name": "Saura Jost",
+          "id": 6859,
+          "name": "Nelsie Yang",
           "type": "Councilmember"
         },
         {
@@ -48,18 +60,6 @@
           "type": "Councilmember"
         }
       ]
-    },
-    {
-      "client": "stpaul",
-      "jurisdiction": "St. Paul City Council",
-      "bodyName": "Legislative Hearings",
-      "date": "2026-12-01",
-      "time": "13:30",
-      "location": "Room 330 City Hall & Court House/Remote",
-      "sourceUrl": "https://stpaul.legistar.com/MeetingDetail.aspx?LEGID=7839&GID=125&G=EDAB5C5F-1041-4DF4-A894-59E957785E36",
-      "agendaUrl": "https://legistar1.granicus.com/StPaul/meetings/2026/12/7839_A_Legislative_Hearings_26-12-01_ADA_Meeting_Agenda.pdf",
-      "isCancelled": false,
-      "members": []
     },
     {
       "client": "stpaul",

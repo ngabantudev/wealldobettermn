@@ -2,22 +2,22 @@
   "schemaVersion": 1,
   "client": "stpaul",
   "jurisdiction": "St. Paul City Council",
-  "generatedAt": "2026-11-29T20:10:51.137Z",
+  "generatedAt": "2026-12-01T01:31:16.380Z",
   "status": "ingested",
-  "note": "17 meeting(s) (17/17 event(s) in window) and 218 agenda item(s) ingested for 2026-11-15–2027-02-27.",
+  "note": "18 meeting(s) (18/18 event(s) in window) and 226 agenda item(s) ingested for 2026-11-17–2027-03-01.",
   "provenance": {
     "primarySourceUrl": "https://webapi.legistar.com/v1/stpaul/events",
     "sourceAgency": "St. Paul City Council",
     "documentType": "Legistar Web API — Events/EventItems",
     "documentId": null,
     "issuedDate": null,
-    "fetchedAt": "2026-11-29T20:10:51.137Z",
+    "fetchedAt": "2026-12-01T01:31:16.380Z",
     "licence": "Public records served via Legistar InSite; no separate machine-reuse licence published by the host jurisdiction as of this writing.",
-    "contentHash": "ad6cae2e0212097fd1b0c335f8535b33fa4989eaab8b06662ed6e427a5bee961"
+    "contentHash": "b787ded7f7a8c2660ee72705a72cff6540a0abdf87c6a65141b3f61e8c31c735"
   },
   "window": {
-    "startIso": "2026-11-15",
-    "endIso": "2027-02-27"
+    "startIso": "2026-11-17",
+    "endIso": "2027-03-01"
   },
   "meetings": [
     {
@@ -477,10 +477,10 @@
       "location": "Council Chambers - 3rd Floor",
       "agendaStatus": "Final",
       "agendaUrl": "https://legistar1.granicus.com/StPaul/meetings/2026/11/7837_A_City_Council_26-11-30_ADA_Meeting_Agenda.pdf",
-      "minutesUrl": null,
+      "minutesUrl": "https://legistar1.granicus.com/StPaul/meetings/2026/11/7837_M_City_Council_26-11-30_Meeting_Minutes_-_Action_Only.pdf",
       "videoStatus": "Public",
       "sourceUrl": "https://stpaul.legistar.com/MeetingDetail.aspx?LEGID=7837&GID=125&G=EDAB5C5F-1041-4DF4-A894-59E957785E36",
-      "lastModifiedUtc": "2026-11-25T22:21:19.833",
+      "lastModifiedUtc": "2026-12-01T01:26:22.16",
       "members": [
         {
           "id": 6692,
@@ -684,6 +684,57 @@
           "id": 7108,
           "name": "Molly Coleman",
           "type": "Commissioner"
+        }
+      ]
+    },
+    {
+      "id": "legistar-stpaul-meeting-7842",
+      "body_id": "legistar-stpaul-body-247",
+      "bodyName": "Public Safety Committee",
+      "date": "2026-12-02",
+      "time": "10:00",
+      "location": "Council Chambers, City Hall",
+      "agendaStatus": "Final",
+      "agendaUrl": "https://legistar1.granicus.com/StPaul/meetings/2026/12/7842_A_Public_Safety_Committee_26-12-02_ADA_Meeting_Agenda.pdf",
+      "minutesUrl": null,
+      "videoStatus": "Public",
+      "sourceUrl": "https://stpaul.legistar.com/MeetingDetail.aspx?LEGID=7842&GID=125&G=EDAB5C5F-1041-4DF4-A894-59E957785E36",
+      "lastModifiedUtc": "2026-11-30T13:45:11.033",
+      "members": [
+        {
+          "id": 7038,
+          "name": "Anika Bowie",
+          "type": "Councilmember"
+        },
+        {
+          "id": 6692,
+          "name": "Rebecca Noecker",
+          "type": "Councilmember"
+        },
+        {
+          "id": 7039,
+          "name": "Saura Jost",
+          "type": "Councilmember"
+        },
+        {
+          "id": 6785,
+          "name": "HwaJeong Kim",
+          "type": "Councilmember"
+        },
+        {
+          "id": 6859,
+          "name": "Nelsie Yang",
+          "type": "Councilmember"
+        },
+        {
+          "id": 7040,
+          "name": "Cheniqua Johnson",
+          "type": "Councilmember"
+        },
+        {
+          "id": 7108,
+          "name": "Molly Coleman",
+          "type": "Councilmember"
         }
       ]
     }
@@ -2068,6 +2119,19 @@
       "matterType": null
     },
     {
+      "id": "legistar-stpaul-eventitem-219065",
+      "meeting_id": "legistar-stpaul-meeting-7831",
+      "sequence": 3,
+      "agendaNumber": "1",
+      "title": "Ratifying the Appealed Special Tax Assessment for property at 1271 UNIVERSITY AVENUE WEST. (File No. J2602R, Assessment No. 268607)",
+      "isConsent": false,
+      "actionName": "Referred",
+      "passedFlagName": null,
+      "matterFile": "RLH TA 26-231",
+      "matterId": 52984,
+      "matterType": "Resolution LH Tax Assessment Appeal"
+    },
+    {
       "id": "legistar-stpaul-eventitem-219081",
       "meeting_id": "legistar-stpaul-meeting-7831",
       "sequence": 1,
@@ -2118,6 +2182,19 @@
       "matterFile": null,
       "matterId": null,
       "matterType": null
+    },
+    {
+      "id": "legistar-stpaul-eventitem-219087",
+      "meeting_id": "legistar-stpaul-meeting-7831",
+      "sequence": 9,
+      "agendaNumber": "4",
+      "title": "Appeal of Daniel J. Vetter to a Summary Abatement Order at 364 SIDNEY STREET EAST.",
+      "isConsent": false,
+      "actionName": "Referred",
+      "passedFlagName": null,
+      "matterFile": "RLH SAO 26-116",
+      "matterId": 53319,
+      "matterType": "Resolution LH Summary Abatement Order"
     },
     {
       "id": "legistar-stpaul-eventitem-219092",
@@ -2490,8 +2567,8 @@
       "agendaNumber": "1",
       "title": "Final Hearing on the proposed 2027 Budget and Tax Levy, aka Truth in Taxation hearing.",
       "isConsent": false,
-      "actionName": null,
-      "passedFlagName": null,
+      "actionName": "Received and Filed",
+      "passedFlagName": "Pass",
       "matterFile": "PH 26-18",
       "matterId": 53401,
       "matterType": "Public Hearing-Misc."
@@ -2624,19 +2701,6 @@
       "passedFlagName": null,
       "matterFile": "RLH VO 26-48",
       "matterId": 53164,
-      "matterType": "Resolution LH Vacate Order"
-    },
-    {
-      "id": "legistar-stpaul-eventitem-219257",
-      "meeting_id": "legistar-stpaul-meeting-7839",
-      "sequence": 4,
-      "agendaNumber": "2",
-      "title": "Appeal of Adam Kado to a Fire Certificate of Occupancy Revocation and Order to Vacate at 1609 SAINT ANTHONY AVENUE.",
-      "isConsent": false,
-      "actionName": null,
-      "passedFlagName": null,
-      "matterFile": "RLH VO 26-49",
-      "matterId": 53255,
       "matterType": "Resolution LH Vacate Order"
     },
     {
@@ -3522,15 +3586,115 @@
       "matterFile": null,
       "matterId": null,
       "matterType": null
+    },
+    {
+      "id": "legistar-stpaul-eventitem-219346",
+      "meeting_id": "legistar-stpaul-meeting-7842",
+      "sequence": 1,
+      "agendaNumber": null,
+      "title": "Roll Call",
+      "isConsent": false,
+      "actionName": null,
+      "passedFlagName": null,
+      "matterFile": null,
+      "matterId": null,
+      "matterType": null
+    },
+    {
+      "id": "legistar-stpaul-eventitem-219347",
+      "meeting_id": "legistar-stpaul-meeting-7842",
+      "sequence": 2,
+      "agendaNumber": null,
+      "title": "Approval of Minutes",
+      "isConsent": false,
+      "actionName": null,
+      "passedFlagName": null,
+      "matterFile": null,
+      "matterId": null,
+      "matterType": null
+    },
+    {
+      "id": "legistar-stpaul-eventitem-219349",
+      "meeting_id": "legistar-stpaul-meeting-7842",
+      "sequence": 4,
+      "agendaNumber": null,
+      "title": "Discussion",
+      "isConsent": false,
+      "actionName": null,
+      "passedFlagName": null,
+      "matterFile": null,
+      "matterId": null,
+      "matterType": null
+    },
+    {
+      "id": "legistar-stpaul-eventitem-219358",
+      "meeting_id": "legistar-stpaul-meeting-7842",
+      "sequence": 5,
+      "agendaNumber": null,
+      "title": "PCIARC - A renewed, independent audit of Saint Paul’s oversight system that centers community voices",
+      "isConsent": false,
+      "actionName": null,
+      "passedFlagName": null,
+      "matterFile": "SR 26-274",
+      "matterId": 53432,
+      "matterType": "Staff Report"
+    },
+    {
+      "id": "legistar-stpaul-eventitem-219360",
+      "meeting_id": "legistar-stpaul-meeting-7842",
+      "sequence": 7,
+      "agendaNumber": null,
+      "title": "Adjournment",
+      "isConsent": false,
+      "actionName": null,
+      "passedFlagName": null,
+      "matterFile": null,
+      "matterId": null,
+      "matterType": null
+    },
+    {
+      "id": "legistar-stpaul-eventitem-219363",
+      "meeting_id": "legistar-stpaul-meeting-7842",
+      "sequence": 3,
+      "agendaNumber": null,
+      "title": "Chicago's Office of Police Accountability (COPA) - Virtual presentation",
+      "isConsent": false,
+      "actionName": null,
+      "passedFlagName": null,
+      "matterFile": "SR 26-275",
+      "matterId": 53433,
+      "matterType": "Staff Report"
+    },
+    {
+      "id": "legistar-stpaul-eventitem-219364",
+      "meeting_id": "legistar-stpaul-meeting-7842",
+      "sequence": 6,
+      "agendaNumber": null,
+      "title": "Discussion",
+      "isConsent": false,
+      "actionName": null,
+      "passedFlagName": null,
+      "matterFile": null,
+      "matterId": null,
+      "matterType": null
     }
   ],
   "diff": {
-    "addedIds": [],
+    "addedIds": [
+      "legistar-stpaul-meeting-7842"
+    ],
     "removedIds": [],
-    "changed": []
+    "changed": [
+      {
+        "id": "legistar-stpaul-meeting-7837",
+        "field": "minutesUrl",
+        "from": null,
+        "to": "https://legistar1.granicus.com/StPaul/meetings/2026/11/7837_M_City_Council_26-11-30_Meeting_Minutes_-_Action_Only.pdf"
+      }
+    ]
   },
-  "previousGeneratedAt": "2026-11-28T19:45:58.208Z",
+  "previousGeneratedAt": "2026-11-29T20:10:51.137Z",
   "knownGaps": [
-    "Consent-agenda flagging uses Legistar's own EventItemConsent field only (34 of 218 agenda item(s) in this window flagged). \"No discussion\" / \"no public comment\" are NOT flagged — this API exposes no comparably reliable field for either, and AGENTS.md §3.3 rules out inferring one from absence."
+    "Consent-agenda flagging uses Legistar's own EventItemConsent field only (34 of 226 agenda item(s) in this window flagged). \"No discussion\" / \"no public comment\" are NOT flagged — this API exposes no comparably reliable field for either, and AGENTS.md §3.3 rules out inferring one from absence."
   ]
 }
