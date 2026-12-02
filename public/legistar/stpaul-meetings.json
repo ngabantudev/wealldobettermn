@@ -2,22 +2,22 @@
   "schemaVersion": 1,
   "client": "stpaul",
   "jurisdiction": "St. Paul City Council",
-  "generatedAt": "2026-12-01T01:31:16.380Z",
+  "generatedAt": "2026-12-02T10:29:05.932Z",
   "status": "ingested",
-  "note": "18 meeting(s) (18/18 event(s) in window) and 226 agenda item(s) ingested for 2026-11-17–2027-03-01.",
+  "note": "16 meeting(s) (16/16 event(s) in window) and 208 agenda item(s) ingested for 2026-11-18–2027-03-02.",
   "provenance": {
     "primarySourceUrl": "https://webapi.legistar.com/v1/stpaul/events",
     "sourceAgency": "St. Paul City Council",
     "documentType": "Legistar Web API — Events/EventItems",
     "documentId": null,
     "issuedDate": null,
-    "fetchedAt": "2026-12-01T01:31:16.380Z",
+    "fetchedAt": "2026-12-02T10:29:05.932Z",
     "licence": "Public records served via Legistar InSite; no separate machine-reuse licence published by the host jurisdiction as of this writing.",
-    "contentHash": "b787ded7f7a8c2660ee72705a72cff6540a0abdf87c6a65141b3f61e8c31c735"
+    "contentHash": "5de4dd3e1188604ce661b74d30401376553ec60acd23274b31b28247f35b3891"
   },
   "window": {
-    "startIso": "2026-11-17",
-    "endIso": "2027-03-01"
+    "startIso": "2026-11-18",
+    "endIso": "2027-03-02"
   },
   "meetings": [
     {
@@ -67,37 +67,6 @@
         {
           "id": 6785,
           "name": "HwaJeong Kim",
-          "type": "Councilmember"
-        }
-      ]
-    },
-    {
-      "id": "legistar-stpaul-meeting-7826",
-      "body_id": "legistar-stpaul-body-236",
-      "bodyName": "Audit Committee",
-      "date": "2026-11-17",
-      "time": "16:00",
-      "location": "City Hall, 3rd Floor",
-      "agendaStatus": "Final",
-      "agendaUrl": "https://legistar1.granicus.com/StPaul/meetings/2026/11/7826_A_Audit_Committee_26-11-17_ADA_Meeting_Agenda.pdf",
-      "minutesUrl": "https://legistar1.granicus.com/StPaul/meetings/2026/11/7826_M_Audit_Committee_26-11-17_Meeting_Minutes.pdf",
-      "videoStatus": "Public",
-      "sourceUrl": "https://stpaul.legistar.com/MeetingDetail.aspx?LEGID=7826&GID=125&G=EDAB5C5F-1041-4DF4-A894-59E957785E36",
-      "lastModifiedUtc": "2026-11-18T16:37:34.567",
-      "members": [
-        {
-          "id": 6692,
-          "name": "Rebecca Noecker",
-          "type": "Chair"
-        },
-        {
-          "id": 7108,
-          "name": "Molly Coleman",
-          "type": "Councilmember"
-        },
-        {
-          "id": 7040,
-          "name": "Cheniqua Johnson",
           "type": "Councilmember"
         }
       ]
@@ -307,21 +276,6 @@
       ]
     },
     {
-      "id": "legistar-stpaul-meeting-7831",
-      "body_id": "legistar-stpaul-body-195",
-      "bodyName": "Legislative Hearings",
-      "date": "2026-11-17",
-      "time": "10:00",
-      "location": "Room 330 City Hall & Court House/Remote",
-      "agendaStatus": "Final-revised",
-      "agendaUrl": "https://legistar1.granicus.com/StPaul/meetings/2026/11/7831_A_Legislative_Hearings_26-11-17_ADA_Meeting_Agenda.pdf",
-      "minutesUrl": "https://legistar1.granicus.com/StPaul/meetings/2026/11/7831_M_Legislative_Hearings_26-11-17_Minutes_-_Final.pdf",
-      "videoStatus": "Public",
-      "sourceUrl": "https://stpaul.legistar.com/MeetingDetail.aspx?LEGID=7831&GID=125&G=EDAB5C5F-1041-4DF4-A894-59E957785E36",
-      "lastModifiedUtc": "2026-11-24T14:33:34.16",
-      "members": []
-    },
-    {
       "id": "legistar-stpaul-meeting-7832",
       "body_id": "legistar-stpaul-body-237",
       "bodyName": "Rent Stabilization Appeal Hearings",
@@ -480,7 +434,7 @@
       "minutesUrl": "https://legistar1.granicus.com/StPaul/meetings/2026/11/7837_M_City_Council_26-11-30_Meeting_Minutes_-_Action_Only.pdf",
       "videoStatus": "Public",
       "sourceUrl": "https://stpaul.legistar.com/MeetingDetail.aspx?LEGID=7837&GID=125&G=EDAB5C5F-1041-4DF4-A894-59E957785E36",
-      "lastModifiedUtc": "2026-12-01T01:26:22.16",
+      "lastModifiedUtc": "2026-12-01T15:40:54.433",
       "members": [
         {
           "id": 6692,
@@ -531,7 +485,7 @@
       "minutesUrl": null,
       "videoStatus": "Public",
       "sourceUrl": "https://stpaul.legistar.com/MeetingDetail.aspx?LEGID=7838&GID=125&G=EDAB5C5F-1041-4DF4-A894-59E957785E36",
-      "lastModifiedUtc": "2026-11-24T23:11:04.78",
+      "lastModifiedUtc": "2026-12-01T19:47:45.137",
       "members": [
         {
           "id": 6692,
@@ -582,7 +536,7 @@
       "minutesUrl": null,
       "videoStatus": "Public",
       "sourceUrl": "https://stpaul.legistar.com/MeetingDetail.aspx?LEGID=7839&GID=125&G=EDAB5C5F-1041-4DF4-A894-59E957785E36",
-      "lastModifiedUtc": "2026-11-24T20:43:27.927",
+      "lastModifiedUtc": "2026-12-01T18:59:30.737",
       "members": []
     },
     {
@@ -597,7 +551,7 @@
       "minutesUrl": null,
       "videoStatus": "Public",
       "sourceUrl": "https://stpaul.legistar.com/MeetingDetail.aspx?LEGID=7840&GID=125&G=EDAB5C5F-1041-4DF4-A894-59E957785E36",
-      "lastModifiedUtc": "2026-11-25T19:53:35.57",
+      "lastModifiedUtc": "2026-12-01T19:53:54.75",
       "members": [
         {
           "id": 6692,
@@ -699,7 +653,7 @@
       "minutesUrl": null,
       "videoStatus": "Public",
       "sourceUrl": "https://stpaul.legistar.com/MeetingDetail.aspx?LEGID=7842&GID=125&G=EDAB5C5F-1041-4DF4-A894-59E957785E36",
-      "lastModifiedUtc": "2026-11-30T13:45:11.033",
+      "lastModifiedUtc": "2026-12-01T20:26:10.74",
       "members": [
         {
           "id": 7038,
@@ -783,97 +737,6 @@
       "id": "legistar-stpaul-eventitem-218905",
       "meeting_id": "legistar-stpaul-meeting-7825",
       "sequence": 4,
-      "agendaNumber": null,
-      "title": "Adjournment",
-      "isConsent": false,
-      "actionName": null,
-      "passedFlagName": null,
-      "matterFile": null,
-      "matterId": null,
-      "matterType": null
-    },
-    {
-      "id": "legistar-stpaul-eventitem-218907",
-      "meeting_id": "legistar-stpaul-meeting-7826",
-      "sequence": 1,
-      "agendaNumber": null,
-      "title": "Roll Call",
-      "isConsent": false,
-      "actionName": null,
-      "passedFlagName": null,
-      "matterFile": null,
-      "matterId": null,
-      "matterType": null
-    },
-    {
-      "id": "legistar-stpaul-eventitem-218921",
-      "meeting_id": "legistar-stpaul-meeting-7826",
-      "sequence": 2,
-      "agendaNumber": null,
-      "title": "1) Wilder Research Introduction of New Consultant Lead and Study Update - Business Licensing Operations (Presenter: Dr. Alissa Jones and Audrey Mutanhaurwa, Wilder Research)",
-      "isConsent": false,
-      "actionName": "Received and Filed",
-      "passedFlagName": null,
-      "matterFile": "SR 26-261",
-      "matterId": 53335,
-      "matterType": "Staff Report"
-    },
-    {
-      "id": "legistar-stpaul-eventitem-218922",
-      "meeting_id": "legistar-stpaul-meeting-7826",
-      "sequence": 3,
-      "agendaNumber": null,
-      "title": "2) Capstone Paper Update (Presenter: Community Advisor Noah McVay)",
-      "isConsent": false,
-      "actionName": "Received and Filed",
-      "passedFlagName": null,
-      "matterFile": "SR 26-262",
-      "matterId": 53336,
-      "matterType": "Staff Report"
-    },
-    {
-      "id": "legistar-stpaul-eventitem-218923",
-      "meeting_id": "legistar-stpaul-meeting-7826",
-      "sequence": 4,
-      "agendaNumber": null,
-      "title": "3) Community Engagement Update (Presenter: Community Advisor Noah McVay)",
-      "isConsent": false,
-      "actionName": "Received and Filed",
-      "passedFlagName": null,
-      "matterFile": "SR 26-263",
-      "matterId": 53337,
-      "matterType": "Staff Report"
-    },
-    {
-      "id": "legistar-stpaul-eventitem-218924",
-      "meeting_id": "legistar-stpaul-meeting-7826",
-      "sequence": 5,
-      "agendaNumber": null,
-      "title": "4) 2027 Audit Committee Calendar",
-      "isConsent": false,
-      "actionName": "Received and Filed",
-      "passedFlagName": null,
-      "matterFile": "SR 26-264",
-      "matterId": 53338,
-      "matterType": "Staff Report"
-    },
-    {
-      "id": "legistar-stpaul-eventitem-218925",
-      "meeting_id": "legistar-stpaul-meeting-7826",
-      "sequence": 6,
-      "agendaNumber": null,
-      "title": "Next Meeting Date",
-      "isConsent": false,
-      "actionName": null,
-      "passedFlagName": null,
-      "matterFile": null,
-      "matterId": null,
-      "matterType": null
-    },
-    {
-      "id": "legistar-stpaul-eventitem-218926",
-      "meeting_id": "legistar-stpaul-meeting-7826",
-      "sequence": 7,
       "agendaNumber": null,
       "title": "Adjournment",
       "isConsent": false,
@@ -2119,162 +1982,6 @@
       "matterType": null
     },
     {
-      "id": "legistar-stpaul-eventitem-219065",
-      "meeting_id": "legistar-stpaul-meeting-7831",
-      "sequence": 3,
-      "agendaNumber": "1",
-      "title": "Ratifying the Appealed Special Tax Assessment for property at 1271 UNIVERSITY AVENUE WEST. (File No. J2602R, Assessment No. 268607)",
-      "isConsent": false,
-      "actionName": "Referred",
-      "passedFlagName": null,
-      "matterFile": "RLH TA 26-231",
-      "matterId": 52984,
-      "matterType": "Resolution LH Tax Assessment Appeal"
-    },
-    {
-      "id": "legistar-stpaul-eventitem-219081",
-      "meeting_id": "legistar-stpaul-meeting-7831",
-      "sequence": 1,
-      "agendaNumber": null,
-      "title": "10:00 a.m. Hearings",
-      "isConsent": false,
-      "actionName": null,
-      "passedFlagName": null,
-      "matterFile": null,
-      "matterId": null,
-      "matterType": null
-    },
-    {
-      "id": "legistar-stpaul-eventitem-219083",
-      "meeting_id": "legistar-stpaul-meeting-7831",
-      "sequence": 2,
-      "agendaNumber": null,
-      "title": "Special Tax Assessments",
-      "isConsent": false,
-      "actionName": null,
-      "passedFlagName": null,
-      "matterFile": null,
-      "matterId": null,
-      "matterType": null
-    },
-    {
-      "id": "legistar-stpaul-eventitem-219084",
-      "meeting_id": "legistar-stpaul-meeting-7831",
-      "sequence": 4,
-      "agendaNumber": null,
-      "title": "11:00 a.m. Hearings",
-      "isConsent": false,
-      "actionName": null,
-      "passedFlagName": null,
-      "matterFile": null,
-      "matterId": null,
-      "matterType": null
-    },
-    {
-      "id": "legistar-stpaul-eventitem-219085",
-      "meeting_id": "legistar-stpaul-meeting-7831",
-      "sequence": 7,
-      "agendaNumber": null,
-      "title": "Summary & Vehicle Abatement Orders",
-      "isConsent": false,
-      "actionName": null,
-      "passedFlagName": null,
-      "matterFile": null,
-      "matterId": null,
-      "matterType": null
-    },
-    {
-      "id": "legistar-stpaul-eventitem-219087",
-      "meeting_id": "legistar-stpaul-meeting-7831",
-      "sequence": 9,
-      "agendaNumber": "4",
-      "title": "Appeal of Daniel J. Vetter to a Summary Abatement Order at 364 SIDNEY STREET EAST.",
-      "isConsent": false,
-      "actionName": "Referred",
-      "passedFlagName": null,
-      "matterFile": "RLH SAO 26-116",
-      "matterId": 53319,
-      "matterType": "Resolution LH Summary Abatement Order"
-    },
-    {
-      "id": "legistar-stpaul-eventitem-219092",
-      "meeting_id": "legistar-stpaul-meeting-7831",
-      "sequence": 10,
-      "agendaNumber": null,
-      "title": "1:30 p.m. Hearings",
-      "isConsent": false,
-      "actionName": null,
-      "passedFlagName": null,
-      "matterFile": null,
-      "matterId": null,
-      "matterType": null
-    },
-    {
-      "id": "legistar-stpaul-eventitem-219093",
-      "meeting_id": "legistar-stpaul-meeting-7831",
-      "sequence": 11,
-      "agendaNumber": null,
-      "title": "Orders To Vacate - Fire Certificate of Occupancy",
-      "isConsent": false,
-      "actionName": null,
-      "passedFlagName": null,
-      "matterFile": null,
-      "matterId": null,
-      "matterType": null
-    },
-    {
-      "id": "legistar-stpaul-eventitem-219095",
-      "meeting_id": "legistar-stpaul-meeting-7831",
-      "sequence": 12,
-      "agendaNumber": "5",
-      "title": "Appeal of Ashray Gupta to a Fire Inspection Correction Notice, including Revocation and Order to Vacate at 251 MARIA AVENUE.",
-      "isConsent": false,
-      "actionName": "Laid Over",
-      "passedFlagName": null,
-      "matterFile": "RLH VO 26-48",
-      "matterId": 53164,
-      "matterType": "Resolution LH Vacate Order"
-    },
-    {
-      "id": "legistar-stpaul-eventitem-219096",
-      "meeting_id": "legistar-stpaul-meeting-7831",
-      "sequence": 13,
-      "agendaNumber": null,
-      "title": "2:00 p.m. Hearings",
-      "isConsent": false,
-      "actionName": null,
-      "passedFlagName": null,
-      "matterFile": null,
-      "matterId": null,
-      "matterType": null
-    },
-    {
-      "id": "legistar-stpaul-eventitem-219097",
-      "meeting_id": "legistar-stpaul-meeting-7831",
-      "sequence": 14,
-      "agendaNumber": null,
-      "title": "Fire Certificates of Occupancy",
-      "isConsent": false,
-      "actionName": null,
-      "passedFlagName": null,
-      "matterFile": null,
-      "matterId": null,
-      "matterType": null
-    },
-    {
-      "id": "legistar-stpaul-eventitem-219105",
-      "meeting_id": "legistar-stpaul-meeting-7831",
-      "sequence": 5,
-      "agendaNumber": null,
-      "title": "Orders to Vacate Code Enforcement",
-      "isConsent": false,
-      "actionName": null,
-      "passedFlagName": null,
-      "matterFile": null,
-      "matterId": null,
-      "matterType": null
-    },
-    {
       "id": "legistar-stpaul-eventitem-219107",
       "meeting_id": "legistar-stpaul-meeting-7832",
       "sequence": 1,
@@ -2312,6 +2019,19 @@
       "matterFile": null,
       "matterId": null,
       "matterType": null
+    },
+    {
+      "id": "legistar-stpaul-eventitem-219134",
+      "meeting_id": "legistar-stpaul-meeting-7833",
+      "sequence": 4,
+      "agendaNumber": "2",
+      "title": "Ratifying the Appealed Special Tax Assessment for property at 927 DESOTO STREET. (File No. CG26Q2B4, Assessment No. 260164)",
+      "isConsent": false,
+      "actionName": "Referred",
+      "passedFlagName": null,
+      "matterFile": "RLH TA 26-277",
+      "matterId": 53359,
+      "matterType": "Resolution LH Tax Assessment Appeal"
     },
     {
       "id": "legistar-stpaul-eventitem-219136",
@@ -2839,7 +2559,7 @@
       "sequence": 7,
       "agendaNumber": "4",
       "title": "Approving the City’s cost of providing Securing and/or Emergency Boarding services during September 2026, and setting date of Legislative Hearing for December 22, 2026 and City Council public hearing for February 17, 2027 to consider and levy the assessments against individual properties. (File No. J2700B, Assessment No. 278100)",
-      "isConsent": false,
+      "isConsent": true,
       "actionName": null,
       "passedFlagName": null,
       "matterFile": "RES 26-1866",
@@ -2852,7 +2572,7 @@
       "sequence": 8,
       "agendaNumber": "5",
       "title": "Approving the Mayor's appointment of Nhia Vang and Rabya Hassen to the Cultural STAR Board.",
-      "isConsent": false,
+      "isConsent": true,
       "actionName": null,
       "passedFlagName": null,
       "matterFile": "RES 26-1911",
@@ -2865,7 +2585,7 @@
       "sequence": 9,
       "agendaNumber": "6",
       "title": "Authorizing the Office of Neighborhood Safety to apply for the Office of Juvenile Justice and Delinquency Prevention FY2026 Strategies to Support Children Exposed to Violence from Department of Justice to support staffing costs for the Project PEACE violence intervention and prevention programming.",
-      "isConsent": false,
+      "isConsent": true,
       "actionName": null,
       "passedFlagName": null,
       "matterFile": "RES 26-1915",
@@ -2891,7 +2611,7 @@
       "sequence": 11,
       "agendaNumber": "8",
       "title": "Authorizing the Department of Parks and Recreation to apply for funds of up to $18,000 from the Capital Region Watershed District’s Partner Grants program for the Parks Ambassadors program.",
-      "isConsent": false,
+      "isConsent": true,
       "actionName": null,
       "passedFlagName": null,
       "matterFile": "RES 26-1920",
@@ -2904,7 +2624,7 @@
       "sequence": 12,
       "agendaNumber": "9",
       "title": "Authorizing the Fire Department to accept the donation of time and materials valued at $15,209.39 for the Fire Department fire burn prop from 24Restore.",
-      "isConsent": false,
+      "isConsent": true,
       "actionName": null,
       "passedFlagName": null,
       "matterFile": "RES 26-1927",
@@ -2917,7 +2637,7 @@
       "sequence": 13,
       "agendaNumber": "10",
       "title": "Approving the application for change of ownership to the Liquor On Sale, Liquor On Sale - Sunday, Liquor Outdoor Service Area (Patio), Entertainment (B), and Gambling Location licenses (License ID #DSIBLLIQ-004031-2026) now held by VandaliaRandB LLC d/b/a Vandal for the premises located at 550 Vandalia St., Unit #140.",
-      "isConsent": false,
+      "isConsent": true,
       "actionName": null,
       "passedFlagName": null,
       "matterFile": "RES 26-1931",
@@ -2930,7 +2650,7 @@
       "sequence": 14,
       "agendaNumber": "11",
       "title": "Approving the application for change of ownership to the Liquor On Sale, Liquor On Sale - Sunday, and Liquor Outdoor Service Area (Patio) licenses (License ID #DSIBLLIQ-004795-2026) now held by Yummy Sushi LLC d/b/a Sakana Sushi & Asian Bistro for the premises located at 740 Cleveland Ave. S.",
-      "isConsent": false,
+      "isConsent": true,
       "actionName": null,
       "passedFlagName": null,
       "matterFile": "RES 26-1932",
@@ -2943,7 +2663,7 @@
       "sequence": 15,
       "agendaNumber": "12",
       "title": "Authorizing the Fire Department to accept the donation of a pool table and delivery services valued at $1,400 for Fire Station 8 from Karen Vance.",
-      "isConsent": false,
+      "isConsent": true,
       "actionName": null,
       "passedFlagName": null,
       "matterFile": "RES 26-1933",
@@ -2956,7 +2676,7 @@
       "sequence": 16,
       "agendaNumber": "13",
       "title": "Approving the City’s cost of providing Collection of Vacant Building Registration fees billed during January 2026, and setting date of Legislative Hearing for December 29, 2026 and City Council public hearing for February 24, 2027 to consider and levy the assessments against individual properties. (File No. VB2701, Assessment No. 278801)",
-      "isConsent": false,
+      "isConsent": true,
       "actionName": null,
       "passedFlagName": null,
       "matterFile": "RES 26-1936",
@@ -2982,7 +2702,7 @@
       "sequence": 17,
       "agendaNumber": "14",
       "title": "Accepting a 2027 Crime Victim Services 12-Month Grant from the Minnesota Department of Public Safety, Office of Justice Programs (OJP), in the amount of $153,744 for the City Attorney’s Office to provide crime victim services during the 12-month period of January 1, 2027, to December 31, 2027; and authorizing execution of a grant agreement.",
-      "isConsent": false,
+      "isConsent": true,
       "actionName": null,
       "passedFlagName": null,
       "matterFile": "RES 26-1944",
@@ -2995,7 +2715,7 @@
       "sequence": 18,
       "agendaNumber": "15",
       "title": "Approving and Authorizing the Non-Use of a Project Labor Agreement on a Project at 428 Minnesota Street.",
-      "isConsent": false,
+      "isConsent": true,
       "actionName": null,
       "passedFlagName": null,
       "matterFile": "RES 26-1947",
@@ -3008,7 +2728,7 @@
       "sequence": 19,
       "agendaNumber": "16",
       "title": "Authorizing Public Works to apply to the Minnesota Pollution Control Agency (MPCA) for the Minnesota Climate Smart Food Systems (CSFS) Statewide Organics Management Programs grant to support business outreach and compliance assistance for Saint Paul’s to-go packaging ordinance.",
-      "isConsent": false,
+      "isConsent": true,
       "actionName": null,
       "passedFlagName": null,
       "matterFile": "RES 26-1954",
@@ -3021,7 +2741,7 @@
       "sequence": 20,
       "agendaNumber": "17",
       "title": "Approving the Legislative Hearing Officer's recommendation for the application submitted by Finest Pour LLC (License ID# DSIBLLIQ- 002420-2026), d/b/a Finest Pour, for Liquor On Sale, Liquor On Sale - Sunday, Liquor On Sale 2AM Closing, and Entertainment (B) licenses, located at 356 Sibley Street.",
-      "isConsent": false,
+      "isConsent": true,
       "actionName": null,
       "passedFlagName": null,
       "matterFile": "RES 26-1957",
@@ -3034,7 +2754,7 @@
       "sequence": 21,
       "agendaNumber": "18",
       "title": "Approving the agreement for transfer of Saint Paul Police employee, Michael DeTomaso, to the Ramsey County Attorney's Office (January 1, 2027 - December 31, 2027).",
-      "isConsent": false,
+      "isConsent": true,
       "actionName": null,
       "passedFlagName": null,
       "matterFile": "RES 26-1959",
@@ -3112,7 +2832,7 @@
       "sequence": 22,
       "agendaNumber": "19",
       "title": "Approving the Collective Bargaining Agreement (January 1, 2026 - December 31, 2028) and Memorandum of Agreement between the City of Saint Paul and the International Association of Fire Fighters Local 21 - Fire Supervisors Unit.",
-      "isConsent": false,
+      "isConsent": true,
       "actionName": null,
       "passedFlagName": null,
       "matterFile": "RES 26-1615",
@@ -3680,21 +3400,15 @@
     }
   ],
   "diff": {
-    "addedIds": [
-      "legistar-stpaul-meeting-7842"
+    "addedIds": [],
+    "removedIds": [
+      "legistar-stpaul-meeting-7826",
+      "legistar-stpaul-meeting-7831"
     ],
-    "removedIds": [],
-    "changed": [
-      {
-        "id": "legistar-stpaul-meeting-7837",
-        "field": "minutesUrl",
-        "from": null,
-        "to": "https://legistar1.granicus.com/StPaul/meetings/2026/11/7837_M_City_Council_26-11-30_Meeting_Minutes_-_Action_Only.pdf"
-      }
-    ]
+    "changed": []
   },
-  "previousGeneratedAt": "2026-11-29T20:10:51.137Z",
+  "previousGeneratedAt": "2026-12-01T01:31:16.380Z",
   "knownGaps": [
-    "Consent-agenda flagging uses Legistar's own EventItemConsent field only (34 of 226 agenda item(s) in this window flagged). \"No discussion\" / \"no public comment\" are NOT flagged — this API exposes no comparably reliable field for either, and AGENTS.md §3.3 rules out inferring one from absence."
+    "Consent-agenda flagging uses Legistar's own EventItemConsent field only (49 of 208 agenda item(s) in this window flagged). \"No discussion\" / \"no public comment\" are NOT flagged — this API exposes no comparably reliable field for either, and AGENTS.md §3.3 rules out inferring one from absence."
   ]
 }

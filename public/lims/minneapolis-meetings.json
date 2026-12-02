@@ -2,244 +2,24 @@
   "schemaVersion": 1,
   "client": "minneapolis",
   "jurisdiction": "Minneapolis City Council",
-  "generatedAt": "2026-12-01T01:32:37.197Z",
+  "generatedAt": "2026-12-02T10:30:39.923Z",
   "status": "ingested",
-  "note": "99 meeting(s) and 104 agenda item(s) ingested for 2026-11-17–2027-03-01.",
+  "note": "97 meeting(s) and 62 agenda item(s) ingested for 2026-11-18–2027-03-02.",
   "provenance": {
     "primarySourceUrl": "https://lims.minneapolismn.gov/",
     "sourceAgency": "City of Minneapolis, Office of the City Clerk",
     "documentType": "LIMS API v1 — meetingCalendar/FileItemSearch",
     "documentId": null,
     "issuedDate": null,
-    "fetchedAt": "2026-12-01T01:32:37.197Z",
+    "fetchedAt": "2026-12-02T10:30:39.923Z",
     "licence": "Public records served via the City of Minneapolis LIMS API; no separate machine-reuse licence published as of this writing.",
     "contentHash": null
   },
   "window": {
-    "startIso": "2026-11-17",
-    "endIso": "2027-03-01"
+    "startIso": "2026-11-18",
+    "endIso": "2027-03-02"
   },
   "meetings": [
-    {
-      "id": "lims-minneapolis-meeting-minneapolis-workforce-development-board-2026-11-17T08:00:00",
-      "body_id": "lims-minneapolis-body-minneapolis-workforce-development-board",
-      "bodyName": "Minneapolis Workforce Development Board",
-      "date": "2026-11-17",
-      "time": "08:00",
-      "location": null,
-      "agendaStatus": null,
-      "agendaUrl": "https://lims.minneapolismn.gov/Agenda/MWDB/16360",
-      "minutesUrl": null,
-      "videoStatus": null,
-      "sourceUrl": "https://lims.minneapolismn.gov/Agenda/MWDB/16360",
-      "lastModifiedUtc": null,
-      "members": [
-        {
-          "id": 6872,
-          "name": "Rosemary Ugboajah",
-          "type": "ABC Member"
-        },
-        {
-          "id": 6873,
-          "name": "Ryan Berreth",
-          "type": "ABC Member"
-        },
-        {
-          "id": 6874,
-          "name": "Rich Melzer",
-          "type": "ABC Member"
-        },
-        {
-          "id": 6875,
-          "name": "Jonathan Jankowski",
-          "type": "ABC Member"
-        },
-        {
-          "id": 6882,
-          "name": "Douglas Flateau",
-          "type": "ABC Member"
-        },
-        {
-          "id": 6883,
-          "name": "Hilary Marden-Resnik",
-          "type": "ABC Member"
-        },
-        {
-          "id": 6884,
-          "name": "Ken McCraley",
-          "type": "ABC Member"
-        },
-        {
-          "id": 6914,
-          "name": "Clarence Hightower",
-          "type": "ABC Member"
-        },
-        {
-          "id": 6915,
-          "name": "Leona Martin",
-          "type": "ABC Member"
-        }
-      ]
-    },
-    {
-      "id": "lims-minneapolis-meeting-business-housing-zoning-committee-2026-11-17T13:30:00",
-      "body_id": "lims-minneapolis-body-business-housing-zoning-committee",
-      "bodyName": "Business, Housing & Zoning Committee",
-      "date": "2026-11-17",
-      "time": "13:30",
-      "location": null,
-      "agendaStatus": null,
-      "agendaUrl": "https://lims.minneapolismn.gov/Agenda/BHZ/16346",
-      "minutesUrl": "https://lims.minneapolismn.gov/api/v1/downloads/CommitteeReport/5091/BHZ_11172026_Committee_Report.pdf",
-      "videoStatus": null,
-      "sourceUrl": "https://lims.minneapolismn.gov/Agenda/BHZ/16346",
-      "lastModifiedUtc": null,
-      "members": [
-        {
-          "id": 5269,
-          "name": "Jamal Osman",
-          "type": "Chair"
-        },
-        {
-          "id": 5697,
-          "name": "Aisha Chughtai",
-          "type": "Council Member"
-        },
-        {
-          "id": 5698,
-          "name": "Jason Chavez",
-          "type": "Council Member"
-        },
-        {
-          "id": 5700,
-          "name": "Michael Rainville",
-          "type": "Council Member"
-        },
-        {
-          "id": 5776,
-          "name": "Aurin Chowdhury",
-          "type": "Vice-Chair"
-        },
-        {
-          "id": 7961,
-          "name": "Pearll Warren",
-          "type": "Council Member"
-        },
-        {
-          "id": 7963,
-          "name": "Elizabeth Shaffer",
-          "type": "Council Member"
-        }
-      ]
-    },
-    {
-      "id": "lims-minneapolis-meeting-ethical-practices-board-2026-11-17T15:00:00",
-      "body_id": "lims-minneapolis-body-ethical-practices-board",
-      "bodyName": "Ethical Practices Board",
-      "date": "2026-11-17",
-      "time": "15:00",
-      "location": null,
-      "agendaStatus": null,
-      "agendaUrl": "https://lims.minneapolismn.gov/Board/MarkedAgenda/EPB/16357",
-      "minutesUrl": "https://lims.minneapolismn.gov/api/v1/downloads/CommitteeReport/5095/EPB_20261117_minutes.pdf",
-      "videoStatus": null,
-      "sourceUrl": "https://lims.minneapolismn.gov/Board/MarkedAgenda/EPB/16357",
-      "lastModifiedUtc": null,
-      "members": [
-        {
-          "id": 6632,
-          "name": "Mark Wagner",
-          "type": "ABC Member"
-        },
-        {
-          "id": 7005,
-          "name": "Daniel Le",
-          "type": "ABC Member"
-        }
-      ]
-    },
-    {
-      "id": "lims-minneapolis-meeting-bicycle-advisory-committee-2026-11-17T16:00:00",
-      "body_id": "lims-minneapolis-body-bicycle-advisory-committee",
-      "bodyName": "Bicycle Advisory Committee",
-      "date": "2026-11-17",
-      "time": "16:00",
-      "location": null,
-      "agendaStatus": null,
-      "agendaUrl": "https://lims.minneapolismn.gov/Board/MarkedAgenda/BAC/16355",
-      "minutesUrl": "https://lims.minneapolismn.gov/api/v1/downloads/CommitteeReport/5087/Minutes_2026_11_17_BAC.pdf",
-      "videoStatus": null,
-      "sourceUrl": "https://lims.minneapolismn.gov/Board/MarkedAgenda/BAC/16355",
-      "lastModifiedUtc": null,
-      "members": [
-        {
-          "id": 6824,
-          "name": "Tyler Pederson",
-          "type": "ABC Member"
-        },
-        {
-          "id": 6830,
-          "name": "Tony Hunt",
-          "type": "ABC Member"
-        },
-        {
-          "id": 6843,
-          "name": "Jed Hanson",
-          "type": "ABC Member"
-        },
-        {
-          "id": 6935,
-          "name": "Catherine Windyk",
-          "type": "ABC Member"
-        }
-      ]
-    },
-    {
-      "id": "lims-minneapolis-meeting-heritage-preservation-commission-2026-11-17T16:30:00",
-      "body_id": "lims-minneapolis-body-heritage-preservation-commission",
-      "bodyName": "Heritage Preservation Commission",
-      "date": "2026-11-17",
-      "time": "16:30",
-      "location": null,
-      "agendaStatus": null,
-      "agendaUrl": "https://lims.minneapolismn.gov/Board/MarkedAgenda/HPC/16353",
-      "minutesUrl": "https://lims.minneapolismn.gov/api/v1/downloads/CommitteeReport/5093/HPC_20261117_minutes.pdf",
-      "videoStatus": null,
-      "sourceUrl": "https://lims.minneapolismn.gov/Board/MarkedAgenda/HPC/16353",
-      "lastModifiedUtc": null,
-      "members": [
-        {
-          "id": 6674,
-          "name": "Toshihiko Karato",
-          "type": "ABC Member"
-        },
-        {
-          "id": 6972,
-          "name": "Lindsey Wallace",
-          "type": "ABC Member"
-        },
-        {
-          "id": 6976,
-          "name": "Amy Thomas",
-          "type": "ABC Member"
-        },
-        {
-          "id": 6983,
-          "name": "Namdi Alexander",
-          "type": "ABC Member"
-        },
-        {
-          "id": 7017,
-          "name": "Mariel Rodriguez",
-          "type": "ABC Member"
-        },
-        {
-          "id": 7018,
-          "name": "Paul Mellblom",
-          "type": "ABC Member"
-        }
-      ]
-    },
     {
       "id": "lims-minneapolis-meeting-public-health-safety-equity-2026-11-18T13:30:00",
       "body_id": "lims-minneapolis-body-public-health-safety-equity",
@@ -1110,10 +890,10 @@
       "time": "09:30",
       "location": null,
       "agendaStatus": null,
-      "agendaUrl": "https://lims.minneapolismn.gov/Agenda/Council/",
+      "agendaUrl": "https://lims.minneapolismn.gov/Agenda/Council/16391",
       "minutesUrl": null,
       "videoStatus": null,
-      "sourceUrl": "https://lims.minneapolismn.gov/Agenda/Council/",
+      "sourceUrl": "https://lims.minneapolismn.gov/Agenda/Council/16391",
       "lastModifiedUtc": null,
       "members": [
         {
@@ -5187,6 +4967,134 @@
           "type": "ABC Member"
         }
       ]
+    },
+    {
+      "id": "lims-minneapolis-meeting-business-housing-zoning-committee-2027-03-02T13:30:00",
+      "body_id": "lims-minneapolis-body-business-housing-zoning-committee",
+      "bodyName": "Business, Housing & Zoning Committee",
+      "date": "2027-03-02",
+      "time": "13:30",
+      "location": null,
+      "agendaStatus": null,
+      "agendaUrl": "https://lims.minneapolismn.gov/Agenda/BHZ/",
+      "minutesUrl": null,
+      "videoStatus": null,
+      "sourceUrl": "https://lims.minneapolismn.gov/Agenda/BHZ/",
+      "lastModifiedUtc": null,
+      "members": [
+        {
+          "id": 5269,
+          "name": "Jamal Osman",
+          "type": "Chair"
+        },
+        {
+          "id": 5697,
+          "name": "Aisha Chughtai",
+          "type": "Council Member"
+        },
+        {
+          "id": 5698,
+          "name": "Jason Chavez",
+          "type": "Council Member"
+        },
+        {
+          "id": 5700,
+          "name": "Michael Rainville",
+          "type": "Council Member"
+        },
+        {
+          "id": 5776,
+          "name": "Aurin Chowdhury",
+          "type": "Vice-Chair"
+        },
+        {
+          "id": 7961,
+          "name": "Pearll Warren",
+          "type": "Council Member"
+        },
+        {
+          "id": 7963,
+          "name": "Elizabeth Shaffer",
+          "type": "Council Member"
+        }
+      ]
+    },
+    {
+      "id": "lims-minneapolis-meeting-bicycle-advisory-committee-2027-03-02T16:00:00",
+      "body_id": "lims-minneapolis-body-bicycle-advisory-committee",
+      "bodyName": "Bicycle Advisory Committee",
+      "date": "2027-03-02",
+      "time": "16:00",
+      "location": null,
+      "agendaStatus": null,
+      "agendaUrl": "https://lims.minneapolismn.gov/Agenda/BAC/",
+      "minutesUrl": null,
+      "videoStatus": null,
+      "sourceUrl": "https://lims.minneapolismn.gov/Agenda/BAC/",
+      "lastModifiedUtc": null,
+      "members": [
+        {
+          "id": 6824,
+          "name": "Tyler Pederson",
+          "type": "ABC Member"
+        },
+        {
+          "id": 6830,
+          "name": "Tony Hunt",
+          "type": "ABC Member"
+        },
+        {
+          "id": 6843,
+          "name": "Jed Hanson",
+          "type": "ABC Member"
+        },
+        {
+          "id": 6935,
+          "name": "Catherine Windyk",
+          "type": "ABC Member"
+        }
+      ]
+    },
+    {
+      "id": "lims-minneapolis-meeting-heritage-preservation-commission-2027-03-02T16:30:00",
+      "body_id": "lims-minneapolis-body-heritage-preservation-commission",
+      "bodyName": "Heritage Preservation Commission",
+      "date": "2027-03-02",
+      "time": "16:30",
+      "location": null,
+      "agendaStatus": null,
+      "agendaUrl": "https://lims.minneapolismn.gov/Agenda/HPC/",
+      "minutesUrl": null,
+      "videoStatus": null,
+      "sourceUrl": "https://lims.minneapolismn.gov/Agenda/HPC/",
+      "lastModifiedUtc": null,
+      "members": [
+        {
+          "id": 6972,
+          "name": "Lindsey Wallace",
+          "type": "ABC Member"
+        },
+        {
+          "id": 6976,
+          "name": "Amy Thomas",
+          "type": "ABC Member"
+        },
+        {
+          "id": 6983,
+          "name": "Namdi Alexander",
+          "type": "ABC Member"
+        },
+        {
+          "id": 7017,
+          "name": "Mariel Rodriguez",
+          "type": "ABC Member"
+        },
+        {
+          "id": 7018,
+          "name": "Paul Mellblom",
+          "type": "ABC Member"
+        }
+      ]
     }
   ],
   "agendaItems": [
@@ -5295,27 +5203,12 @@
       "agendaNumber": null,
       "title": "Receiving and filingthe results of the first phase of the Minneapolis 2050 engagement activities, adraft vision statement, and goals for the plan.",
       "isConsent": false,
-      "actionName": "Scheduled",
-      "passedFlagName": "Failed",
+      "actionName": "Received and filed",
+      "passedFlagName": "Passed",
       "matterFile": "2026-00670",
       "matterId": null,
       "matterType": "Receive & File",
       "fileUrl": "https://lims.minneapolismn.gov/File/2026-00670",
-      "votes": []
-    },
-    {
-      "id": "lims-minneapolis-fileitem-2074-3",
-      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2026-11-17T13:30:00",
-      "sequence": null,
-      "agendaNumber": null,
-      "title": "Passage of Ordinanceamending Title 13 of the Minneapolis Code of Ordinances relating to Licenses and Business Regulations, adding a new Chapter 270 establishing licensing requirements relating to bail fugitive recovery, commonly referred to as bounty hunters.",
-      "isConsent": false,
-      "actionName": "Public hearing set for   12/8/2026",
-      "passedFlagName": "Passed",
-      "matterFile": "2026-00798",
-      "matterId": null,
-      "matterType": "Ordinance",
-      "fileUrl": "https://lims.minneapolismn.gov/File/2026-00798",
       "votes": []
     },
     {
@@ -5340,27 +5233,12 @@
       "agendaNumber": null,
       "title": "Receiving and filing a report on the status of ordinances, enterprise policies, and directives considered in theCity Council's 2026 Term through November12, 2026.",
       "isConsent": false,
-      "actionName": "Scheduled",
-      "passedFlagName": "Failed",
+      "actionName": "Received and filed",
+      "passedFlagName": "Passed",
       "matterFile": "2026-00814",
       "matterId": null,
       "matterType": "Receive & File",
       "fileUrl": "https://lims.minneapolismn.gov/File/2026-00814",
-      "votes": []
-    },
-    {
-      "id": "lims-minneapolis-fileitem-2224-0",
-      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2026-11-17T13:30:00",
-      "sequence": null,
-      "agendaNumber": null,
-      "title": "Receivingand filinga report from Legislative Research & Oversight (LRO)on problem rental properties.",
-      "isConsent": false,
-      "actionName": "Received and filed",
-      "passedFlagName": "Passed",
-      "matterFile": "2026-00878",
-      "matterId": null,
-      "matterType": "Receive & File",
-      "fileUrl": "https://lims.minneapolismn.gov/File/2026-00878",
       "votes": []
     },
     {
@@ -5376,36 +5254,6 @@
       "matterId": null,
       "matterType": "Receive & File",
       "fileUrl": "https://lims.minneapolismn.gov/File/2026-00972",
-      "votes": []
-    },
-    {
-      "id": "lims-minneapolis-fileitem-2419-3",
-      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2026-11-17T13:30:00",
-      "sequence": null,
-      "agendaNumber": null,
-      "title": "Passage of Ordinance amending Title 20 of the Minneapolis Code of Ordinances relating to Zoning Code, updating development standards for dwellings with one to three units:\n\n\n\tChapter 535 Overlay Districts\n\tChapter 540 Built Form Overlay Districts\n\tChapter 545 Use Regulations\n\tChapter 550 Development Standards\n\tChapter 565 Definitions",
-      "isConsent": false,
-      "actionName": "Approved as amended",
-      "passedFlagName": "Passed",
-      "matterFile": "2026-01012",
-      "matterId": null,
-      "matterType": "Ordinance",
-      "fileUrl": "https://lims.minneapolismn.gov/File/2026-01012",
-      "votes": []
-    },
-    {
-      "id": "lims-minneapolis-fileitem-2420-3",
-      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2026-11-17T13:30:00",
-      "sequence": null,
-      "agendaNumber": null,
-      "title": "Passage of Ordinance amending Title 22, Chapter 598 of the Minneapolis Code of Ordinances relating to Land Subdivision: Land Subdivision Regulations, updating subdivision standards for dwellings with one to three units in conjunction with related changes to the Zoning Code.",
-      "isConsent": false,
-      "actionName": "Approved",
-      "passedFlagName": "Passed",
-      "matterFile": "2026-01012",
-      "matterId": null,
-      "matterType": "Ordinance",
-      "fileUrl": "https://lims.minneapolismn.gov/File/2026-01012",
       "votes": []
     },
     {
@@ -5466,21 +5314,6 @@
       "matterId": null,
       "matterType": "Ordinance",
       "fileUrl": "https://lims.minneapolismn.gov/File/2026-01175",
-      "votes": []
-    },
-    {
-      "id": "lims-minneapolis-fileitem-2902-3",
-      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2026-11-17T13:30:00",
-      "sequence": null,
-      "agendaNumber": null,
-      "title": "Passage of Ordinanceamending Title 13 of the Minneapolis Code of Ordinances relating to Licenses and Business Regulations, deleting or amending various seldom-issued license types and categories to streamline the regulatory process and align with current market needs and practices:\n\n\n\tChapter 264 Outdoor Pay Telephones\n\tChapter 267 Amusements\n\tChapter 285 Dancing Schools\n\tChapter 293 Going Out of Business Sales\n\tChapter 311 Motor Scooter Leasing\n\tChapter 331 Sidewalk Flower Cart Vendors\n\tChapter 335 Street Photographers",
-      "isConsent": false,
-      "actionName": "Approved",
-      "passedFlagName": "Passed",
-      "matterFile": "2026-01204",
-      "matterId": null,
-      "matterType": "Ordinance",
-      "fileUrl": "https://lims.minneapolismn.gov/File/2026-01204",
       "votes": []
     },
     {
@@ -5558,13 +5391,66 @@
       "agendaNumber": null,
       "title": "Approving the 2027Legislative Agenda and Policy Positions.",
       "isConsent": false,
-      "actionName": "Scheduled",
-      "passedFlagName": "Failed",
+      "actionName": "Approved as amended",
+      "passedFlagName": "Passed",
       "matterFile": "2026-01216",
       "matterId": null,
       "matterType": "Action",
       "fileUrl": "https://lims.minneapolismn.gov/File/2026-01216",
-      "votes": []
+      "votes": [
+        {
+          "memberName": "Aurin Chowdhury",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Michael Rainville",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Elliott Payne",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Robin Wonsley",
+          "value": "Absent"
+        },
+        {
+          "memberName": "LaTrisha Vetaw",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Pearll Warren",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Jamal Osman",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Elizabeth Shaffer",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Soren Stevenson",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Jason Chavez",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Aisha Chughtai",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Jamison Whiting",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Linea Palmisano",
+          "value": "Aye"
+        }
+      ]
     },
     {
       "id": "lims-minneapolis-fileitem-2928-1",
@@ -5579,111 +5465,6 @@
       "matterId": null,
       "matterType": "Receive & File",
       "fileUrl": "https://lims.minneapolismn.gov/File/2026-01224",
-      "votes": []
-    },
-    {
-      "id": "lims-minneapolis-fileitem-2962-2",
-      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2026-11-17T13:30:00",
-      "sequence": null,
-      "agendaNumber": null,
-      "title": "Passage of Ordinanceamending Title 12, Chapter 244 of the Minneapolis Code of Ordinances relating to Housing: Maintenance Code, establishing requirements for transparency regarding fees charged by landlords.",
-      "isConsent": false,
-      "actionName": "Referred to staff",
-      "passedFlagName": "Passed",
-      "matterFile": "2026-01242",
-      "matterId": null,
-      "matterType": "Ordinance",
-      "fileUrl": "https://lims.minneapolismn.gov/File/2026-01242",
-      "votes": []
-    },
-    {
-      "id": "lims-minneapolis-fileitem-2963-2",
-      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2026-11-17T13:30:00",
-      "sequence": null,
-      "agendaNumber": null,
-      "title": "Passage of Ordinanceamending Title 12, Chapter 244 of the Minneapolis Code of Ordinances relating to Housing: Maintenance Code, amending provisions regarding security deposits.",
-      "isConsent": false,
-      "actionName": "Referred to staff",
-      "passedFlagName": "Passed",
-      "matterFile": "2026-01243",
-      "matterId": null,
-      "matterType": "Ordinance",
-      "fileUrl": "https://lims.minneapolismn.gov/File/2026-01243",
-      "votes": []
-    },
-    {
-      "id": "lims-minneapolis-fileitem-2984-2",
-      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2026-11-17T13:30:00",
-      "sequence": null,
-      "agendaNumber": null,
-      "title": "Passage of Ordinance amending Title 20 of the Minneapolis Code of Ordinances relating to Zoning Code, amending regulations related to food access, including growing, production, and retail:\n\n\n\tChapter 540 Built Form Overlay Districts\n\tChapter 545 Use Regulations\n\tChapter 550 Development Standards\n\tChapter 565 Definitions",
-      "isConsent": false,
-      "actionName": "Referred to staff",
-      "passedFlagName": "Passed",
-      "matterFile": "2026-01247",
-      "matterId": null,
-      "matterType": "Ordinance",
-      "fileUrl": "https://lims.minneapolismn.gov/File/2026-01247",
-      "votes": []
-    },
-    {
-      "id": "lims-minneapolis-fileitem-2996-0",
-      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2026-11-17T13:30:00",
-      "sequence": null,
-      "agendaNumber": null,
-      "title": "Passage of Resolution providing preliminary and final approval of the issuance of an aggregate principal amount estimated not to exceed $25,000,000 in one or more series of Tax-Exempt and Taxable Multifamily Housing Revenue Bonds, of which up to $16,000,000 is proposed to be issued on a tax-exempt basis, for the Textile Artist Lofts project.",
-      "isConsent": false,
-      "actionName": "Deleted from the agenda",
-      "passedFlagName": "Passed",
-      "matterFile": "2026-01253",
-      "matterId": null,
-      "matterType": "Resolution",
-      "fileUrl": "https://lims.minneapolismn.gov/File/2026-01253",
-      "votes": []
-    },
-    {
-      "id": "lims-minneapolis-fileitem-2998-0",
-      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2026-11-17T13:30:00",
-      "sequence": null,
-      "agendaNumber": null,
-      "title": "Passage of Resolution authorizing amendments to the Series 2019A Multifamily Housing Revenue Bond Note and thereby authorizing reissuance of the Note and the execution of related documents for the Penn Ave Union project located at 2200 Golden Valley Rd.",
-      "isConsent": false,
-      "actionName": "Approved",
-      "passedFlagName": "Passed",
-      "matterFile": "2026-01254",
-      "matterId": null,
-      "matterType": "Resolution",
-      "fileUrl": "https://lims.minneapolismn.gov/File/2026-01254",
-      "votes": []
-    },
-    {
-      "id": "lims-minneapolis-fileitem-3000-0",
-      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2026-11-17T13:30:00",
-      "sequence": null,
-      "agendaNumber": null,
-      "title": "Passage of Resolution adopting the assessment, levying the assessment, and adopting the assessment roll for PACE energy financing, in the amount not to exceed $3,500,000, for energy efficient equipment and improvements to LaSalle Plaza Master Lessor, LLC located at 800 LaSalle Ave.",
-      "isConsent": false,
-      "actionName": "Approved",
-      "passedFlagName": "Passed",
-      "matterFile": "2026-01255",
-      "matterId": null,
-      "matterType": "Resolution",
-      "fileUrl": "https://lims.minneapolismn.gov/File/2026-01255",
-      "votes": []
-    },
-    {
-      "id": "lims-minneapolis-fileitem-3009-0",
-      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2026-11-17T13:30:00",
-      "sequence": null,
-      "agendaNumber": null,
-      "title": "Passage of Resolution approving the term sheet and authorizing a purchase agreement with East Phillips Neighborhood Institute (EPNI) or an affiliated entity for the disposition of aportion of the Roof Depot Site located at 1860 28th Street E.",
-      "isConsent": false,
-      "actionName": "Approved",
-      "passedFlagName": "Passed",
-      "matterFile": "2026-01260",
-      "matterId": null,
-      "matterType": "Resolution",
-      "fileUrl": "https://lims.minneapolismn.gov/File/2026-01260",
       "votes": []
     },
     {
@@ -5732,96 +5513,6 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-3032-0",
-      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2026-11-17T13:30:00",
-      "sequence": null,
-      "agendaNumber": null,
-      "title": "Cub Uptown, 1104   LAGOON AVE   Minneapolis, MN, (Ward 10) submitted by Jerry's Enterprises Inc, BLBeerOff, LIC434647",
-      "isConsent": false,
-      "actionName": "Approved",
-      "passedFlagName": "Passed",
-      "matterFile": "2026-01282",
-      "matterId": null,
-      "matterType": "Action",
-      "fileUrl": "https://lims.minneapolismn.gov/File/2026-01282",
-      "votes": []
-    },
-    {
-      "id": "lims-minneapolis-fileitem-3033-0",
-      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2026-11-17T13:30:00",
-      "sequence": null,
-      "agendaNumber": null,
-      "title": "Day Block Brewing Co, 1105   WASHINGTON AVE S Minneapolis, MN, (Ward 3) submitted by Day Block Brewing Company LLC, BLLiquor, LIC80214",
-      "isConsent": false,
-      "actionName": "Approved",
-      "passedFlagName": "Passed",
-      "matterFile": "2026-01283",
-      "matterId": null,
-      "matterType": "Action",
-      "fileUrl": "https://lims.minneapolismn.gov/File/2026-01283",
-      "votes": []
-    },
-    {
-      "id": "lims-minneapolis-fileitem-3034-0",
-      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2026-11-17T13:30:00",
-      "sequence": null,
-      "agendaNumber": null,
-      "title": "Dilla's Ethiopian Restaurant, 1813   RIVERSIDE AVE   Minneapolis, MN, (Ward 6) submitted by Dilla's Bar and Restaurant Inc, BLLiquor, LIC78238",
-      "isConsent": false,
-      "actionName": "Approved",
-      "passedFlagName": "Passed",
-      "matterFile": "2026-01283",
-      "matterId": null,
-      "matterType": "Action",
-      "fileUrl": "https://lims.minneapolismn.gov/File/2026-01283",
-      "votes": []
-    },
-    {
-      "id": "lims-minneapolis-fileitem-3035-0",
-      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2026-11-17T13:30:00",
-      "sequence": null,
-      "agendaNumber": null,
-      "title": "El Nuevo Mariachi Restaurant, 2728   NICOLLET AVE   Minneapolis, MN, (Ward 10) submitted by Inversiones Mariano Perez Inc, BLLiquor, LIC80320",
-      "isConsent": false,
-      "actionName": "Approved",
-      "passedFlagName": "Passed",
-      "matterFile": "2026-01283",
-      "matterId": null,
-      "matterType": "Action",
-      "fileUrl": "https://lims.minneapolismn.gov/File/2026-01283",
-      "votes": []
-    },
-    {
-      "id": "lims-minneapolis-fileitem-3036-0",
-      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2026-11-17T13:30:00",
-      "sequence": null,
-      "agendaNumber": null,
-      "title": "Tap In, 2618   LOWRY AVE N Minneapolis, MN, (Ward 4) submitted by Tap In LLC, BLLiquor, LIC408740",
-      "isConsent": false,
-      "actionName": "Approved",
-      "passedFlagName": "Passed",
-      "matterFile": "2026-01283",
-      "matterId": null,
-      "matterType": "Action",
-      "fileUrl": "https://lims.minneapolismn.gov/File/2026-01283",
-      "votes": []
-    },
-    {
-      "id": "lims-minneapolis-fileitem-3037-0",
-      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2026-11-17T13:30:00",
-      "sequence": null,
-      "agendaNumber": null,
-      "title": "MN Youth Athletic Services, 700   WASHINGTON AVE SE Minneapolis, MN, (Ward 2) submitted by Minnesota Youth Athletic Services, Inc., BLGeneral, LIC391615",
-      "isConsent": false,
-      "actionName": "Approved",
-      "passedFlagName": "Passed",
-      "matterFile": "2026-01284",
-      "matterId": null,
-      "matterType": "Action",
-      "fileUrl": "https://lims.minneapolismn.gov/File/2026-01284",
-      "votes": []
-    },
-    {
       "id": "lims-minneapolis-fileitem-3040-0",
       "meeting_id": "lims-minneapolis-meeting-climate-infrastructure-committee-2026-11-19T13:30:00",
       "sequence": null,
@@ -5856,7 +5547,7 @@
       "meeting_id": "lims-minneapolis-meeting-climate-infrastructure-committee-2026-11-19T13:30:00",
       "sequence": null,
       "agendaNumber": null,
-      "title": "Authorizing an increase to Contract No. COM0011044with Precision Infrastructure,LLC, in the amount of $194,000.00 for a total amount not to exceed $2,590,000.00, for the Lead Service Line Replacement Year 3 project, Event 2 of 2, YellowPackage.",
+      "title": "Authorizing an increase to Contract No. COM0011044with Precision Infrastructure,LLC, in the amount of $194,000for a total amount not to exceed $2,590,000, for the Lead Service Line Replacement Year 3 project, Event 2 of 2, YellowPackage.",
       "isConsent": false,
       "actionName": "Approved",
       "passedFlagName": "Passed",
@@ -5871,7 +5562,7 @@
       "meeting_id": "lims-minneapolis-meeting-climate-infrastructure-committee-2026-11-19T13:30:00",
       "sequence": null,
       "agendaNumber": null,
-      "title": "Authorizing an increase to Contract No. COM0011046with Precision Infrastructure, LLC, in the amount of $70,224.00 for a total amount not to exceed $1,520,524.00, for the Lead Service Line Replacement Year 3 project, Event 2 of 2, GreenPackage.",
+      "title": "Authorizing an increase to Contract No. COM0011046with Precision Infrastructure, LLC, in the amount of $70,224for a total amount not to exceed $1,520,524, for the Lead Service Line Replacement Year 3 project, Event 2 of 2, GreenPackage.",
       "isConsent": false,
       "actionName": "Approved",
       "passedFlagName": "Passed",
@@ -5886,7 +5577,7 @@
       "meeting_id": "lims-minneapolis-meeting-climate-infrastructure-committee-2026-11-19T13:30:00",
       "sequence": null,
       "agendaNumber": null,
-      "title": "Authorizing an increase to Contract No. COM0011047with Precision Infrastructure, LLC, in the amount of $137,400.00 for a total amount not to exceed $2,546,775.00, for the Lead Service Line Replacement Year 3 project, Event 2 of 2, PurplePackage.",
+      "title": "Authorizing an increase to Contract No. COM0011047with Precision Infrastructure, LLC, in the amount of $137,400for a total amount not to exceed $2,546,775, for the Lead Service Line Replacement Year 3 project, Event 2 of 2, PurplePackage.",
       "isConsent": false,
       "actionName": "Approved",
       "passedFlagName": "Passed",
@@ -5987,51 +5678,6 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-3051-0",
-      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2026-11-17T13:30:00",
-      "sequence": null,
-      "agendaNumber": null,
-      "title": "Passage of Resolution approving the local historic landmark designation (PLAN22184) of the Lane House, located at 623 8th Ave SE.",
-      "isConsent": false,
-      "actionName": "Approved",
-      "passedFlagName": "Passed",
-      "matterFile": "2026-01294",
-      "matterId": null,
-      "matterType": "Resolution",
-      "fileUrl": "https://lims.minneapolismn.gov/File/2026-01294",
-      "votes": []
-    },
-    {
-      "id": "lims-minneapolis-fileitem-3053-0",
-      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2026-11-17T13:30:00",
-      "sequence": null,
-      "agendaNumber": null,
-      "title": "Approving an application submitted by Minneapolis Public Schools, to vacate(VAC-1803) all alley segments, and portions of Logan and Knox Avenues North located between 42nd and 43rd Avenues North and between Morgan and James Avenues North, overlapping the Camden High School athletic field, subject to the retention of easement rights by the City of Minneapolis.",
-      "isConsent": false,
-      "actionName": "Approved",
-      "passedFlagName": "Passed",
-      "matterFile": "2026-01296",
-      "matterId": null,
-      "matterType": "Action",
-      "fileUrl": "https://lims.minneapolismn.gov/File/2026-01296",
-      "votes": []
-    },
-    {
-      "id": "lims-minneapolis-fileitem-3054-0",
-      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2026-11-17T13:30:00",
-      "sequence": null,
-      "agendaNumber": null,
-      "title": "Passage of Resolution vacating all alley segments, and portions of Logan and Knox Avenues North located between 42nd and 43rd Avenues North and between Morgan and James Avenues North, overlapping the Camden High School athletic field.",
-      "isConsent": false,
-      "actionName": "Approved",
-      "passedFlagName": "Passed",
-      "matterFile": "2026-01296",
-      "matterId": null,
-      "matterType": "Resolution",
-      "fileUrl": "https://lims.minneapolismn.gov/File/2026-01296",
-      "votes": []
-    },
-    {
       "id": "lims-minneapolis-fileitem-3057-0",
       "meeting_id": "lims-minneapolis-meeting-climate-infrastructure-committee-2026-11-19T13:30:00",
       "sequence": null,
@@ -6059,21 +5705,6 @@
       "matterId": null,
       "matterType": "Action",
       "fileUrl": "https://lims.minneapolismn.gov/File/2026-01300",
-      "votes": []
-    },
-    {
-      "id": "lims-minneapolis-fileitem-3059-0",
-      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2026-11-17T13:30:00",
-      "sequence": null,
-      "agendaNumber": null,
-      "title": "Passage of Resolution deleting 8 parcels from Minneapolis Housing Replacement Tax Increment Financing District III for the purpose of increasing future capacity to add qualified parcels to a to-be-created housing replacement tax increment financing district.",
-      "isConsent": false,
-      "actionName": "Approved",
-      "passedFlagName": "Passed",
-      "matterFile": "2026-01301",
-      "matterId": null,
-      "matterType": "Resolution",
-      "fileUrl": "https://lims.minneapolismn.gov/File/2026-01301",
       "votes": []
     },
     {
@@ -6122,21 +5753,6 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-3063-0",
-      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2026-11-17T13:30:00",
-      "sequence": null,
-      "agendaNumber": null,
-      "title": "Jujube, 1100   2ND ST S Minneapolis, MN, (Ward 3) submitted by Jujube LLC, BLLiquor, LIC435051",
-      "isConsent": false,
-      "actionName": "Approved",
-      "passedFlagName": "Passed",
-      "matterFile": "2026-01306",
-      "matterId": null,
-      "matterType": "Action",
-      "fileUrl": "https://lims.minneapolismn.gov/File/2026-01306",
-      "votes": []
-    },
-    {
       "id": "lims-minneapolis-fileitem-3064-0",
       "meeting_id": "lims-minneapolis-meeting-public-health-safety-equity-2026-11-18T13:30:00",
       "sequence": null,
@@ -6149,36 +5765,6 @@
       "matterId": null,
       "matterType": "Action",
       "fileUrl": "https://lims.minneapolismn.gov/File/2026-01308",
-      "votes": []
-    },
-    {
-      "id": "lims-minneapolis-fileitem-3065-0",
-      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2026-11-17T13:30:00",
-      "sequence": null,
-      "agendaNumber": null,
-      "title": "Passage of Resolution approving an amendment to the City's comprehensive plan to amend the future land useguidance, from Destination Mixed Use to Corridor Mixed Use, for the northern portion of the property located at 3716 Cheatham Ave.",
-      "isConsent": false,
-      "actionName": "Approved",
-      "passedFlagName": "Passed",
-      "matterFile": "2026-01309",
-      "matterId": null,
-      "matterType": "Resolution",
-      "fileUrl": "https://lims.minneapolismn.gov/File/2026-01309",
-      "votes": []
-    },
-    {
-      "id": "lims-minneapolis-fileitem-3066-0",
-      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2026-11-17T13:30:00",
-      "sequence": null,
-      "agendaNumber": null,
-      "title": "Approving a total of $1,906,407in Year 2027 9% HTC for the Clare 5 Housing project located at 1900 Monroe St NE.",
-      "isConsent": false,
-      "actionName": "Approved",
-      "passedFlagName": "Passed",
-      "matterFile": "2026-01310",
-      "matterId": null,
-      "matterType": "Action",
-      "fileUrl": "https://lims.minneapolismn.gov/File/2026-01310",
       "votes": []
     },
     {
@@ -6347,216 +5933,6 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-3078-0",
-      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2026-11-17T13:30:00",
-      "sequence": null,
-      "agendaNumber": null,
-      "title": "Approving up to $875,000 of 2026Emergency Solutions Grant funds for eligible costs.",
-      "isConsent": false,
-      "actionName": "Approved",
-      "passedFlagName": "Passed",
-      "matterFile": "2026-01312",
-      "matterId": null,
-      "matterType": "Action",
-      "fileUrl": "https://lims.minneapolismn.gov/File/2026-01312",
-      "votes": []
-    },
-    {
-      "id": "lims-minneapolis-fileitem-3079-0",
-      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2026-11-17T13:30:00",
-      "sequence": null,
-      "agendaNumber": null,
-      "title": "Approving up to $150,000 in City General Funds to act as the local match for ESG Street Outreach.",
-      "isConsent": false,
-      "actionName": "Approved",
-      "passedFlagName": "Passed",
-      "matterFile": "2026-01312",
-      "matterId": null,
-      "matterType": "Action",
-      "fileUrl": "https://lims.minneapolismn.gov/File/2026-01312",
-      "votes": []
-    },
-    {
-      "id": "lims-minneapolis-fileitem-3080-0",
-      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2026-11-17T13:30:00",
-      "sequence": null,
-      "agendaNumber": null,
-      "title": "Authorizing one or more joint powers agreements with Hennepin County for the administration of 2026Emergency Solutions Grant (ESG) fundsand general funds.",
-      "isConsent": false,
-      "actionName": "Approved",
-      "passedFlagName": "Passed",
-      "matterFile": "2026-01312",
-      "matterId": null,
-      "matterType": "Action",
-      "fileUrl": "https://lims.minneapolismn.gov/File/2026-01312",
-      "votes": []
-    },
-    {
-      "id": "lims-minneapolis-fileitem-3081-0",
-      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2026-11-17T13:30:00",
-      "sequence": null,
-      "agendaNumber": null,
-      "title": "Approving a total of $15,420,000from the AHTF, subject to meeting underwriting requirements and the availability of funding at project closing for the following sevenprojects:Barnabas Expansion, NHC Commons, Cecil Newman Apartments, New Nicollet Apartments, Our Savior’s Community Services-Volunteers of America, Dillon Apartments, and St. Paul’s Home Apartments.",
-      "isConsent": false,
-      "actionName": "Approved",
-      "passedFlagName": "Passed",
-      "matterFile": "2026-01313",
-      "matterId": null,
-      "matterType": "Action",
-      "fileUrl": "https://lims.minneapolismn.gov/File/2026-01313",
-      "votes": []
-    },
-    {
-      "id": "lims-minneapolis-fileitem-3082-0",
-      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2026-11-17T13:30:00",
-      "sequence": null,
-      "agendaNumber": null,
-      "title": "Authorizing the execution of necessary loan documents for a loan of up to $3,240,000 from the AHTF for the Barnabas Expansion project located at 906 S 7th St by Aeon or an affiliated entity.",
-      "isConsent": false,
-      "actionName": "Approved",
-      "passedFlagName": "Passed",
-      "matterFile": "2026-01313",
-      "matterId": null,
-      "matterType": "Action",
-      "fileUrl": "https://lims.minneapolismn.gov/File/2026-01313",
-      "votes": []
-    },
-    {
-      "id": "lims-minneapolis-fileitem-3083-0",
-      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2026-11-17T13:30:00",
-      "sequence": null,
-      "agendaNumber": null,
-      "title": "Authorizing the execution of necessary loan documents for a partial loan of up to $1,000,000 from the AHTF for the NHC Commons project located at 3710 Nicollet Ave, 115 E 54th St, 1501 Hawthorne Ave by Beacon Interfaith Housing Collaborative or an affiliated entity.",
-      "isConsent": false,
-      "actionName": "Approved",
-      "passedFlagName": "Passed",
-      "matterFile": "2026-01313",
-      "matterId": null,
-      "matterType": "Action",
-      "fileUrl": "https://lims.minneapolismn.gov/File/2026-01313",
-      "votes": []
-    },
-    {
-      "id": "lims-minneapolis-fileitem-3084-0",
-      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2026-11-17T13:30:00",
-      "sequence": null,
-      "agendaNumber": null,
-      "title": "Authorizing the execution of necessary loan documents for a loan of up to $3,880,000 from the AHTF for the Cecil Newman Apartments project located at 703, 713, 721 Emerson Ave N by Premier Development Company or an affiliated entity.",
-      "isConsent": false,
-      "actionName": "Approved",
-      "passedFlagName": "Passed",
-      "matterFile": "2026-01313",
-      "matterId": null,
-      "matterType": "Action",
-      "fileUrl": "https://lims.minneapolismn.gov/File/2026-01313",
-      "votes": []
-    },
-    {
-      "id": "lims-minneapolis-fileitem-3085-0",
-      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2026-11-17T13:30:00",
-      "sequence": null,
-      "agendaNumber": null,
-      "title": "Authorizing the execution of necessary loan documents for a loan of up to $3,110,000 from the AHTF for the New Nicollet Apartments project located at 2901 Nicollet Ave by Trellis Company or an affiliated entity.",
-      "isConsent": false,
-      "actionName": "Approved",
-      "passedFlagName": "Passed",
-      "matterFile": "2026-01313",
-      "matterId": null,
-      "matterType": "Action",
-      "fileUrl": "https://lims.minneapolismn.gov/File/2026-01313",
-      "votes": []
-    },
-    {
-      "id": "lims-minneapolis-fileitem-3086-0",
-      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2026-11-17T13:30:00",
-      "sequence": null,
-      "agendaNumber": null,
-      "title": "Authorizing the execution of necessary loan documents for a loan of up to $1,360,000 from the AHTF for the Our Saviour’s Community Services-Volunteers of America Housing project located at 2301, 2305, 2309 Chicago Ave by Our Saviour’s Community Services-Volunteers of America or an affiliated entity.",
-      "isConsent": false,
-      "actionName": "Approved",
-      "passedFlagName": "Passed",
-      "matterFile": "2026-01313",
-      "matterId": null,
-      "matterType": "Action",
-      "fileUrl": "https://lims.minneapolismn.gov/File/2026-01313",
-      "votes": []
-    },
-    {
-      "id": "lims-minneapolis-fileitem-3087-0",
-      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2026-11-17T13:30:00",
-      "sequence": null,
-      "agendaNumber": null,
-      "title": "Authorizing the execution of necessary loan documents for a loan of up to $1,220,000 from the AHTF for the Dillon Apartments project located at 3210-18 Lyndale Ave N by RS Eden or an affiliated entity.",
-      "isConsent": false,
-      "actionName": "Approved",
-      "passedFlagName": "Passed",
-      "matterFile": "2026-01313",
-      "matterId": null,
-      "matterType": "Action",
-      "fileUrl": "https://lims.minneapolismn.gov/File/2026-01313",
-      "votes": []
-    },
-    {
-      "id": "lims-minneapolis-fileitem-3088-0",
-      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2026-11-17T13:30:00",
-      "sequence": null,
-      "agendaNumber": null,
-      "title": "Authorizing the execution of necessary loan documents for a loan of up to $1,610,000 from the AHTF for the St Paul's Home Apartments project located at 2735 15th Ave S by Alliance Housing, Inc or an affiliated entity.",
-      "isConsent": false,
-      "actionName": "Approved",
-      "passedFlagName": "Passed",
-      "matterFile": "2026-01313",
-      "matterId": null,
-      "matterType": "Action",
-      "fileUrl": "https://lims.minneapolismn.gov/File/2026-01313",
-      "votes": []
-    },
-    {
-      "id": "lims-minneapolis-fileitem-3089-0",
-      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2026-11-17T13:30:00",
-      "sequence": null,
-      "agendaNumber": null,
-      "title": "Authorization of apportionment ofprincipal amount to individual properties for a loan issued to the Alliance Housing Stabilization project.",
-      "isConsent": false,
-      "actionName": "Approved",
-      "passedFlagName": "Passed",
-      "matterFile": "2026-01314",
-      "matterId": null,
-      "matterType": "Action",
-      "fileUrl": "https://lims.minneapolismn.gov/File/2026-01314",
-      "votes": []
-    },
-    {
-      "id": "lims-minneapolis-fileitem-3090-0",
-      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2026-11-17T13:30:00",
-      "sequence": null,
-      "agendaNumber": null,
-      "title": "Authorization of apportionment of principal amount to individual properties for a loan the Alliance Scattered Site Housing project.",
-      "isConsent": false,
-      "actionName": "Approved",
-      "passedFlagName": "Passed",
-      "matterFile": "2026-01314",
-      "matterId": null,
-      "matterType": "Action",
-      "fileUrl": "https://lims.minneapolismn.gov/File/2026-01314",
-      "votes": []
-    },
-    {
-      "id": "lims-minneapolis-fileitem-3091-0",
-      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2026-11-17T13:30:00",
-      "sequence": null,
-      "agendaNumber": null,
-      "title": "Authorize the execution of all necessary documents to facilitate the transaction described in this report.",
-      "isConsent": false,
-      "actionName": "Approved",
-      "passedFlagName": "Passed",
-      "matterFile": "2026-01314",
-      "matterId": null,
-      "matterType": "Action",
-      "fileUrl": "https://lims.minneapolismn.gov/File/2026-01314",
-      "votes": []
-    },
-    {
       "id": "lims-minneapolis-fileitem-3092-0",
       "meeting_id": "lims-minneapolis-meeting-climate-infrastructure-committee-2026-11-19T13:30:00",
       "sequence": null,
@@ -6602,21 +5978,6 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-3095-0",
-      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2026-11-17T13:30:00",
-      "sequence": null,
-      "agendaNumber": null,
-      "title": "Authorizing a write-off of a loan to TLC Precision Wafer Technology, Inc, of $1,076,751.56 in original principal plus approximately $5,220,000 ofinterest through November 1, 2026, for a total outstanding balance of $6,296,751.56.",
-      "isConsent": false,
-      "actionName": "Approved",
-      "passedFlagName": "Passed",
-      "matterFile": "2026-01318",
-      "matterId": null,
-      "matterType": "Action",
-      "fileUrl": "https://lims.minneapolismn.gov/File/2026-01318",
-      "votes": []
-    },
-    {
       "id": "lims-minneapolis-fileitem-3096-0",
       "meeting_id": "lims-minneapolis-meeting-public-health-safety-equity-2026-11-18T13:30:00",
       "sequence": null,
@@ -6629,21 +5990,6 @@
       "matterId": null,
       "matterType": "Action",
       "fileUrl": "https://lims.minneapolismn.gov/File/2026-01319",
-      "votes": []
-    },
-    {
-      "id": "lims-minneapolis-fileitem-3098-0",
-      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2026-11-17T13:30:00",
-      "sequence": null,
-      "agendaNumber": null,
-      "title": "Revising Program Guidelines for the 4d Affordable Housing Incentive Program to restrict enrollment to projects as described in this report.",
-      "isConsent": false,
-      "actionName": "Sent forward without recommendation",
-      "passedFlagName": "Passed",
-      "matterFile": "2026-01321",
-      "matterId": null,
-      "matterType": "Action",
-      "fileUrl": "https://lims.minneapolismn.gov/File/2026-01321",
       "votes": []
     },
     {
@@ -6689,21 +6035,6 @@
       "matterId": null,
       "matterType": "Resolution",
       "fileUrl": "https://lims.minneapolismn.gov/File/2026-01323",
-      "votes": []
-    },
-    {
-      "id": "lims-minneapolis-fileitem-3107-0",
-      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2026-11-17T13:30:00",
-      "sequence": null,
-      "agendaNumber": null,
-      "title": "Passage of Resolutionaccepting donation from the New York UniversityFurman Centerfor Amy Geisler, Manager Housing Development;Libby Murphy,Senior Policy Aide; Sarah Renner, Senior Project Manager, to attend the Public Development Peer Network Workshop on December 8t, 2025 in New York City, NY.",
-      "isConsent": false,
-      "actionName": "Approved",
-      "passedFlagName": "Passed",
-      "matterFile": "2026-01329",
-      "matterId": null,
-      "matterType": "Resolution",
-      "fileUrl": "https://lims.minneapolismn.gov/File/2026-01329",
       "votes": []
     },
     {
@@ -6781,8 +6112,8 @@
       "agendaNumber": null,
       "title": "Receivingand filinga presentation by domestic violence community advocacy organizations on updates forthe Domestic Violence Work Group, in addition tolocal efforts to enhance coordination and the response to domestic violence in Minneapolis and Hennepin County.",
       "isConsent": false,
-      "actionName": "Scheduled",
-      "passedFlagName": "Failed",
+      "actionName": "Received and filed",
+      "passedFlagName": "Passed",
       "matterFile": "2026-01378",
       "matterId": null,
       "matterType": "Receive & File",
@@ -6986,30 +6317,27 @@
   ],
   "diff": {
     "addedIds": [
-      "lims-minneapolis-meeting-enterprise-labor-relations-committee-2027-03-01T13:30:00",
-      "lims-minneapolis-meeting-community-commission-on-police-oversight-2027-03-01T18:00:00"
+      "lims-minneapolis-meeting-business-housing-zoning-committee-2027-03-02T13:30:00",
+      "lims-minneapolis-meeting-bicycle-advisory-committee-2027-03-02T16:00:00",
+      "lims-minneapolis-meeting-heritage-preservation-commission-2027-03-02T16:30:00"
     ],
     "removedIds": [
-      "lims-minneapolis-meeting-enterprise-labor-relations-committee-2026-11-16T13:30:00",
-      "lims-minneapolis-meeting-civil-rights-commission-2026-11-16T18:00:00",
-      "lims-minneapolis-meeting-community-commission-on-police-oversight-2026-11-16T18:00:00"
+      "lims-minneapolis-meeting-minneapolis-workforce-development-board-2026-11-17T08:00:00",
+      "lims-minneapolis-meeting-business-housing-zoning-committee-2026-11-17T13:30:00",
+      "lims-minneapolis-meeting-ethical-practices-board-2026-11-17T15:00:00",
+      "lims-minneapolis-meeting-bicycle-advisory-committee-2026-11-17T16:00:00",
+      "lims-minneapolis-meeting-heritage-preservation-commission-2026-11-17T16:30:00"
     ],
     "changed": [
       {
-        "id": "lims-minneapolis-meeting-budget-committee-2026-11-30T13:30:00",
-        "field": "minutesUrl",
-        "from": null,
-        "to": "https://lims.minneapolismn.gov/api/v1/downloads/CommitteeReport/5104/Budget_11302026_Committee_Report.pdf"
-      },
-      {
-        "id": "lims-minneapolis-meeting-heritage-preservation-commission-2026-12-08T16:30:00",
+        "id": "lims-minneapolis-meeting-city-council-2026-12-03T09:30:00",
         "field": "agendaUrl",
-        "from": "https://lims.minneapolismn.gov/Agenda/HPC/",
-        "to": "https://lims.minneapolismn.gov/Agenda/HPC/16389"
+        "from": "https://lims.minneapolismn.gov/Agenda/Council/",
+        "to": "https://lims.minneapolismn.gov/Agenda/Council/16391"
       }
     ]
   },
-  "previousGeneratedAt": "2026-11-29T20:12:01.474Z",
+  "previousGeneratedAt": "2026-12-01T01:32:37.197Z",
   "knownGaps": [
     "Consent-agenda flagging not implemented — LIMS has no field structurally equivalent to Legistar's EventItemConsent; every agenda item ships isConsent: false rather than a guess."
   ]
