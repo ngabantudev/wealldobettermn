@@ -1,94 +1,6 @@
 {
-  "generatedAt": "2026-12-02T10:30:39.925Z",
+  "generatedAt": "2026-12-03T14:49:18.876Z",
   "meetingsThisWeek": [
-    {
-      "client": "minneapolis",
-      "jurisdiction": "Minneapolis City Council",
-      "bodyName": "Charter Commission",
-      "date": "2026-12-02",
-      "time": "16:00",
-      "location": null,
-      "sourceUrl": "https://lims.minneapolismn.gov/Agenda/Charter/16378",
-      "agendaUrl": "https://lims.minneapolismn.gov/Agenda/Charter/16378",
-      "isCancelled": false,
-      "members": [
-        {
-          "id": 323,
-          "name": "Matt Perry",
-          "type": "Council Member"
-        },
-        {
-          "id": 326,
-          "name": "Barry Clegg",
-          "type": "Council Member"
-        },
-        {
-          "id": 347,
-          "name": "Andrea Rubenstein",
-          "type": "Vice-Chair"
-        },
-        {
-          "id": 348,
-          "name": "Andrew Kozak",
-          "type": "Council Member"
-        },
-        {
-          "id": 353,
-          "name": "Jill Garcia",
-          "type": "Secretary"
-        },
-        {
-          "id": 4267,
-          "name": "Peter Ginder",
-          "type": "Chair"
-        },
-        {
-          "id": 4295,
-          "name": "Christopher Smith",
-          "type": "Council Member"
-        },
-        {
-          "id": 5883,
-          "name": "Julie Doherty",
-          "type": "Council Member"
-        },
-        {
-          "id": 5884,
-          "name": "Sherri Boone",
-          "type": "Council Member"
-        },
-        {
-          "id": 6531,
-          "name": "Mariam DeMello",
-          "type": "Council Member"
-        },
-        {
-          "id": 6630,
-          "name": "Joshua Ney",
-          "type": "Council Member"
-        },
-        {
-          "id": 7020,
-          "name": "Ben Cooper",
-          "type": "Council Member"
-        },
-        {
-          "id": 7763,
-          "name": "Samantha Holquist",
-          "type": "Council Member"
-        },
-        {
-          "id": 7768,
-          "name": "Jeff Schneider",
-          "type": "Council Member"
-        },
-        {
-          "id": 7846,
-          "name": "Eric Prindle",
-          "type": "Council Member"
-        }
-      ]
-    },
     {
       "client": "minneapolis",
       "jurisdiction": "Minneapolis City Council",
@@ -432,8 +344,8 @@
       "date": "2026-12-09",
       "time": "17:30",
       "location": null,
-      "sourceUrl": "https://lims.minneapolismn.gov/Agenda/HMFC/",
-      "agendaUrl": "https://lims.minneapolismn.gov/Agenda/HMFC/",
+      "sourceUrl": "https://lims.minneapolismn.gov/Agenda/HMFC/16394",
+      "agendaUrl": "https://lims.minneapolismn.gov/Agenda/HMFC/16394",
       "isCancelled": false,
       "members": [
         {
@@ -649,8 +561,8 @@
       "date": "2026-12-10",
       "time": "16:30",
       "location": null,
-      "sourceUrl": "https://lims.minneapolismn.gov/Agenda/ZBA/",
-      "agendaUrl": "https://lims.minneapolismn.gov/Agenda/ZBA/",
+      "sourceUrl": "https://lims.minneapolismn.gov/Agenda/ZBA/16392",
+      "agendaUrl": "https://lims.minneapolismn.gov/Agenda/ZBA/16392",
       "isCancelled": false,
       "members": [
         {

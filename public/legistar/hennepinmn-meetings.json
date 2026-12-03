@@ -2,22 +2,22 @@
   "schemaVersion": 1,
   "client": "hennepinmn",
   "jurisdiction": "Hennepin County Board",
-  "generatedAt": "2026-12-02T10:30:29.111Z",
+  "generatedAt": "2026-12-03T14:49:09.409Z",
   "status": "ingested",
-  "note": "5 meeting(s) (5/5 event(s) in window) and 132 agenda item(s) ingested for 2026-11-18–2027-03-02.",
+  "note": "4 meeting(s) (4/4 event(s) in window) and 120 agenda item(s) ingested for 2026-11-19–2027-03-03.",
   "provenance": {
     "primarySourceUrl": "https://webapi.legistar.com/v1/hennepinmn/events",
     "sourceAgency": "Hennepin County Board",
     "documentType": "Legistar Web API — Events/EventItems",
     "documentId": null,
     "issuedDate": null,
-    "fetchedAt": "2026-12-02T10:30:29.111Z",
+    "fetchedAt": "2026-12-03T14:49:09.409Z",
     "licence": "Public records served via Legistar InSite; no separate machine-reuse licence published by the host jurisdiction as of this writing.",
-    "contentHash": "dc8e3dbad74a73c1ba749521559097245938f2a3acf56da0b112d1f538d188ea"
+    "contentHash": "bd580ded8be25f7e193a79be43652a6535e2efb17de0c1d6f0d2dbf38273cb99"
   },
   "window": {
-    "startIso": "2026-11-18",
-    "endIso": "2027-03-02"
+    "startIso": "2026-11-19",
+    "endIso": "2027-03-03"
   },
   "meetings": [
     {
@@ -67,57 +67,6 @@
         {
           "id": 490,
           "name": "Debbie Goettel",
-          "type": "Commissioner"
-        }
-      ]
-    },
-    {
-      "id": "legistar-hennepinmn-meeting-1512",
-      "body_id": "legistar-hennepinmn-body-260",
-      "bodyName": "Administration, Operations and Budget Committee",
-      "date": "2026-11-18",
-      "time": "13:30",
-      "location": "Government Center - County Board Chambers",
-      "agendaStatus": "Final",
-      "agendaUrl": "https://hennepinmn.legistar1.com/hennepinmn/meetings/2026/11/1512_A_Administration%2C_Operations_and_Budget_Committee_26-11-18_COMMITTEE_AGENDA.pdf",
-      "minutesUrl": null,
-      "videoStatus": "Public",
-      "sourceUrl": "https://hennepinmn.legistar.com/MeetingDetail.aspx?LEGID=1512&GID=953&G=BA9AD5D7-E82F-425B-B72E-ABFEC8B35879",
-      "lastModifiedUtc": "2026-11-17T20:36:36.54",
-      "members": [
-        {
-          "id": 508,
-          "name": "Irene Fernando",
-          "type": "Commissioner"
-        },
-        {
-          "id": 573,
-          "name": "Marion Greene",
-          "type": "Commissioner"
-        },
-        {
-          "id": 454,
-          "name": "Angela Conley",
-          "type": "Commissioner"
-        },
-        {
-          "id": 490,
-          "name": "Debbie Goettel",
-          "type": "Commissioner"
-        },
-        {
-          "id": 698,
-          "name": "Heather Edelson",
-          "type": "Commissioner"
-        },
-        {
-          "id": 517,
-          "name": "Jeff Lunde",
-          "type": "Commissioner"
-        },
-        {
-          "id": 544,
-          "name": "Kevin Anderson",
           "type": "Commissioner"
         }
       ]
@@ -1480,162 +1429,6 @@
       "matterType": "Resolution"
     },
     {
-      "id": "legistar-hennepinmn-eventitem-38556",
-      "meeting_id": "legistar-hennepinmn-meeting-1512",
-      "sequence": 2,
-      "agendaNumber": "2.",
-      "title": "Minutes from Previous Meeting",
-      "isConsent": false,
-      "actionName": null,
-      "passedFlagName": null,
-      "matterFile": null,
-      "matterId": null,
-      "matterType": null
-    },
-    {
-      "id": "legistar-hennepinmn-eventitem-38557",
-      "meeting_id": "legistar-hennepinmn-meeting-1512",
-      "sequence": 9,
-      "agendaNumber": null,
-      "title": "Members of the public will be able to call in to record a comment that will be played for the board at the following budget hearing. The call in line will be open from 7:00 a.m. to 11:00 a.m. CST the day after each hearing. Comments should be related to this specific hearing. Instructions to participate are available at hennepincounty.gov/budgets.",
-      "isConsent": false,
-      "actionName": null,
-      "passedFlagName": null,
-      "matterFile": "TMP-26-0768",
-      "matterId": 4881,
-      "matterType": "Minutes"
-    },
-    {
-      "id": "legistar-hennepinmn-eventitem-38568",
-      "meeting_id": "legistar-hennepinmn-meeting-1512",
-      "sequence": 1,
-      "agendaNumber": "1.",
-      "title": "Open Forum Playback - Administrator Amendments",
-      "isConsent": false,
-      "actionName": null,
-      "passedFlagName": null,
-      "matterFile": null,
-      "matterId": null,
-      "matterType": null
-    },
-    {
-      "id": "legistar-hennepinmn-eventitem-38569",
-      "meeting_id": "legistar-hennepinmn-meeting-1512",
-      "sequence": 7,
-      "agendaNumber": "4.A.",
-      "title": "2027 Proposed Operating and Capital Budgets",
-      "isConsent": false,
-      "actionName": "progress",
-      "passedFlagName": "Pass",
-      "matterFile": "26-0349",
-      "matterId": 4847,
-      "matterType": "Resolution"
-    },
-    {
-      "id": "legistar-hennepinmn-eventitem-38570",
-      "meeting_id": "legistar-hennepinmn-meeting-1512",
-      "sequence": 4,
-      "agendaNumber": "3.",
-      "title": "Discussion",
-      "isConsent": false,
-      "actionName": null,
-      "passedFlagName": null,
-      "matterFile": null,
-      "matterId": null,
-      "matterType": null
-    },
-    {
-      "id": "legistar-hennepinmn-eventitem-38571",
-      "meeting_id": "legistar-hennepinmn-meeting-1512",
-      "sequence": 6,
-      "agendaNumber": "4.",
-      "title": "Old Business",
-      "isConsent": false,
-      "actionName": null,
-      "passedFlagName": null,
-      "matterFile": null,
-      "matterId": null,
-      "matterType": null
-    },
-    {
-      "id": "legistar-hennepinmn-eventitem-38572",
-      "meeting_id": "legistar-hennepinmn-meeting-1512",
-      "sequence": 8,
-      "agendaNumber": "5.",
-      "title": "Open Forum Budget",
-      "isConsent": false,
-      "actionName": null,
-      "passedFlagName": null,
-      "matterFile": null,
-      "matterId": null,
-      "matterType": null
-    },
-    {
-      "id": "legistar-hennepinmn-eventitem-38573",
-      "meeting_id": "legistar-hennepinmn-meeting-1512",
-      "sequence": 3,
-      "agendaNumber": "2.A.",
-      "title": "November 9 Budget Hearing Minutes - Administrator Amendments",
-      "isConsent": false,
-      "actionName": "approve",
-      "passedFlagName": "Pass",
-      "matterFile": "TMP-26-0941",
-      "matterId": 5054,
-      "matterType": "Minutes"
-    },
-    {
-      "id": "legistar-hennepinmn-eventitem-38574",
-      "meeting_id": "legistar-hennepinmn-meeting-1512",
-      "sequence": 5,
-      "agendaNumber": "3.A.",
-      "title": "2027 Proposed Budget Presentation - Commissioner Amendments",
-      "isConsent": false,
-      "actionName": null,
-      "passedFlagName": null,
-      "matterFile": "TMP-26-0942",
-      "matterId": 5055,
-      "matterType": "Minutes"
-    },
-    {
-      "id": "legistar-hennepinmn-eventitem-38596",
-      "meeting_id": "legistar-hennepinmn-meeting-1512",
-      "sequence": null,
-      "agendaNumber": null,
-      "title": "Agenda item 38596",
-      "isConsent": false,
-      "actionName": null,
-      "passedFlagName": null,
-      "matterFile": null,
-      "matterId": null,
-      "matterType": null
-    },
-    {
-      "id": "legistar-hennepinmn-eventitem-38597",
-      "meeting_id": "legistar-hennepinmn-meeting-1512",
-      "sequence": null,
-      "agendaNumber": null,
-      "title": "Agenda item 38597",
-      "isConsent": false,
-      "actionName": null,
-      "passedFlagName": null,
-      "matterFile": null,
-      "matterId": null,
-      "matterType": null
-    },
-    {
-      "id": "legistar-hennepinmn-eventitem-38598",
-      "meeting_id": "legistar-hennepinmn-meeting-1512",
-      "sequence": null,
-      "agendaNumber": null,
-      "title": "Agenda item 38598",
-      "isConsent": false,
-      "actionName": null,
-      "passedFlagName": null,
-      "matterFile": null,
-      "matterId": null,
-      "matterType": null
-    },
-    {
       "id": "legistar-hennepinmn-eventitem-38599",
       "meeting_id": "legistar-hennepinmn-meeting-1513",
       "sequence": 1,
@@ -1977,18 +1770,12 @@
   "diff": {
     "addedIds": [],
     "removedIds": [
-      "legistar-hennepinmn-meeting-1504",
-      "legistar-hennepinmn-meeting-1505",
-      "legistar-hennepinmn-meeting-1506",
-      "legistar-hennepinmn-meeting-1507",
-      "legistar-hennepinmn-meeting-1508",
-      "legistar-hennepinmn-meeting-1509",
-      "legistar-hennepinmn-meeting-1510"
+      "legistar-hennepinmn-meeting-1512"
     ],
     "changed": []
   },
-  "previousGeneratedAt": "2026-12-01T01:32:28.704Z",
+  "previousGeneratedAt": "2026-12-02T10:30:29.111Z",
   "knownGaps": [
-    "Consent-agenda flagging uses Legistar's own EventItemConsent field only (38 of 132 agenda item(s) in this window flagged). \"No discussion\" / \"no public comment\" are NOT flagged — this API exposes no comparably reliable field for either, and AGENTS.md §3.3 rules out inferring one from absence."
+    "Consent-agenda flagging uses Legistar's own EventItemConsent field only (38 of 120 agenda item(s) in this window flagged). \"No discussion\" / \"no public comment\" are NOT flagged — this API exposes no comparably reliable field for either, and AGENTS.md §3.3 rules out inferring one from absence."
   ]
 }
