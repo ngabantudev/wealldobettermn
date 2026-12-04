@@ -2,18 +2,18 @@
   "schemaVersion": 1,
   "client": "hennepinmn",
   "jurisdiction": "Hennepin County Board",
-  "generatedAt": "2026-12-03T14:49:07.842Z",
+  "generatedAt": "2026-12-04T20:34:17.321Z",
   "status": "ingested",
-  "note": "Full ingest: 156 holding(s) across 18 office(s) and 8 person(s), from officerecords. Votes windowed to 2026-10-04–2026-12-04 on \"Board of Hennepin County Commissioners\": 177/177 matter(s) processed, 77 vote event(s), 0 vote(s).",
+  "note": "Full ingest: 156 holding(s) across 18 office(s) and 8 person(s), from officerecords. Votes windowed to 2026-10-05–2026-12-05 on \"Board of Hennepin County Commissioners\": 177/177 matter(s) processed, 111 vote event(s), 0 vote(s).",
   "provenance": {
     "primarySourceUrl": "https://webapi.legistar.com/v1/hennepinmn",
     "sourceAgency": "Hennepin County Board",
     "documentType": "Legistar Web API",
     "documentId": null,
     "issuedDate": null,
-    "fetchedAt": "2026-12-03T14:49:07.842Z",
+    "fetchedAt": "2026-12-04T20:34:17.321Z",
     "licence": "Public records served via Legistar InSite; no separate machine-reuse licence published by the host jurisdiction as of this writing.",
-    "contentHash": "e701f728c11cf77d0bf9a8861da6ef1ccc08e3830da06c2d71eeb3c73c3ba403"
+    "contentHash": "ffa6acc529f29a7e0da33e1dde8baa3729baecf7f2f27d99e42f901450b622f8"
   },
   "jurisdiction_id": "legistar-hennepinmn",
   "bodies": [
@@ -279,9 +279,9 @@
       "term_start": "2022-01-01",
       "term_end": "2026-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/584",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -291,9 +291,9 @@
       "term_start": "2022-01-01",
       "term_end": "2026-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/585",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -303,9 +303,9 @@
       "term_start": "2022-01-01",
       "term_end": "2026-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/586",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -315,9 +315,9 @@
       "term_start": "2020-01-01",
       "term_end": "2024-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/587",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -327,9 +327,9 @@
       "term_start": "2020-01-01",
       "term_end": "2023-09-21",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/588",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -339,9 +339,9 @@
       "term_start": "2020-01-01",
       "term_end": "2024-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/589",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -351,9 +351,9 @@
       "term_start": "2020-01-01",
       "term_end": "2024-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/591",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -363,9 +363,9 @@
       "term_start": "2020-01-01",
       "term_end": "2023-09-21",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/592",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -375,9 +375,9 @@
       "term_start": "2020-01-01",
       "term_end": "2024-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/593",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -387,9 +387,9 @@
       "term_start": "2022-01-01",
       "term_end": "2026-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/594",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -399,9 +399,9 @@
       "term_start": "2022-01-01",
       "term_end": "2026-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/595",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -411,9 +411,9 @@
       "term_start": "2022-01-01",
       "term_end": "2026-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/596",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -423,9 +423,9 @@
       "term_start": "2020-01-01",
       "term_end": "2024-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/597",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -435,9 +435,9 @@
       "term_start": "2023-01-01",
       "term_end": "2023-09-21",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/599",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -447,9 +447,9 @@
       "term_start": "2023-01-01",
       "term_end": "2026-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/600",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -459,9 +459,9 @@
       "term_start": "2023-01-01",
       "term_end": "2026-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/602",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -471,9 +471,9 @@
       "term_start": "2023-01-01",
       "term_end": "2026-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/603",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -483,9 +483,9 @@
       "term_start": "2020-01-01",
       "term_end": "2026-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/605",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -495,9 +495,9 @@
       "term_start": "2020-01-01",
       "term_end": "2024-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/606",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -507,9 +507,9 @@
       "term_start": "2020-01-01",
       "term_end": "2024-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/607",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -519,9 +519,9 @@
       "term_start": "2022-01-01",
       "term_end": "2026-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/608",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -531,9 +531,9 @@
       "term_start": "2022-01-01",
       "term_end": "2026-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/609",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -543,9 +543,9 @@
       "term_start": "2020-01-01",
       "term_end": "2024-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/610",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -555,9 +555,9 @@
       "term_start": "2020-01-01",
       "term_end": "2023-09-21",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/611",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -567,9 +567,9 @@
       "term_start": "2020-01-01",
       "term_end": "2024-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/612",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -579,9 +579,9 @@
       "term_start": "2022-01-01",
       "term_end": "2026-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/613",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -591,9 +591,9 @@
       "term_start": "2022-01-01",
       "term_end": "2026-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/614",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -603,9 +603,9 @@
       "term_start": "2022-01-01",
       "term_end": "2026-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/615",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -615,9 +615,9 @@
       "term_start": "2020-01-01",
       "term_end": "2024-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/616",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -627,9 +627,9 @@
       "term_start": "2020-01-01",
       "term_end": "2023-09-21",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/617",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -639,9 +639,9 @@
       "term_start": "2020-01-01",
       "term_end": "2024-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/618",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -651,9 +651,9 @@
       "term_start": "2020-01-01",
       "term_end": "2023-09-21",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/619",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -663,9 +663,9 @@
       "term_start": "2022-01-01",
       "term_end": "2026-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/620",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -675,9 +675,9 @@
       "term_start": "2022-01-01",
       "term_end": "2026-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/621",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -687,9 +687,9 @@
       "term_start": "2022-01-01",
       "term_end": "2026-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/622",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -699,9 +699,9 @@
       "term_start": "2020-01-01",
       "term_end": "2024-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/623",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -711,9 +711,9 @@
       "term_start": "2020-01-01",
       "term_end": "2024-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/624",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -723,9 +723,9 @@
       "term_start": "2023-01-01",
       "term_end": "2023-09-21",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/625",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -735,9 +735,9 @@
       "term_start": "2023-01-01",
       "term_end": "2023-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/626",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -747,9 +747,9 @@
       "term_start": "2023-01-01",
       "term_end": "2023-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/627",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -759,9 +759,9 @@
       "term_start": "2023-01-01",
       "term_end": "2023-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/628",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -771,9 +771,9 @@
       "term_start": "2023-01-01",
       "term_end": "2023-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/629",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -783,9 +783,9 @@
       "term_start": "2023-01-01",
       "term_end": "2023-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/630",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -795,9 +795,9 @@
       "term_start": "2023-01-01",
       "term_end": "2023-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/631",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -807,9 +807,9 @@
       "term_start": "2022-01-01",
       "term_end": "2026-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/632",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -819,9 +819,9 @@
       "term_start": "2020-01-01",
       "term_end": "2024-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/633",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -831,9 +831,9 @@
       "term_start": "2022-01-01",
       "term_end": "2026-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/634",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -843,9 +843,9 @@
       "term_start": "2022-01-01",
       "term_end": "2026-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/635",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -855,9 +855,9 @@
       "term_start": "2020-01-01",
       "term_end": "2024-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/636",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -867,9 +867,9 @@
       "term_start": "2020-01-01",
       "term_end": "2024-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/638",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -879,9 +879,9 @@
       "term_start": "2020-01-01",
       "term_end": "2024-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/639",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -891,9 +891,9 @@
       "term_start": "2023-06-20",
       "term_end": "2023-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/643",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -903,9 +903,9 @@
       "term_start": "2023-06-20",
       "term_end": "2023-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/644",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -915,9 +915,9 @@
       "term_start": "2023-06-20",
       "term_end": "2023-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/645",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -927,9 +927,9 @@
       "term_start": "2023-06-20",
       "term_end": "2023-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/646",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -939,9 +939,9 @@
       "term_start": "2023-06-20",
       "term_end": "2023-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/647",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -951,9 +951,9 @@
       "term_start": "2023-06-20",
       "term_end": "2023-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/649",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -963,9 +963,9 @@
       "term_start": "2024-01-08",
       "term_end": "2024-12-12",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/650",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -975,9 +975,9 @@
       "term_start": "2024-01-08",
       "term_end": "2026-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/651",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -987,9 +987,9 @@
       "term_start": "2024-01-08",
       "term_end": "2024-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/652",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -999,9 +999,9 @@
       "term_start": "2024-01-08",
       "term_end": "2024-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/653",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -1011,9 +1011,9 @@
       "term_start": "2024-01-08",
       "term_end": "2024-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/654",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -1023,9 +1023,9 @@
       "term_start": "2024-01-08",
       "term_end": "2026-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/655",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -1035,9 +1035,9 @@
       "term_start": "2024-02-02",
       "term_end": "2024-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/662",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -1047,9 +1047,9 @@
       "term_start": "2024-02-02",
       "term_end": "2024-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/663",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -1059,9 +1059,9 @@
       "term_start": "2024-02-02",
       "term_end": "2024-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/664",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -1071,9 +1071,9 @@
       "term_start": "2024-02-02",
       "term_end": "2024-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/665",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -1083,9 +1083,9 @@
       "term_start": "2024-02-02",
       "term_end": "2024-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/666",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -1095,9 +1095,9 @@
       "term_start": "2024-02-02",
       "term_end": "2024-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/667",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -1107,9 +1107,9 @@
       "term_start": "2024-05-29",
       "term_end": "2024-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/668",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -1119,9 +1119,9 @@
       "term_start": "2024-05-29",
       "term_end": "2026-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/669",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -1131,9 +1131,9 @@
       "term_start": "2024-06-07",
       "term_end": "2024-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/670",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -1143,9 +1143,9 @@
       "term_start": "2024-06-07",
       "term_end": "2024-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/671",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -1155,9 +1155,9 @@
       "term_start": "2024-06-07",
       "term_end": "2024-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/672",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -1167,9 +1167,9 @@
       "term_start": "2024-06-07",
       "term_end": "2026-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/673",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -1179,9 +1179,9 @@
       "term_start": "2024-06-07",
       "term_end": "2026-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/674",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -1191,9 +1191,9 @@
       "term_start": "2024-06-07",
       "term_end": "2024-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/675",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -1203,9 +1203,9 @@
       "term_start": "2024-06-07",
       "term_end": "2024-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/676",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -1215,9 +1215,9 @@
       "term_start": "2022-01-04",
       "term_end": "2024-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/677",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -1227,9 +1227,9 @@
       "term_start": "2021-01-05",
       "term_end": "2026-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/678",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -1239,9 +1239,9 @@
       "term_start": "2024-05-29",
       "term_end": "2026-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/679",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -1251,9 +1251,9 @@
       "term_start": "2021-01-05",
       "term_end": "2026-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/680",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -1263,9 +1263,9 @@
       "term_start": "2019-01-08",
       "term_end": "2026-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/681",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -1275,9 +1275,9 @@
       "term_start": "2019-01-08",
       "term_end": "2025-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/685",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -1287,9 +1287,9 @@
       "term_start": "2021-01-05",
       "term_end": "2025-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/687",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -1299,9 +1299,9 @@
       "term_start": "2025-01-08",
       "term_end": "2025-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/688",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -1311,9 +1311,9 @@
       "term_start": "2025-01-08",
       "term_end": "2026-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/689",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -1323,9 +1323,9 @@
       "term_start": "2025-01-08",
       "term_end": "2026-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/690",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -1335,9 +1335,9 @@
       "term_start": "2025-01-08",
       "term_end": "2026-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/691",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -1347,9 +1347,9 @@
       "term_start": "2025-01-08",
       "term_end": "2026-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/692",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -1359,9 +1359,9 @@
       "term_start": "2025-01-08",
       "term_end": "2026-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/693",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -1371,9 +1371,9 @@
       "term_start": "2025-01-08",
       "term_end": "2026-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/694",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -1383,9 +1383,9 @@
       "term_start": "2025-01-08",
       "term_end": "2026-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/695",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -1395,9 +1395,9 @@
       "term_start": "2025-01-08",
       "term_end": "2026-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/696",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -1407,9 +1407,9 @@
       "term_start": "2025-01-08",
       "term_end": "2026-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/697",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -1419,9 +1419,9 @@
       "term_start": "2025-01-08",
       "term_end": "2026-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/698",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -1431,9 +1431,9 @@
       "term_start": "2025-01-08",
       "term_end": "2025-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/699",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -1443,9 +1443,9 @@
       "term_start": "2025-01-08",
       "term_end": "2026-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/700",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -1455,9 +1455,9 @@
       "term_start": "2025-01-08",
       "term_end": "2026-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/701",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -1467,9 +1467,9 @@
       "term_start": "2025-01-08",
       "term_end": "2026-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/702",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -1479,9 +1479,9 @@
       "term_start": "2025-01-08",
       "term_end": "2026-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/703",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -1491,9 +1491,9 @@
       "term_start": "2025-01-08",
       "term_end": "2026-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/704",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -1503,9 +1503,9 @@
       "term_start": "2025-01-08",
       "term_end": "2026-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/705",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -1515,9 +1515,9 @@
       "term_start": "2025-01-08",
       "term_end": "2026-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/706",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -1527,9 +1527,9 @@
       "term_start": "2025-01-08",
       "term_end": "2026-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/707",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -1539,9 +1539,9 @@
       "term_start": "2025-01-08",
       "term_end": "2026-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/708",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -1551,9 +1551,9 @@
       "term_start": "2025-01-08",
       "term_end": "2026-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/709",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -1563,9 +1563,9 @@
       "term_start": "2025-01-08",
       "term_end": "2026-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/710",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -1575,9 +1575,9 @@
       "term_start": "2025-01-08",
       "term_end": "2026-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/711",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -1587,9 +1587,9 @@
       "term_start": "2025-01-08",
       "term_end": "2026-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/712",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -1599,9 +1599,9 @@
       "term_start": "2025-01-08",
       "term_end": "2026-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/713",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -1611,9 +1611,9 @@
       "term_start": "2025-01-08",
       "term_end": "2026-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/714",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -1623,9 +1623,9 @@
       "term_start": "2025-01-08",
       "term_end": "2026-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/715",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -1635,9 +1635,9 @@
       "term_start": "2025-01-08",
       "term_end": "2026-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/716",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -1647,9 +1647,9 @@
       "term_start": "2025-01-08",
       "term_end": "2026-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/717",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -1659,9 +1659,9 @@
       "term_start": "2025-01-08",
       "term_end": "2026-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/718",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -1671,9 +1671,9 @@
       "term_start": "2025-01-08",
       "term_end": "2026-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/719",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -1683,9 +1683,9 @@
       "term_start": "2025-01-08",
       "term_end": "2025-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/720",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -1695,9 +1695,9 @@
       "term_start": "2025-01-08",
       "term_end": "2025-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/721",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -1707,9 +1707,9 @@
       "term_start": "2025-01-08",
       "term_end": "2025-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/722",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -1719,9 +1719,9 @@
       "term_start": "2025-01-08",
       "term_end": "2025-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/723",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -1731,9 +1731,9 @@
       "term_start": "2025-01-08",
       "term_end": "2025-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/724",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -1743,9 +1743,9 @@
       "term_start": "2025-01-08",
       "term_end": "2025-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/725",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -1755,9 +1755,9 @@
       "term_start": "2025-08-13",
       "term_end": "2026-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/735",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -1767,9 +1767,9 @@
       "term_start": "2025-08-13",
       "term_end": "2026-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/736",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -1779,9 +1779,9 @@
       "term_start": "2025-08-13",
       "term_end": "2026-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/738",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -1791,9 +1791,9 @@
       "term_start": "2025-08-27",
       "term_end": "2026-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/744",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -1803,9 +1803,9 @@
       "term_start": "2025-09-09",
       "term_end": "2025-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/748",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -1815,9 +1815,9 @@
       "term_start": "2025-09-09",
       "term_end": "2025-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/749",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -1827,9 +1827,9 @@
       "term_start": "2025-09-09",
       "term_end": "2025-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/750",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -1839,9 +1839,9 @@
       "term_start": "2026-01-08",
       "term_end": "2026-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/751",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -1851,9 +1851,9 @@
       "term_start": "2026-01-08",
       "term_end": "2026-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/752",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -1863,9 +1863,9 @@
       "term_start": "2026-01-08",
       "term_end": "2026-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/753",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -1875,9 +1875,9 @@
       "term_start": "2026-01-08",
       "term_end": "2026-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/754",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -1887,9 +1887,9 @@
       "term_start": "2026-01-08",
       "term_end": "2026-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/755",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -1899,9 +1899,9 @@
       "term_start": "2026-01-08",
       "term_end": "2026-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/756",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -1911,9 +1911,9 @@
       "term_start": "2026-01-08",
       "term_end": "2026-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/757",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -1923,9 +1923,9 @@
       "term_start": "2026-01-08",
       "term_end": "2026-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/758",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -1935,9 +1935,9 @@
       "term_start": "2026-01-08",
       "term_end": "2026-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/759",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -1947,9 +1947,9 @@
       "term_start": "2026-01-08",
       "term_end": "2026-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/760",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -1959,9 +1959,9 @@
       "term_start": "2026-01-08",
       "term_end": "2026-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/761",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -1971,9 +1971,9 @@
       "term_start": "2026-01-08",
       "term_end": "2026-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/762",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -1983,9 +1983,9 @@
       "term_start": "2026-01-08",
       "term_end": "2026-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/764",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -1995,9 +1995,9 @@
       "term_start": "2026-01-08",
       "term_end": "2026-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/765",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -2007,9 +2007,9 @@
       "term_start": "2026-01-08",
       "term_end": "2026-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/766",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -2019,9 +2019,9 @@
       "term_start": "2026-01-01",
       "term_end": "2026-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/767",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -2031,9 +2031,9 @@
       "term_start": "2026-01-01",
       "term_end": "2026-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/768",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -2043,9 +2043,9 @@
       "term_start": "2026-01-01",
       "term_end": "2026-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/769",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -2055,9 +2055,9 @@
       "term_start": "2026-01-01",
       "term_end": "2026-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/770",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -2067,9 +2067,9 @@
       "term_start": "2026-01-01",
       "term_end": "2026-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/771",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -2079,9 +2079,9 @@
       "term_start": "2026-01-01",
       "term_end": "2026-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/772",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -2091,9 +2091,9 @@
       "term_start": "2026-01-01",
       "term_end": "2026-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/773",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -2103,9 +2103,9 @@
       "term_start": "2025-08-13",
       "term_end": "2026-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/782",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -2115,9 +2115,9 @@
       "term_start": "2025-09-16",
       "term_end": "2026-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/783",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -2127,9 +2127,9 @@
       "term_start": "2025-09-16",
       "term_end": "2026-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/784",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     },
     {
@@ -2139,9 +2139,9 @@
       "term_start": "2025-09-16",
       "term_end": "2026-12-31",
       "source_url": "https://webapi.legistar.com/v1/hennepinmn/officerecords/785",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-03",
-      "verifiedAt": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "verifiedAt": "2026-12-04",
       "verifiedAgainst": "https://webapi.legistar.com/v1/hennepinmn/officerecords"
     }
   ],
@@ -2158,6 +2158,14 @@
       "id": "legistar-hennepinmn-meeting-1501",
       "body_id": "legistar-hennepinmn-body-138",
       "date": "2026-11-10",
+      "agenda_url": null,
+      "minutes_url": null,
+      "video_url": null
+    },
+    {
+      "id": "legistar-hennepinmn-meeting-1511",
+      "body_id": "legistar-hennepinmn-body-138",
+      "date": "2026-12-01",
       "agenda_url": null,
       "minutes_url": null,
       "video_url": null
@@ -2501,6 +2509,14 @@
       "source_url": "https://hennepinmn.legistar.com/LegislationDetail.aspx?ID=8313817&GUID=29FF6A7E-D9D7-4E9E-B6DA-745E276B5859"
     },
     {
+      "id": "legistar-hennepinmn-agendaitem-39103",
+      "meeting_id": "legistar-hennepinmn-meeting-1511",
+      "title": "Neg the assignment and assumption of Agmt A130611 approving the transfer of ownership of property to Mann Companies, with no change to NTE",
+      "file_number": "26-0449",
+      "external_id": "4978",
+      "source_url": "https://hennepinmn.legistar.com/LegislationDetail.aspx?ID=8313831&GUID=715EE390-5915-4BB5-A446-727DDB0BA554"
+    },
+    {
       "id": "legistar-hennepinmn-agendaitem-38238",
       "meeting_id": "legistar-hennepinmn-meeting-1501",
       "title": "Amd 5 to Agmt A177032 with Availity LLC, to add Availity Platform Solutions Provider Portal, Claim Attachments and Prior Authorization Portal, ext end date through 12/31/31, incr NTE by $1,742,000 for a new total NTE of $2,000,000",
@@ -2725,6 +2741,14 @@
       "source_url": "https://hennepinmn.legistar.com/LegislationDetail.aspx?ID=8313928&GUID=EF302C8A-1307-4578-9D42-44ABEC1A3547"
     },
     {
+      "id": "legistar-hennepinmn-agendaitem-39131",
+      "meeting_id": "legistar-hennepinmn-meeting-1511",
+      "title": "Review and approval of Three Rivers Park District 2027 Budget",
+      "file_number": "26-0447",
+      "external_id": "5011",
+      "source_url": "https://hennepinmn.legistar.com/LegislationDetail.aspx?ID=8322828&GUID=5EE5B73E-6DEC-47CF-BB1E-341BB4F87737"
+    },
+    {
       "id": "legistar-hennepinmn-agendaitem-38265",
       "meeting_id": "legistar-hennepinmn-meeting-1501",
       "title": "Healthy Aging Across the Lifespan in Hennepin County, with a Focus on Black/African American and American Indian Boys and Young Men - offered by Commissioner Conley",
@@ -2773,12 +2797,268 @@
       "source_url": "https://hennepinmn.legistar.com/LegislationDetail.aspx?ID=8314156&GUID=B9203E41-E524-4DD4-9D4F-355E9B4F8C67"
     },
     {
+      "id": "legistar-hennepinmn-agendaitem-39061",
+      "meeting_id": "legistar-hennepinmn-meeting-1511",
+      "title": "Amd 2 to Agmt A2613345 with the MN Dept of Health to provide funding to NorthPoint Health and Wellness Center’s Federally Qualified Health Center (FQHC) Subsidy Grant Program, 01/01/27-12/31/27, incr recv by $1,584,490 for a new total recv of $3,430,030..end\n\nResolution:",
+      "file_number": "26-0462",
+      "external_id": "5028",
+      "source_url": "https://hennepinmn.legistar.com/LegislationDetail.aspx?ID=8333171&GUID=6652C7B3-3CD4-4DD0-B5AC-6F62857F1D09"
+    },
+    {
+      "id": "legistar-hennepinmn-agendaitem-39134",
+      "meeting_id": "legistar-hennepinmn-meeting-1511",
+      "title": "Recognition of Hennepin County’s 175th anniversary in 2027",
+      "file_number": "26-0450",
+      "external_id": "5033",
+      "source_url": "https://hennepinmn.legistar.com/LegislationDetail.aspx?ID=8322637&GUID=AABA6D4E-4D77-4A7F-8F07-CC0F756C7450"
+    },
+    {
       "id": "legistar-hennepinmn-agendaitem-38530",
       "meeting_id": "legistar-hennepinmn-meeting-1501",
       "title": "Direct County Administration to implement strategies that prevent, reduce, and mitigate the impact of domestic violence through data-informed decision-making; develop a Hennepin County Domestic Violence Dashboard, build capacity for culturally responsive victim navigation services, resources, and support; establish a Domestic Violence Victim-Survivor Advisory Committee guided by community-driven solutions that increase public awareness and address the most immediate needs of victim-survivors. - Offered by Commissioners Fernando and Conley",
       "file_number": "26-0406 R1",
       "external_id": "5044",
       "source_url": "https://hennepinmn.legistar.com/LegislationDetail.aspx?ID=8318039&GUID=3DC7922C-825E-409B-A464-F0C319B9C44B"
+    },
+    {
+      "id": "legistar-hennepinmn-agendaitem-39062",
+      "meeting_id": "legistar-hennepinmn-meeting-1511",
+      "title": "Amd 5 to Agmt PR00004679 with OptumRx, the county’s self-insured pharmacy benefit plan’s third-party administrator, to include Omada Weight Engage management solution services",
+      "file_number": "26-0452",
+      "external_id": "5048",
+      "source_url": "https://hennepinmn.legistar.com/LegislationDetail.aspx?ID=8333173&GUID=4FFE8D38-A291-47CE-91A3-DF1EB95554AE"
+    },
+    {
+      "id": "legistar-hennepinmn-agendaitem-39063",
+      "meeting_id": "legistar-hennepinmn-meeting-1511",
+      "title": "Hennepin County Youth Activities Grants (HCYAG) Program - Fall 2026 Play Area Grants, Equipment Grants, Lifeguard Services Grants, and Arts & Music Grants totaling $1,309,320",
+      "file_number": "26-0454",
+      "external_id": "5051",
+      "source_url": "https://hennepinmn.legistar.com/LegislationDetail.aspx?ID=8333189&GUID=C285DFC9-005D-460B-84BB-6507DCF1103B"
+    },
+    {
+      "id": "legistar-hennepinmn-agendaitem-39136",
+      "meeting_id": "legistar-hennepinmn-meeting-1511",
+      "title": "Approval of the 2027 Hennepin Healthcare System, Inc. Financial Plan",
+      "file_number": "26-0448",
+      "external_id": "5052",
+      "source_url": "https://hennepinmn.legistar.com/LegislationDetail.aspx?ID=8323534&GUID=57EF82ED-4C88-4707-BD7D-AB38FBA2F937"
+    },
+    {
+      "id": "legistar-hennepinmn-agendaitem-39064",
+      "meeting_id": "legistar-hennepinmn-meeting-1511",
+      "title": "Agmt PR00008873 with TEKsystems, Inc. to provide supplemental administrative staffing services for the Hennepin Health call center, 01/01/27-12/31/29, NTE $400,000",
+      "file_number": "26-0461",
+      "external_id": "5057",
+      "source_url": "https://hennepinmn.legistar.com/LegislationDetail.aspx?ID=8333190&GUID=EFF6A4C1-84CA-48EF-9373-11DE13A821AD"
+    },
+    {
+      "id": "legistar-hennepinmn-agendaitem-39065",
+      "meeting_id": "legistar-hennepinmn-meeting-1511",
+      "title": "Four (4) Agmts with local government agencies to provide work crews from the Sentencing to Service Program, 01/01/27-12/31/27, various contract dates, total combined recv $240,739",
+      "file_number": "26-0475",
+      "external_id": "5058",
+      "source_url": "https://hennepinmn.legistar.com/LegislationDetail.aspx?ID=8333191&GUID=2C6CF2BA-A417-467C-BF80-EE45972AD7D8"
+    },
+    {
+      "id": "legistar-hennepinmn-agendaitem-39066",
+      "meeting_id": "legistar-hennepinmn-meeting-1511",
+      "title": "Adopt revisions to the Hennepin County purchasing rules, including adopting a Responsible Contractor Policy for contract solicitations for construction and building maintenance, repair, and remodeling contracts and building services contracts",
+      "file_number": "26-0455",
+      "external_id": "5059",
+      "source_url": "https://hennepinmn.legistar.com/LegislationDetail.aspx?ID=8328133&GUID=6B75CD53-9A7B-4003-A082-AA711C6CA877"
+    },
+    {
+      "id": "legistar-hennepinmn-agendaitem-39067",
+      "meeting_id": "legistar-hennepinmn-meeting-1511",
+      "title": "Agmt PR00008949 with the State of MN to provide Medical Examiner’s Office with access to the Minnesota Criminal Justice Data Communications Network, 01/01/27-12/31/32, NTE $5,000",
+      "file_number": "26-0460",
+      "external_id": "5060",
+      "source_url": "https://hennepinmn.legistar.com/LegislationDetail.aspx?ID=8333298&GUID=43AEE2FE-97DE-4ACD-ACB4-1C63F2FBC8BB"
+    },
+    {
+      "id": "legistar-hennepinmn-agendaitem-39068",
+      "meeting_id": "legistar-hennepinmn-meeting-1511",
+      "title": "Amd 2 to Agmt A2412241 with the Minneapolis City Attorney’s Office to continue early engagement of high-risk residents, ext end date to 12/31/27, incr recv by $195,200 for a new total recv amt of $630,213",
+      "file_number": "26-0469",
+      "external_id": "5061",
+      "source_url": "https://hennepinmn.legistar.com/LegislationDetail.aspx?ID=8333299&GUID=B9823351-67E3-4997-9F77-E5BABF4F70F5"
+    },
+    {
+      "id": "legistar-hennepinmn-agendaitem-39069",
+      "meeting_id": "legistar-hennepinmn-meeting-1511",
+      "title": "Amd 1 to Grant Contract Number 260367 with MN Dept of Human Services to provide mental health mobile crisis response services, 01/01/27-12/31/28, incr recv by $2,435,346 for a new total recv of $5,421,012",
+      "file_number": "26-0468",
+      "external_id": "5062",
+      "source_url": "https://hennepinmn.legistar.com/LegislationDetail.aspx?ID=8333300&GUID=3979C5DA-A42D-40E8-8E6E-F6B75114172F"
+    },
+    {
+      "id": "legistar-hennepinmn-agendaitem-39054",
+      "meeting_id": "legistar-hennepinmn-meeting-1511",
+      "title": "Professional and Personal Service Agmts/Amds of $100,000 or less which have been approved by Department Director, Assistant/County Administrator. Report Number: 26RAA-15",
+      "file_number": "26N-0046",
+      "external_id": "5063",
+      "source_url": "https://hennepinmn.legistar.com/LegislationDetail.aspx?ID=8333174&GUID=408FE002-3688-4B29-8364-214088E30B01"
+    },
+    {
+      "id": "legistar-hennepinmn-agendaitem-39055",
+      "meeting_id": "legistar-hennepinmn-meeting-1511",
+      "title": "County Receivable contracts approved by the County Administrator during the fourth quarter of 2026. \r\nReport Number 26RAA - 4th Qtr Rec.",
+      "file_number": "26N-0047",
+      "external_id": "5064",
+      "source_url": "https://hennepinmn.legistar.com/LegislationDetail.aspx?ID=8333175&GUID=0DD53B11-3D97-4762-A014-27FFEE11C52A"
+    },
+    {
+      "id": "legistar-hennepinmn-agendaitem-39070",
+      "meeting_id": "legistar-hennepinmn-meeting-1511",
+      "title": "JPA A2613680 with the City of Minneapolis to accept HUD ESG funding for emergency shelter essential services, 01/01/27-12/31/27, $100,000 (recv)",
+      "file_number": "26-0465",
+      "external_id": "5066",
+      "source_url": "https://hennepinmn.legistar.com/LegislationDetail.aspx?ID=8333301&GUID=AB910309-520B-4199-9888-7C5277620CD6"
+    },
+    {
+      "id": "legistar-hennepinmn-agendaitem-39071",
+      "meeting_id": "legistar-hennepinmn-meeting-1511",
+      "title": "Amd 1 to JPA A2513328 with the City of Minneapolis for the provision of Housing Stability area staff, 01/01/26-12/31/28, incr recv by $75,000 for a new total recv of $150,000",
+      "file_number": "26-0466",
+      "external_id": "5068",
+      "source_url": "https://hennepinmn.legistar.com/LegislationDetail.aspx?ID=8333316&GUID=A1F5376F-08F4-47A4-B9C1-FE42BCF6553D"
+    },
+    {
+      "id": "legistar-hennepinmn-agendaitem-39072",
+      "meeting_id": "legistar-hennepinmn-meeting-1511",
+      "title": "JPA A2613696 with the City of Minneapolis to accept HUD ESG funding for rapid rehousing services for people experiencing homelessness, 11/04/26-12/31/27, $318,905 (recv)",
+      "file_number": "26-0464",
+      "external_id": "5069",
+      "source_url": "https://hennepinmn.legistar.com/LegislationDetail.aspx?ID=8333317&GUID=A0ACBF4D-FC15-485B-A967-1DA11A6653CF"
+    },
+    {
+      "id": "legistar-hennepinmn-agendaitem-39073",
+      "meeting_id": "legistar-hennepinmn-meeting-1511",
+      "title": "Amds to agmts with three (3) agencies to continue participation in the Mental Health Alternative Response Team or Co-Response Program, extending end dates to 12/31/28, incr recv by various amounts for each agency",
+      "file_number": "26-0470",
+      "external_id": "5070",
+      "source_url": "https://hennepinmn.legistar.com/LegislationDetail.aspx?ID=8333340&GUID=CD3389F9-CD49-4A6D-8C81-0732EF850876"
+    },
+    {
+      "id": "legistar-hennepinmn-agendaitem-39049",
+      "meeting_id": "legistar-hennepinmn-meeting-1511",
+      "title": "November 10, 2026 Meeting Minutes",
+      "file_number": "TMP-26-0958",
+      "external_id": "5071",
+      "source_url": "https://hennepinmn.legistar.com/LegislationDetail.aspx?ID=8329624&GUID=10E3189C-8ED7-4E50-AA33-B5F115304B6D"
+    },
+    {
+      "id": "legistar-hennepinmn-agendaitem-39074",
+      "meeting_id": "legistar-hennepinmn-meeting-1511",
+      "title": "Amds to eleven (11) agmts with eighteen (18) agencies to continue services of the Hennepin County Embedded Social Worker Program, ext end dates to 12/31/27 or 12/31/28, incr recv by various amounts",
+      "file_number": "26-0471",
+      "external_id": "5073",
+      "source_url": "https://hennepinmn.legistar.com/LegislationDetail.aspx?ID=8333368&GUID=477B2E4C-BA97-4A70-A56D-BCEEDC5B6D96"
+    },
+    {
+      "id": "legistar-hennepinmn-agendaitem-39075",
+      "meeting_id": "legistar-hennepinmn-meeting-1511",
+      "title": "Agmt PR00008955 with Restorative Justice Community Action to provide restorative justice services, 01/01/27-12/31/27, NTE $60,000",
+      "file_number": "26-0474",
+      "external_id": "5074",
+      "source_url": "https://hennepinmn.legistar.com/LegislationDetail.aspx?ID=8333425&GUID=A4FE01F4-62BF-4F93-B006-3494075A6E3B"
+    },
+    {
+      "id": "legistar-hennepinmn-agendaitem-39076",
+      "meeting_id": "legistar-hennepinmn-meeting-1511",
+      "title": "Amd 2 to Agmt A2513160 Master Contract with the City of Minneapolis to receive funding for programs and services, ext end date to 12/31/28; incr recv by $10,000,000 for a new total recv amt of $14,770,000",
+      "file_number": "26-0467",
+      "external_id": "5075",
+      "source_url": "https://hennepinmn.legistar.com/LegislationDetail.aspx?ID=8333341&GUID=68E6CFE9-00E3-462A-8948-FAC0D70F4CF5"
+    },
+    {
+      "id": "legistar-hennepinmn-agendaitem-39077",
+      "meeting_id": "legistar-hennepinmn-meeting-1511",
+      "title": "Amd 3 to Agmt A2010342 with the Metropolitan County Consortium (MCC), State of Minnesota to amend a cooperative agreement to provide administrative services for nonemergency medical transportation (NEMT) and related services among the 13 county MCC region, incr recv by $100,000 with no change to dates",
+      "file_number": "26-0472",
+      "external_id": "5084",
+      "source_url": "https://hennepinmn.legistar.com/LegislationDetail.aspx?ID=8333389&GUID=6666DF92-947C-4F2F-B53B-726CC694108B"
+    },
+    {
+      "id": "legistar-hennepinmn-agendaitem-39078",
+      "meeting_id": "legistar-hennepinmn-meeting-1511",
+      "title": "Agmt A2613573 with the Metropolitan County Consortium (MCC), State of Minnesota for the return of funds which were deposited to Hennepin County as a cash flow measure to support the joint administration of nonemergency medical transportation services among the 13 county MCC region, NTE 207,255.12",
+      "file_number": "26-0473",
+      "external_id": "5085",
+      "source_url": "https://hennepinmn.legistar.com/LegislationDetail.aspx?ID=8333390&GUID=BCDF595D-C399-46A4-9056-556886C7BB78"
+    },
+    {
+      "id": "legistar-hennepinmn-agendaitem-39079",
+      "meeting_id": "legistar-hennepinmn-meeting-1511",
+      "title": "Human Services & Public Health resolution, including contracts and amendments to contracts with provider - 2616",
+      "file_number": "26-0463",
+      "external_id": "5086",
+      "source_url": "https://hennepinmn.legistar.com/LegislationDetail.aspx?ID=8333176&GUID=5C04B8CD-60B4-411A-848F-3D823788E67D"
+    },
+    {
+      "id": "legistar-hennepinmn-agendaitem-39056",
+      "meeting_id": "legistar-hennepinmn-meeting-1511",
+      "title": "Claim/Summons - 1. Steve Torell - RE: Steve Torell Motor Vehicle Damage Claim.",
+      "file_number": "26N-0048",
+      "external_id": "5087",
+      "source_url": "https://hennepinmn.legistar.com/LegislationDetail.aspx?ID=8333006&GUID=93E6B6AE-1688-40A4-9FEA-C29B15F6B182"
+    },
+    {
+      "id": "legistar-hennepinmn-agendaitem-39080",
+      "meeting_id": "legistar-hennepinmn-meeting-1511",
+      "title": "Approve the governing Bylaws (Eleventh Version) of county-owned subsidiary Hennepin Healthcare System, Inc.",
+      "file_number": "26-0457",
+      "external_id": "5089",
+      "source_url": "https://hennepinmn.legistar.com/LegislationDetail.aspx?ID=8333634&GUID=FE92A923-5045-4A3A-900E-68F804298D9C"
+    },
+    {
+      "id": "legistar-hennepinmn-agendaitem-39081",
+      "meeting_id": "legistar-hennepinmn-meeting-1511",
+      "title": "Approve Third Operating and Funding Agreement (A2613705) with county-owned subsidiary Hennepin Healthcare System, Inc.",
+      "file_number": "26-0458",
+      "external_id": "5090",
+      "source_url": "https://hennepinmn.legistar.com/LegislationDetail.aspx?ID=8333635&GUID=3A4E386A-A0ED-442A-BDB2-741552C5EC10"
+    },
+    {
+      "id": "legistar-hennepinmn-agendaitem-39082",
+      "meeting_id": "legistar-hennepinmn-meeting-1511",
+      "title": "Amds to Agmts PR00008098, PR00008099, and PR000081027 for anti-displacement efforts",
+      "file_number": "26-0451",
+      "external_id": "5094",
+      "source_url": "https://hennepinmn.legistar.com/LegislationDetail.aspx?ID=8333178&GUID=7517E126-8F80-4D31-A142-0D33F93B7240"
+    },
+    {
+      "id": "legistar-hennepinmn-agendaitem-39083",
+      "meeting_id": "legistar-hennepinmn-meeting-1511",
+      "title": "Authorize supplemental appropriation to amend the 2026 Sheriff’s Office department budget",
+      "file_number": "26-0453",
+      "external_id": "5096",
+      "source_url": "https://hennepinmn.legistar.com/LegislationDetail.aspx?ID=8333440&GUID=8262B99A-9058-4C96-9B29-B1772CE5EE4E"
+    },
+    {
+      "id": "legistar-hennepinmn-agendaitem-39084",
+      "meeting_id": "legistar-hennepinmn-meeting-1511",
+      "title": "Updating sustainable purchasing and green meeting policies and practices to better align with climate and zero waste goals - offered by Commissioner Conley",
+      "file_number": "26-0456",
+      "external_id": "5098",
+      "source_url": "https://hennepinmn.legistar.com/LegislationDetail.aspx?ID=8333636&GUID=E76D504D-C632-48E8-81C0-EB1F9E4EE24A"
+    },
+    {
+      "id": "legistar-hennepinmn-agendaitem-39085",
+      "meeting_id": "legistar-hennepinmn-meeting-1511",
+      "title": "Recognizing the Hennepin County Attorney’s Office for issuing more than 1000 U visa and T visa Certifications and Adult Representation Services’ legal representation for advancing equitable access to justice - offered by Commissioners Conley and Lunde",
+      "file_number": "26-0477",
+      "external_id": "5099",
+      "source_url": "https://hennepinmn.legistar.com/LegislationDetail.aspx?ID=8333143&GUID=8A1B0ED2-CDBF-4B78-80CD-C1BFAE2CB992"
+    },
+    {
+      "id": "legistar-hennepinmn-agendaitem-39143",
+      "meeting_id": "legistar-hennepinmn-meeting-1511",
+      "title": "Appoint reconstituted corporate board of county-owned subsidiary Hennepin Healthcare System, Inc.",
+      "file_number": "26-0459",
+      "external_id": "5100",
+      "source_url": "https://hennepinmn.legistar.com/LegislationDetail.aspx?ID=8333786&GUID=E88D0BE6-03E3-43AF-8F82-617D86849F47"
     }
   ],
   "voteEvents": [
@@ -3035,6 +3315,12 @@
       "date": "2026-11-10"
     },
     {
+      "id": "legistar-hennepinmn-voteevent-39103",
+      "agenda_item_id": "legistar-hennepinmn-agendaitem-39103",
+      "result": "Pass",
+      "date": "2026-12-01"
+    },
+    {
       "id": "legistar-hennepinmn-voteevent-38238",
       "agenda_item_id": "legistar-hennepinmn-agendaitem-38238",
       "result": "Pass",
@@ -3203,6 +3489,12 @@
       "date": "2026-11-10"
     },
     {
+      "id": "legistar-hennepinmn-voteevent-39131",
+      "agenda_item_id": "legistar-hennepinmn-agendaitem-39131",
+      "result": "Pass",
+      "date": "2026-12-01"
+    },
+    {
       "id": "legistar-hennepinmn-voteevent-38265",
       "agenda_item_id": "legistar-hennepinmn-agendaitem-38265",
       "result": "Pass",
@@ -3239,10 +3531,202 @@
       "date": "2026-11-10"
     },
     {
+      "id": "legistar-hennepinmn-voteevent-39061",
+      "agenda_item_id": "legistar-hennepinmn-agendaitem-39061",
+      "result": "Pass",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "legistar-hennepinmn-voteevent-39134",
+      "agenda_item_id": "legistar-hennepinmn-agendaitem-39134",
+      "result": "Pass",
+      "date": "2026-12-01"
+    },
+    {
       "id": "legistar-hennepinmn-voteevent-38530",
       "agenda_item_id": "legistar-hennepinmn-agendaitem-38530",
       "result": "Pass",
       "date": "2026-11-10"
+    },
+    {
+      "id": "legistar-hennepinmn-voteevent-39062",
+      "agenda_item_id": "legistar-hennepinmn-agendaitem-39062",
+      "result": "Pass",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "legistar-hennepinmn-voteevent-39063",
+      "agenda_item_id": "legistar-hennepinmn-agendaitem-39063",
+      "result": "Pass",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "legistar-hennepinmn-voteevent-39136",
+      "agenda_item_id": "legistar-hennepinmn-agendaitem-39136",
+      "result": "Pass",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "legistar-hennepinmn-voteevent-39064",
+      "agenda_item_id": "legistar-hennepinmn-agendaitem-39064",
+      "result": "Pass",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "legistar-hennepinmn-voteevent-39065",
+      "agenda_item_id": "legistar-hennepinmn-agendaitem-39065",
+      "result": "Pass",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "legistar-hennepinmn-voteevent-39066",
+      "agenda_item_id": "legistar-hennepinmn-agendaitem-39066",
+      "result": "Pass",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "legistar-hennepinmn-voteevent-39067",
+      "agenda_item_id": "legistar-hennepinmn-agendaitem-39067",
+      "result": "Pass",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "legistar-hennepinmn-voteevent-39068",
+      "agenda_item_id": "legistar-hennepinmn-agendaitem-39068",
+      "result": "Pass",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "legistar-hennepinmn-voteevent-39069",
+      "agenda_item_id": "legistar-hennepinmn-agendaitem-39069",
+      "result": "Pass",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "legistar-hennepinmn-voteevent-39054",
+      "agenda_item_id": "legistar-hennepinmn-agendaitem-39054",
+      "result": "Pass",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "legistar-hennepinmn-voteevent-39055",
+      "agenda_item_id": "legistar-hennepinmn-agendaitem-39055",
+      "result": "Pass",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "legistar-hennepinmn-voteevent-39070",
+      "agenda_item_id": "legistar-hennepinmn-agendaitem-39070",
+      "result": "Pass",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "legistar-hennepinmn-voteevent-39071",
+      "agenda_item_id": "legistar-hennepinmn-agendaitem-39071",
+      "result": "Pass",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "legistar-hennepinmn-voteevent-39072",
+      "agenda_item_id": "legistar-hennepinmn-agendaitem-39072",
+      "result": "Pass",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "legistar-hennepinmn-voteevent-39073",
+      "agenda_item_id": "legistar-hennepinmn-agendaitem-39073",
+      "result": "Pass",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "legistar-hennepinmn-voteevent-39049",
+      "agenda_item_id": "legistar-hennepinmn-agendaitem-39049",
+      "result": "Pass",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "legistar-hennepinmn-voteevent-39074",
+      "agenda_item_id": "legistar-hennepinmn-agendaitem-39074",
+      "result": "Pass",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "legistar-hennepinmn-voteevent-39075",
+      "agenda_item_id": "legistar-hennepinmn-agendaitem-39075",
+      "result": "Pass",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "legistar-hennepinmn-voteevent-39076",
+      "agenda_item_id": "legistar-hennepinmn-agendaitem-39076",
+      "result": "Pass",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "legistar-hennepinmn-voteevent-39077",
+      "agenda_item_id": "legistar-hennepinmn-agendaitem-39077",
+      "result": "Pass",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "legistar-hennepinmn-voteevent-39078",
+      "agenda_item_id": "legistar-hennepinmn-agendaitem-39078",
+      "result": "Pass",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "legistar-hennepinmn-voteevent-39079",
+      "agenda_item_id": "legistar-hennepinmn-agendaitem-39079",
+      "result": "Pass",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "legistar-hennepinmn-voteevent-39056",
+      "agenda_item_id": "legistar-hennepinmn-agendaitem-39056",
+      "result": "Pass",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "legistar-hennepinmn-voteevent-39080",
+      "agenda_item_id": "legistar-hennepinmn-agendaitem-39080",
+      "result": "Pass",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "legistar-hennepinmn-voteevent-39081",
+      "agenda_item_id": "legistar-hennepinmn-agendaitem-39081",
+      "result": "Pass",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "legistar-hennepinmn-voteevent-39082",
+      "agenda_item_id": "legistar-hennepinmn-agendaitem-39082",
+      "result": "Pass",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "legistar-hennepinmn-voteevent-39083",
+      "agenda_item_id": "legistar-hennepinmn-agendaitem-39083",
+      "result": "Pass",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "legistar-hennepinmn-voteevent-39084",
+      "agenda_item_id": "legistar-hennepinmn-agendaitem-39084",
+      "result": "Pass",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "legistar-hennepinmn-voteevent-39085",
+      "agenda_item_id": "legistar-hennepinmn-agendaitem-39085",
+      "result": "Pass",
+      "date": "2026-12-01"
+    },
+    {
+      "id": "legistar-hennepinmn-voteevent-39143",
+      "agenda_item_id": "legistar-hennepinmn-agendaitem-39143",
+      "result": "Pass",
+      "date": "2026-12-01"
     }
   ],
   "votes": [],
@@ -3251,7 +3735,7 @@
     "officerecords rows dropped for lacking a recognized officeholder title (staff/clerk/unclassified roles, per AGENTS.md §1b) — titles seen and dropped: (blank).",
     "officerecords rows dropped for belonging to a non-governing/internal body: Clerk to the Board, Do not use.",
     "Office here models 'membership in a Legistar body under a given title', not a per-seat/ward electoral district — these two clients' officerecords endpoint does not expose per-seat identifiers. See wards.geojson / commissioners.geojson for seat-level geography.",
-    "Votes ingested only for the most recent 60 days (from 2026-10-04) — the current term on Board of Hennepin County Commissioners began 2019-01-08, but a full-term backfill was not run in this pass to stay within a good-citizen request budget (AGENTS.md §2.2). Run this ingest on a recurring schedule to accumulate full-term coverage incrementally.",
+    "Votes ingested only for the most recent 60 days (from 2026-10-05) — the current term on Board of Hennepin County Commissioners began 2019-01-08, but a full-term backfill was not run in this pass to stay within a good-citizen request budget (AGENTS.md §2.2). Run this ingest on a recurring schedule to accumulate full-term coverage incrementally.",
     "Unmapped Legistar VoteValueName value(s) dropped from Vote[] for hennepinmn (not counted toward any tally): Aye."
   ]
 }
