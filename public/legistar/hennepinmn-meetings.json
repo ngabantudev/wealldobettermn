@@ -2,22 +2,22 @@
   "schemaVersion": 1,
   "client": "hennepinmn",
   "jurisdiction": "Hennepin County Board",
-  "generatedAt": "2026-12-04T20:34:18.668Z",
+  "generatedAt": "2026-12-05T20:09:00.091Z",
   "status": "ingested",
-  "note": "4 meeting(s) (4/4 event(s) in window) and 128 agenda item(s) ingested for 2026-11-20–2027-03-04.",
+  "note": "4 meeting(s) (4/4 event(s) in window) and 128 agenda item(s) ingested for 2026-11-21–2027-03-05.",
   "provenance": {
     "primarySourceUrl": "https://webapi.legistar.com/v1/hennepinmn/events",
     "sourceAgency": "Hennepin County Board",
     "documentType": "Legistar Web API — Events/EventItems",
     "documentId": null,
     "issuedDate": null,
-    "fetchedAt": "2026-12-04T20:34:18.668Z",
+    "fetchedAt": "2026-12-05T20:09:00.091Z",
     "licence": "Public records served via Legistar InSite; no separate machine-reuse licence published by the host jurisdiction as of this writing.",
-    "contentHash": "0660f2cea8c9e7c60c3c22853f2336d5153ee897d896110467895922bf0c6dfd"
+    "contentHash": "0732f2ed8a2b9042e89a54c341272b5f466ab58eaa9c2c3ef5fc05edef9efe44"
   },
   "window": {
-    "startIso": "2026-11-20",
-    "endIso": "2027-03-04"
+    "startIso": "2026-11-21",
+    "endIso": "2027-03-05"
   },
   "meetings": [
     {
@@ -1876,7 +1876,7 @@
     "removedIds": [],
     "changed": []
   },
-  "previousGeneratedAt": "2026-12-03T14:49:09.409Z",
+  "previousGeneratedAt": "2026-12-04T20:34:18.668Z",
   "knownGaps": [
     "Consent-agenda flagging uses Legistar's own EventItemConsent field only (43 of 128 agenda item(s) in this window flagged). \"No discussion\" / \"no public comment\" are NOT flagged — this API exposes no comparably reliable field for either, and AGENTS.md §3.3 rules out inferring one from absence."
   ]
