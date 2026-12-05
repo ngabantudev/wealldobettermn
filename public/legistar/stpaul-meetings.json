@@ -2,22 +2,22 @@
   "schemaVersion": 1,
   "client": "stpaul",
   "jurisdiction": "St. Paul City Council",
-  "generatedAt": "2026-12-04T20:32:50.336Z",
+  "generatedAt": "2026-12-05T20:07:36.989Z",
   "status": "ingested",
-  "note": "15 meeting(s) (15/15 event(s) in window) and 234 agenda item(s) ingested for 2026-11-20–2027-03-04.",
+  "note": "16 meeting(s) (16/16 event(s) in window) and 239 agenda item(s) ingested for 2026-11-21–2027-03-05.",
   "provenance": {
     "primarySourceUrl": "https://webapi.legistar.com/v1/stpaul/events",
     "sourceAgency": "St. Paul City Council",
     "documentType": "Legistar Web API — Events/EventItems",
     "documentId": null,
     "issuedDate": null,
-    "fetchedAt": "2026-12-04T20:32:50.336Z",
+    "fetchedAt": "2026-12-05T20:07:36.989Z",
     "licence": "Public records served via Legistar InSite; no separate machine-reuse licence published by the host jurisdiction as of this writing.",
-    "contentHash": "2cc3f78c8c16532bd763f553dfaa8579e54d40815c3b41dacf8cb3ab8056a93b"
+    "contentHash": "880cb6c3e3e921cb9f7418bcd92ddc94379deb42dfa94ec4868b83ec7d149287"
   },
   "window": {
-    "startIso": "2026-11-20",
-    "endIso": "2027-03-04"
+    "startIso": "2026-11-21",
+    "endIso": "2027-03-05"
   },
   "meetings": [
     {
@@ -638,6 +638,57 @@
           "id": 7108,
           "name": "Molly Coleman",
           "type": "Commissioner"
+        }
+      ]
+    },
+    {
+      "id": "legistar-stpaul-meeting-7853",
+      "body_id": "legistar-stpaul-body-247",
+      "bodyName": "Public Safety Committee",
+      "date": "2026-12-09",
+      "time": "11:30",
+      "location": "Council Chambers, City Hall",
+      "agendaStatus": "Final",
+      "agendaUrl": "https://legistar1.granicus.com/StPaul/meetings/2026/12/7853_A_Public_Safety_Committee_26-12-09_ADA_Meeting_Agenda.pdf",
+      "minutesUrl": null,
+      "videoStatus": "Public",
+      "sourceUrl": "https://stpaul.legistar.com/MeetingDetail.aspx?LEGID=7853&GID=125&G=EDAB5C5F-1041-4DF4-A894-59E957785E36",
+      "lastModifiedUtc": "2026-12-04T21:17:47.093",
+      "members": [
+        {
+          "id": 7038,
+          "name": "Anika Bowie",
+          "type": "Councilmember"
+        },
+        {
+          "id": 6692,
+          "name": "Rebecca Noecker",
+          "type": "Councilmember"
+        },
+        {
+          "id": 7039,
+          "name": "Saura Jost",
+          "type": "Councilmember"
+        },
+        {
+          "id": 6785,
+          "name": "HwaJeong Kim",
+          "type": "Councilmember"
+        },
+        {
+          "id": 6859,
+          "name": "Nelsie Yang",
+          "type": "Councilmember"
+        },
+        {
+          "id": 7040,
+          "name": "Cheniqua Johnson",
+          "type": "Councilmember"
+        },
+        {
+          "id": 7108,
+          "name": "Molly Coleman",
+          "type": "Councilmember"
         }
       ]
     }
@@ -3684,42 +3735,82 @@
       "matterFile": null,
       "matterId": null,
       "matterType": null
+    },
+    {
+      "id": "legistar-stpaul-eventitem-219641",
+      "meeting_id": "legistar-stpaul-meeting-7853",
+      "sequence": 1,
+      "agendaNumber": null,
+      "title": "Roll Call",
+      "isConsent": false,
+      "actionName": null,
+      "passedFlagName": null,
+      "matterFile": null,
+      "matterId": null,
+      "matterType": null
+    },
+    {
+      "id": "legistar-stpaul-eventitem-219642",
+      "meeting_id": "legistar-stpaul-meeting-7853",
+      "sequence": 2,
+      "agendaNumber": null,
+      "title": "Approval of Minutes",
+      "isConsent": false,
+      "actionName": null,
+      "passedFlagName": null,
+      "matterFile": null,
+      "matterId": null,
+      "matterType": null
+    },
+    {
+      "id": "legistar-stpaul-eventitem-219644",
+      "meeting_id": "legistar-stpaul-meeting-7853",
+      "sequence": 4,
+      "agendaNumber": null,
+      "title": "Discussion",
+      "isConsent": false,
+      "actionName": null,
+      "passedFlagName": null,
+      "matterFile": null,
+      "matterId": null,
+      "matterType": null
+    },
+    {
+      "id": "legistar-stpaul-eventitem-219655",
+      "meeting_id": "legistar-stpaul-meeting-7853",
+      "sequence": 3,
+      "agendaNumber": "1",
+      "title": "Chicago's Office of Police Accountability (COPA) - Virtual presentation",
+      "isConsent": false,
+      "actionName": null,
+      "passedFlagName": null,
+      "matterFile": "SR 26-275",
+      "matterId": 53433,
+      "matterType": "Staff Report"
+    },
+    {
+      "id": "legistar-stpaul-eventitem-219657",
+      "meeting_id": "legistar-stpaul-meeting-7853",
+      "sequence": 5,
+      "agendaNumber": null,
+      "title": "Adjournment",
+      "isConsent": false,
+      "actionName": null,
+      "passedFlagName": null,
+      "matterFile": null,
+      "matterId": null,
+      "matterType": null
     }
   ],
   "diff": {
     "addedIds": [
-      "legistar-stpaul-meeting-7845",
-      "legistar-stpaul-meeting-7847",
-      "legistar-stpaul-meeting-7849",
-      "legistar-stpaul-meeting-7851",
-      "legistar-stpaul-meeting-7852"
+      "legistar-stpaul-meeting-7853"
     ],
-    "removedIds": [
-      "legistar-stpaul-meeting-7833"
-    ],
-    "changed": [
-      {
-        "id": "legistar-stpaul-meeting-7839",
-        "field": "minutesUrl",
-        "from": null,
-        "to": "https://legistar1.granicus.com/StPaul/meetings/2026/12/7839_M_Legislative_Hearings_26-12-01_Meeting_Minutes_-_Action_Only.pdf"
-      },
-      {
-        "id": "legistar-stpaul-meeting-7840",
-        "field": "minutesUrl",
-        "from": null,
-        "to": "https://legistar1.granicus.com/StPaul/meetings/2026/12/7840_M_City_Council_26-12-02_Meeting_Minutes_-_Action_Only.pdf"
-      },
-      {
-        "id": "legistar-stpaul-meeting-7841",
-        "field": "minutesUrl",
-        "from": null,
-        "to": "https://legistar1.granicus.com/StPaul/meetings/2026/12/7841_M_Housing___Redevelopment_Authority_26-12-02_Meeting_Minutes.pdf"
-      }
-    ]
+    "removedIds": [],
+    "changed": []
   },
-  "previousGeneratedAt": "2026-12-03T14:47:59.449Z",
+  "previousGeneratedAt": "2026-12-04T20:32:50.336Z",
   "knownGaps": [
-    "Consent-agenda flagging uses Legistar's own EventItemConsent field only (16 of 234 agenda item(s) in this window flagged). \"No discussion\" / \"no public comment\" are NOT flagged — this API exposes no comparably reliable field for either, and AGENTS.md §3.3 rules out inferring one from absence."
+    "Consent-agenda flagging uses Legistar's own EventItemConsent field only (16 of 239 agenda item(s) in this window flagged). \"No discussion\" / \"no public comment\" are NOT flagged — this API exposes no comparably reliable field for either, and AGENTS.md §3.3 rules out inferring one from absence."
   ]
 }
