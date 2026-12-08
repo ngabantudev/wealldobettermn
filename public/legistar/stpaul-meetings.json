@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "client": "stpaul",
   "jurisdiction": "St. Paul City Council",
-  "generatedAt": "2026-12-06T20:05:41.500Z",
-  "status": "unreachable",
-  "note": "Meetings ingest run failed at 2026-12-06T20:05:41.499Z: [legistar:stpaul] HTTP 500 Internal Server Error for events",
+  "generatedAt": "2026-12-08T01:36:19.046Z",
+  "status": "auth_required",
+  "note": "Meetings ingest run failed at 2026-12-08T01:36:19.046Z: [legistar:stpaul] HTTP 403 — this client requires a token. Set LEGISTAR_TOKEN_STPAUL (or LEGISTAR_TOKEN) and re-run.",
   "provenance": {
     "primarySourceUrl": "https://webapi.legistar.com/v1/stpaul/events",
     "sourceAgency": "St. Paul City Council",
@@ -21,6 +21,6 @@
   "diff": null,
   "previousGeneratedAt": null,
   "knownGaps": [
-    "Meetings ingest run failed at 2026-12-06T20:05:41.499Z: [legistar:stpaul] HTTP 500 Internal Server Error for events"
+    "Meetings ingest run failed at 2026-12-08T01:36:19.046Z: [legistar:stpaul] HTTP 403 — this client requires a token. Set LEGISTAR_TOKEN_STPAUL (or LEGISTAR_TOKEN) and re-run."
   ]
 }
