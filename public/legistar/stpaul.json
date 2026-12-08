@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "client": "stpaul",
   "jurisdiction": "St. Paul City Council",
-  "generatedAt": "2026-12-08T01:36:18.993Z",
+  "generatedAt": "2026-12-08T23:19:41.788Z",
   "status": "auth_required",
-  "note": "Full-ingest run failed at 2026-12-08T01:36:18.993Z: [legistar:stpaul] HTTP 403 — this client requires a token. Set LEGISTAR_TOKEN_STPAUL (or LEGISTAR_TOKEN) and re-run.",
+  "note": "Full-ingest run failed at 2026-12-08T23:19:41.788Z: [legistar:stpaul] HTTP 403 — this client requires a token. Set LEGISTAR_TOKEN_STPAUL (or LEGISTAR_TOKEN) and re-run.",
   "provenance": {
     "primarySourceUrl": "https://webapi.legistar.com/v1/stpaul",
     "sourceAgency": "St. Paul City Council",
@@ -18,6 +18,6 @@
   "holdings": [],
   "knownGaps": [
     "Full persons/bodies/officerecords ingest not yet implemented — this file is a Phase 4 scaffold placeholder, not a coverage claim.",
-    "Full-ingest run failed at 2026-12-08T01:36:18.993Z: [legistar:stpaul] HTTP 403 — this client requires a token. Set LEGISTAR_TOKEN_STPAUL (or LEGISTAR_TOKEN) and re-run."
+    "Full-ingest run failed at 2026-12-08T23:19:41.788Z: [legistar:stpaul] HTTP 403 — this client requires a token. Set LEGISTAR_TOKEN_STPAUL (or LEGISTAR_TOKEN) and re-run."
   ]
 }
