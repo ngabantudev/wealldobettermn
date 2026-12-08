@@ -2,9 +2,9 @@
   "schemaVersion": 1,
   "client": "hennepinmn",
   "jurisdiction": "Hennepin County Board",
-  "generatedAt": "2026-12-06T20:05:41.579Z",
-  "status": "unreachable",
-  "note": "Meetings ingest run failed at 2026-12-06T20:05:41.579Z: [legistar:hennepinmn] HTTP 500 Internal Server Error for events",
+  "generatedAt": "2026-12-08T01:36:19.142Z",
+  "status": "auth_required",
+  "note": "Meetings ingest run failed at 2026-12-08T01:36:19.142Z: [legistar:hennepinmn] HTTP 403 — this client requires a token. Set LEGISTAR_TOKEN_HENNEPINMN (or LEGISTAR_TOKEN) and re-run.",
   "provenance": {
     "primarySourceUrl": "https://webapi.legistar.com/v1/hennepinmn/events",
     "sourceAgency": "Hennepin County Board",
@@ -21,6 +21,6 @@
   "diff": null,
   "previousGeneratedAt": null,
   "knownGaps": [
-    "Meetings ingest run failed at 2026-12-06T20:05:41.579Z: [legistar:hennepinmn] HTTP 500 Internal Server Error for events"
+    "Meetings ingest run failed at 2026-12-08T01:36:19.142Z: [legistar:hennepinmn] HTTP 403 — this client requires a token. Set LEGISTAR_TOKEN_HENNEPINMN (or LEGISTAR_TOKEN) and re-run."
   ]
 }
