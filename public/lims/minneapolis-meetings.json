@@ -2,147 +2,24 @@
   "schemaVersion": 1,
   "client": "minneapolis",
   "jurisdiction": "Minneapolis City Council",
-  "generatedAt": "2026-12-08T23:19:52.514Z",
+  "generatedAt": "2026-12-10T02:40:45.874Z",
   "status": "ingested",
-  "note": "97 meeting(s) and 222 agenda item(s) ingested for 2026-11-24–2027-03-08.",
+  "note": "97 meeting(s) and 221 agenda item(s) ingested for 2026-11-26–2027-03-10.",
   "provenance": {
     "primarySourceUrl": "https://lims.minneapolismn.gov/",
     "sourceAgency": "City of Minneapolis, Office of the City Clerk",
     "documentType": "LIMS API v1 — meetingCalendar/FileItemSearch",
     "documentId": null,
     "issuedDate": null,
-    "fetchedAt": "2026-12-08T23:19:52.514Z",
+    "fetchedAt": "2026-12-10T02:40:45.874Z",
     "licence": "Public records served via the City of Minneapolis LIMS API; no separate machine-reuse licence published as of this writing.",
     "contentHash": null
   },
   "window": {
-    "startIso": "2026-11-24",
-    "endIso": "2027-03-08"
+    "startIso": "2026-11-26",
+    "endIso": "2027-03-10"
   },
   "meetings": [
-    {
-      "id": "lims-minneapolis-meeting-civil-service-commission-2026-11-24T14:00:00",
-      "body_id": "lims-minneapolis-body-civil-service-commission",
-      "bodyName": "Civil Service Commission",
-      "date": "2026-11-24",
-      "time": "14:00",
-      "location": null,
-      "agendaStatus": "Cancelled",
-      "agendaUrl": "https://lims.minneapolismn.gov/Agenda/CSC/",
-      "minutesUrl": null,
-      "videoStatus": null,
-      "sourceUrl": "https://lims.minneapolismn.gov/Agenda/CSC/",
-      "lastModifiedUtc": null,
-      "members": [
-        {
-          "id": 6964,
-          "name": "Candace Falk",
-          "type": "ABC Member"
-        },
-        {
-          "id": 6965,
-          "name": "William Walker Jr",
-          "type": "ABC Member"
-        }
-      ]
-    },
-    {
-      "id": "lims-minneapolis-meeting-charter-commission-amendment-review-committee-2026-11-24T16:00:00",
-      "body_id": "lims-minneapolis-body-charter-commission-amendment-review-committee",
-      "bodyName": "Charter Commission Amendment Review Committee",
-      "date": "2026-11-24",
-      "time": "16:00",
-      "location": null,
-      "agendaStatus": null,
-      "agendaUrl": "https://lims.minneapolismn.gov/Agenda/charter-arc/16377",
-      "minutesUrl": null,
-      "videoStatus": null,
-      "sourceUrl": "https://lims.minneapolismn.gov/Agenda/charter-arc/16377",
-      "lastModifiedUtc": null,
-      "members": [
-        {
-          "id": 323,
-          "name": "Matt Perry",
-          "type": "Council Member"
-        },
-        {
-          "id": 326,
-          "name": "Barry Clegg",
-          "type": "Council Member"
-        },
-        {
-          "id": 347,
-          "name": "Andrea Rubenstein",
-          "type": "Council Member"
-        },
-        {
-          "id": 348,
-          "name": "Andrew Kozak",
-          "type": "Chair"
-        },
-        {
-          "id": 4267,
-          "name": "Peter Ginder",
-          "type": "Vice-Chair"
-        },
-        {
-          "id": 5883,
-          "name": "Julie Doherty",
-          "type": "Council Member"
-        },
-        {
-          "id": 5884,
-          "name": "Sherri Boone",
-          "type": "Council Member"
-        },
-        {
-          "id": 6531,
-          "name": "Mariam DeMello",
-          "type": "Council Member"
-        },
-        {
-          "id": 7020,
-          "name": "Ben Cooper",
-          "type": "Council Member"
-        }
-      ]
-    },
-    {
-      "id": "lims-minneapolis-meeting-public-health-advisory-committee-2026-11-24T17:00:00",
-      "body_id": "lims-minneapolis-body-public-health-advisory-committee",
-      "bodyName": "Public Health Advisory Committee",
-      "date": "2026-11-24",
-      "time": "17:00",
-      "location": null,
-      "agendaStatus": null,
-      "agendaUrl": "https://lims.minneapolismn.gov/Agenda/PHAC/16375",
-      "minutesUrl": null,
-      "videoStatus": null,
-      "sourceUrl": "https://lims.minneapolismn.gov/Agenda/PHAC/16375",
-      "lastModifiedUtc": null,
-      "members": [
-        {
-          "id": 7007,
-          "name": "Hannaan Shire",
-          "type": "ABC Member"
-        },
-        {
-          "id": 7008,
-          "name": "Mariam Warsame",
-          "type": "ABC Member"
-        },
-        {
-          "id": 7009,
-          "name": "Christy Yoon",
-          "type": "ABC Member"
-        },
-        {
-          "id": 7010,
-          "name": "Jasmine Bloomdahl",
-          "type": "ABC Member"
-        }
-      ]
-    },
     {
       "id": "lims-minneapolis-meeting-budget-committee-2026-11-30T13:30:00",
       "body_id": "lims-minneapolis-body-budget-committee",
@@ -345,7 +222,7 @@
       "location": null,
       "agendaStatus": null,
       "agendaUrl": "https://lims.minneapolismn.gov/Agenda/COW/16358",
-      "minutesUrl": null,
+      "minutesUrl": "https://lims.minneapolismn.gov/api/v1/downloads/CommitteeReport/5114/COW_12012026_Committee_Report.pdf",
       "videoStatus": null,
       "sourceUrl": "https://lims.minneapolismn.gov/Agenda/COW/16358",
       "lastModifiedUtc": null,
@@ -848,10 +725,10 @@
       "time": "16:30",
       "location": null,
       "agendaStatus": null,
-      "agendaUrl": "https://lims.minneapolismn.gov/Agenda/HPC/16389",
-      "minutesUrl": null,
+      "agendaUrl": "https://lims.minneapolismn.gov/Board/MarkedAgenda/HPC/16389",
+      "minutesUrl": "https://lims.minneapolismn.gov/api/v1/downloads/CommitteeReport/5113/HPC_20261208_minutes.pdf",
       "videoStatus": null,
-      "sourceUrl": "https://lims.minneapolismn.gov/Agenda/HPC/16389",
+      "sourceUrl": "https://lims.minneapolismn.gov/Board/MarkedAgenda/HPC/16389",
       "lastModifiedUtc": null,
       "members": [
         {
@@ -895,7 +772,7 @@
       "location": null,
       "agendaStatus": null,
       "agendaUrl": "https://lims.minneapolismn.gov/Agenda/PHSE/16363",
-      "minutesUrl": null,
+      "minutesUrl": "https://lims.minneapolismn.gov/api/v1/downloads/CommitteeReport/5115/PHSE_12092026_Committee_Report.pdf",
       "videoStatus": null,
       "sourceUrl": "https://lims.minneapolismn.gov/Agenda/PHSE/16363",
       "lastModifiedUtc": null,
@@ -1418,10 +1295,10 @@
       "time": "16:30",
       "location": null,
       "agendaStatus": null,
-      "agendaUrl": "https://lims.minneapolismn.gov/Agenda/CPC/",
+      "agendaUrl": "https://lims.minneapolismn.gov/Agenda/CPC/16403",
       "minutesUrl": null,
       "videoStatus": null,
-      "sourceUrl": "https://lims.minneapolismn.gov/Agenda/CPC/",
+      "sourceUrl": "https://lims.minneapolismn.gov/Agenda/CPC/16403",
       "lastModifiedUtc": null,
       "members": [
         {
@@ -1645,6 +1522,42 @@
         {
           "id": 6935,
           "name": "Catherine Windyk",
+          "type": "ABC Member"
+        }
+      ]
+    },
+    {
+      "id": "lims-minneapolis-meeting-public-health-advisory-committee-2026-12-15T17:00:00",
+      "body_id": "lims-minneapolis-body-public-health-advisory-committee",
+      "bodyName": "Public Health Advisory Committee",
+      "date": "2026-12-15",
+      "time": "17:00",
+      "location": null,
+      "agendaStatus": null,
+      "agendaUrl": "https://lims.minneapolismn.gov/Agenda/PHAC/16404",
+      "minutesUrl": null,
+      "videoStatus": null,
+      "sourceUrl": "https://lims.minneapolismn.gov/Agenda/PHAC/16404",
+      "lastModifiedUtc": null,
+      "members": [
+        {
+          "id": 7007,
+          "name": "Hannaan Shire",
+          "type": "ABC Member"
+        },
+        {
+          "id": 7008,
+          "name": "Mariam Warsame",
+          "type": "ABC Member"
+        },
+        {
+          "id": 7009,
+          "name": "Christy Yoon",
+          "type": "ABC Member"
+        },
+        {
+          "id": 7010,
+          "name": "Jasmine Bloomdahl",
           "type": "ABC Member"
         }
       ]
@@ -5075,6 +4988,173 @@
           "type": "ABC Member"
         }
       ]
+    },
+    {
+      "id": "lims-minneapolis-meeting-committee-of-the-whole-2027-03-09T13:30:00",
+      "body_id": "lims-minneapolis-body-committee-of-the-whole",
+      "bodyName": "Committee of the Whole",
+      "date": "2027-03-09",
+      "time": "13:30",
+      "location": null,
+      "agendaStatus": null,
+      "agendaUrl": "https://lims.minneapolismn.gov/Agenda/COW/",
+      "minutesUrl": null,
+      "videoStatus": null,
+      "sourceUrl": "https://lims.minneapolismn.gov/Agenda/COW/",
+      "lastModifiedUtc": null,
+      "members": [
+        {
+          "id": 375,
+          "name": "Linea Palmisano",
+          "type": "Council Member"
+        },
+        {
+          "id": 5269,
+          "name": "Jamal Osman",
+          "type": "Council Member"
+        },
+        {
+          "id": 5692,
+          "name": "Robin Wonsley",
+          "type": "Council Member"
+        },
+        {
+          "id": 5696,
+          "name": "LaTrisha Vetaw",
+          "type": "Council Member"
+        },
+        {
+          "id": 5697,
+          "name": "Aisha Chughtai",
+          "type": "Vice-Chair"
+        },
+        {
+          "id": 5698,
+          "name": "Jason Chavez",
+          "type": "Council Member"
+        },
+        {
+          "id": 5700,
+          "name": "Michael Rainville",
+          "type": "Council Member"
+        },
+        {
+          "id": 5701,
+          "name": "Elliott Payne",
+          "type": "Council Member"
+        },
+        {
+          "id": 5776,
+          "name": "Aurin Chowdhury",
+          "type": "Chair"
+        },
+        {
+          "id": 7961,
+          "name": "Pearll Warren",
+          "type": "Council Member"
+        },
+        {
+          "id": 7962,
+          "name": "Soren Stevenson",
+          "type": "Council Member"
+        },
+        {
+          "id": 7963,
+          "name": "Elizabeth Shaffer",
+          "type": "Council Member"
+        },
+        {
+          "id": 7964,
+          "name": "Jamison Whiting",
+          "type": "Council Member"
+        }
+      ]
+    },
+    {
+      "id": "lims-minneapolis-meeting-charter-commission-government-structure-work-group-2027-03-10T16:00:00",
+      "body_id": "lims-minneapolis-body-charter-commission-government-structure-work-group",
+      "bodyName": "Charter Commission Government Structure Work Group",
+      "date": "2027-03-10",
+      "time": "16:00",
+      "location": null,
+      "agendaStatus": null,
+      "agendaUrl": "https://lims.minneapolismn.gov/Agenda/charter-gs/",
+      "minutesUrl": null,
+      "videoStatus": null,
+      "sourceUrl": "https://lims.minneapolismn.gov/Agenda/charter-gs/",
+      "lastModifiedUtc": null,
+      "members": [
+        {
+          "id": 323,
+          "name": "Matt Perry",
+          "type": "Council Member"
+        },
+        {
+          "id": 326,
+          "name": "Barry Clegg",
+          "type": "Co-Chair"
+        },
+        {
+          "id": 347,
+          "name": "Andrea Rubenstein",
+          "type": "Council Member"
+        },
+        {
+          "id": 348,
+          "name": "Andrew Kozak",
+          "type": "Council Member"
+        },
+        {
+          "id": 353,
+          "name": "Jill Garcia",
+          "type": "Co-Chair"
+        },
+        {
+          "id": 4267,
+          "name": "Peter Ginder",
+          "type": "Council Member"
+        },
+        {
+          "id": 4295,
+          "name": "Christopher Smith",
+          "type": "Council Member"
+        },
+        {
+          "id": 5883,
+          "name": "Julie Doherty",
+          "type": "Council Member"
+        },
+        {
+          "id": 5884,
+          "name": "Sherri Boone",
+          "type": "Council Member"
+        },
+        {
+          "id": 6531,
+          "name": "Mariam DeMello",
+          "type": "Council Member"
+        },
+        {
+          "id": 6630,
+          "name": "Joshua Ney",
+          "type": "Council Member"
+        },
+        {
+          "id": 7020,
+          "name": "Ben Cooper",
+          "type": "Council Member"
+        },
+        {
+          "id": 7763,
+          "name": "Samantha Holquist",
+          "type": "Council Member"
+        },
+        {
+          "id": 7846,
+          "name": "Eric Prindle",
+          "type": "Council Member"
+        }
+      ]
     }
   ],
   "agendaItems": [
@@ -5183,8 +5263,8 @@
       "agendaNumber": null,
       "title": "Passage of Ordinanceamending Title 15, Chapter 385 of the Minneapolis Code of Ordinances relating to Offenses—Miscellaneous: In General, adding a new Section 385.400 relating to general welfare - law enforcement concealment of identity.",
       "isConsent": false,
-      "actionName": "Scheduled",
-      "passedFlagName": "Failed",
+      "actionName": "Postponed to  City Council  meeting of  2/3/2027",
+      "passedFlagName": "Passed",
       "matterFile": "2026-00268",
       "matterId": null,
       "matterType": "Ordinance",
@@ -5243,8 +5323,8 @@
       "agendaNumber": null,
       "title": "Passage of Ordinanceamending Title 11, Chapter 223 of the Minneapolis Code of Ordinances relating to Health and Sanitation: Drugs, decriminalizing the possession of cannabis paraphernalia.",
       "isConsent": false,
-      "actionName": "Scheduled",
-      "passedFlagName": "Failed",
+      "actionName": "Public hearing set for   1/6/2027",
+      "passedFlagName": "Passed",
       "matterFile": "2026-00650",
       "matterId": null,
       "matterType": "Ordinance",
@@ -5665,7 +5745,7 @@
       "fileUrl": "https://lims.minneapolismn.gov/File/2026-01126",
       "votes": [
         {
-          "memberName": "Linea Palmisano",
+          "memberName": "Elliott Payne",
           "value": "Aye"
         },
         {
@@ -5673,19 +5753,11 @@
           "value": "Aye"
         },
         {
-          "memberName": "Robin Wonsley",
-          "value": "Aye"
-        },
-        {
-          "memberName": "LaTrisha Vetaw",
-          "value": "Aye"
-        },
-        {
           "memberName": "Aisha Chughtai",
           "value": "Aye"
         },
         {
-          "memberName": "Jason Chavez",
+          "memberName": "Robin Wonsley",
           "value": "Aye"
         },
         {
@@ -5693,11 +5765,7 @@
           "value": "Aye"
         },
         {
-          "memberName": "Elliott Payne",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Aurin Chowdhury",
+          "memberName": "LaTrisha Vetaw",
           "value": "Aye"
         },
         {
@@ -5705,15 +5773,27 @@
           "value": "Aye"
         },
         {
-          "memberName": "Soren Stevenson",
-          "value": "Aye"
-        },
-        {
           "memberName": "Elizabeth Shaffer",
           "value": "Aye"
         },
         {
+          "memberName": "Soren Stevenson",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Jason Chavez",
+          "value": "Aye"
+        },
+        {
           "memberName": "Jamison Whiting",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Aurin Chowdhury",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Linea Palmisano",
           "value": "Aye"
         }
       ]
@@ -5740,8 +5820,8 @@
       "agendaNumber": null,
       "title": "Passage of Ordinanceamending Title 11, Chapter 234 of the Minneapolis Code of Ordinances relating to Health and Sanitation: Indoor Smoking, prohibiting the use of smokeless tobacco in stadiums.",
       "isConsent": false,
-      "actionName": "Scheduled",
-      "passedFlagName": "Failed",
+      "actionName": "Public hearing set for   1/6/2027",
+      "passedFlagName": "Passed",
       "matterFile": "2026-01142",
       "matterId": null,
       "matterType": "Ordinance",
@@ -5763,7 +5843,7 @@
       "fileUrl": "https://lims.minneapolismn.gov/File/2026-01175",
       "votes": [
         {
-          "memberName": "Linea Palmisano",
+          "memberName": "Elliott Payne",
           "value": "Aye"
         },
         {
@@ -5771,19 +5851,11 @@
           "value": "Aye"
         },
         {
-          "memberName": "Robin Wonsley",
-          "value": "Aye"
-        },
-        {
-          "memberName": "LaTrisha Vetaw",
-          "value": "Aye"
-        },
-        {
           "memberName": "Aisha Chughtai",
           "value": "Aye"
         },
         {
-          "memberName": "Jason Chavez",
+          "memberName": "Robin Wonsley",
           "value": "Aye"
         },
         {
@@ -5791,11 +5863,7 @@
           "value": "Aye"
         },
         {
-          "memberName": "Elliott Payne",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Aurin Chowdhury",
+          "memberName": "LaTrisha Vetaw",
           "value": "Aye"
         },
         {
@@ -5803,15 +5871,27 @@
           "value": "Aye"
         },
         {
-          "memberName": "Soren Stevenson",
-          "value": "Aye"
-        },
-        {
           "memberName": "Elizabeth Shaffer",
           "value": "Aye"
         },
         {
+          "memberName": "Soren Stevenson",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Jason Chavez",
+          "value": "Aye"
+        },
+        {
           "memberName": "Jamison Whiting",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Aurin Chowdhury",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Linea Palmisano",
           "value": "Aye"
         }
       ]
@@ -6050,7 +6130,7 @@
       "fileUrl": "https://lims.minneapolismn.gov/File/2026-01253",
       "votes": [
         {
-          "memberName": "Linea Palmisano",
+          "memberName": "Elliott Payne",
           "value": "Aye"
         },
         {
@@ -6058,19 +6138,11 @@
           "value": "Aye"
         },
         {
-          "memberName": "Robin Wonsley",
-          "value": "Aye"
-        },
-        {
-          "memberName": "LaTrisha Vetaw",
-          "value": "Aye"
-        },
-        {
           "memberName": "Aisha Chughtai",
           "value": "Aye"
         },
         {
-          "memberName": "Jason Chavez",
+          "memberName": "Robin Wonsley",
           "value": "Aye"
         },
         {
@@ -6078,11 +6150,7 @@
           "value": "Aye"
         },
         {
-          "memberName": "Elliott Payne",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Aurin Chowdhury",
+          "memberName": "LaTrisha Vetaw",
           "value": "Aye"
         },
         {
@@ -6090,15 +6158,27 @@
           "value": "Aye"
         },
         {
-          "memberName": "Soren Stevenson",
-          "value": "Aye"
-        },
-        {
           "memberName": "Elizabeth Shaffer",
           "value": "Aye"
         },
         {
+          "memberName": "Soren Stevenson",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Jason Chavez",
+          "value": "Aye"
+        },
+        {
           "memberName": "Jamison Whiting",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Aurin Chowdhury",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Linea Palmisano",
           "value": "Aye"
         }
       ]
@@ -6118,7 +6198,7 @@
       "fileUrl": "https://lims.minneapolismn.gov/File/2026-01254",
       "votes": [
         {
-          "memberName": "Linea Palmisano",
+          "memberName": "Elliott Payne",
           "value": "Aye"
         },
         {
@@ -6126,19 +6206,11 @@
           "value": "Aye"
         },
         {
-          "memberName": "Robin Wonsley",
-          "value": "Aye"
-        },
-        {
-          "memberName": "LaTrisha Vetaw",
-          "value": "Aye"
-        },
-        {
           "memberName": "Aisha Chughtai",
           "value": "Aye"
         },
         {
-          "memberName": "Jason Chavez",
+          "memberName": "Robin Wonsley",
           "value": "Aye"
         },
         {
@@ -6146,11 +6218,7 @@
           "value": "Aye"
         },
         {
-          "memberName": "Elliott Payne",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Aurin Chowdhury",
+          "memberName": "LaTrisha Vetaw",
           "value": "Aye"
         },
         {
@@ -6158,15 +6226,27 @@
           "value": "Aye"
         },
         {
-          "memberName": "Soren Stevenson",
-          "value": "Aye"
-        },
-        {
           "memberName": "Elizabeth Shaffer",
           "value": "Aye"
         },
         {
+          "memberName": "Soren Stevenson",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Jason Chavez",
+          "value": "Aye"
+        },
+        {
           "memberName": "Jamison Whiting",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Aurin Chowdhury",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Linea Palmisano",
           "value": "Aye"
         }
       ]
@@ -6186,7 +6266,7 @@
       "fileUrl": "https://lims.minneapolismn.gov/File/2026-01255",
       "votes": [
         {
-          "memberName": "Linea Palmisano",
+          "memberName": "Elliott Payne",
           "value": "Aye"
         },
         {
@@ -6194,19 +6274,11 @@
           "value": "Aye"
         },
         {
-          "memberName": "Robin Wonsley",
-          "value": "Aye"
-        },
-        {
-          "memberName": "LaTrisha Vetaw",
-          "value": "Aye"
-        },
-        {
           "memberName": "Aisha Chughtai",
           "value": "Aye"
         },
         {
-          "memberName": "Jason Chavez",
+          "memberName": "Robin Wonsley",
           "value": "Aye"
         },
         {
@@ -6214,11 +6286,7 @@
           "value": "Aye"
         },
         {
-          "memberName": "Elliott Payne",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Aurin Chowdhury",
+          "memberName": "LaTrisha Vetaw",
           "value": "Aye"
         },
         {
@@ -6226,15 +6294,27 @@
           "value": "Aye"
         },
         {
-          "memberName": "Soren Stevenson",
-          "value": "Aye"
-        },
-        {
           "memberName": "Elizabeth Shaffer",
           "value": "Aye"
         },
         {
+          "memberName": "Soren Stevenson",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Jason Chavez",
+          "value": "Aye"
+        },
+        {
           "memberName": "Jamison Whiting",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Aurin Chowdhury",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Linea Palmisano",
           "value": "Aye"
         }
       ]
@@ -6254,7 +6334,7 @@
       "fileUrl": "https://lims.minneapolismn.gov/File/2026-01260",
       "votes": [
         {
-          "memberName": "Linea Palmisano",
+          "memberName": "Elliott Payne",
           "value": "Aye"
         },
         {
@@ -6262,19 +6342,11 @@
           "value": "Aye"
         },
         {
-          "memberName": "Robin Wonsley",
-          "value": "Aye"
-        },
-        {
-          "memberName": "LaTrisha Vetaw",
-          "value": "Aye"
-        },
-        {
           "memberName": "Aisha Chughtai",
           "value": "Aye"
         },
         {
-          "memberName": "Jason Chavez",
+          "memberName": "Robin Wonsley",
           "value": "Aye"
         },
         {
@@ -6282,11 +6354,7 @@
           "value": "Aye"
         },
         {
-          "memberName": "Elliott Payne",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Aurin Chowdhury",
+          "memberName": "LaTrisha Vetaw",
           "value": "Aye"
         },
         {
@@ -6294,15 +6362,27 @@
           "value": "Aye"
         },
         {
-          "memberName": "Soren Stevenson",
-          "value": "Aye"
-        },
-        {
           "memberName": "Elizabeth Shaffer",
           "value": "Aye"
         },
         {
+          "memberName": "Soren Stevenson",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Jason Chavez",
+          "value": "Aye"
+        },
+        {
           "memberName": "Jamison Whiting",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Aurin Chowdhury",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Linea Palmisano",
           "value": "Aye"
         }
       ]
@@ -6314,8 +6394,8 @@
       "agendaNumber": null,
       "title": "Receiving and filing a response to a staff directive relating to state law changes to enable the Mobile or Behavioral Crisis Response program to be integrated as an in-house service.",
       "isConsent": false,
-      "actionName": "Scheduled",
-      "passedFlagName": "Failed",
+      "actionName": "Received and filed",
+      "passedFlagName": "Passed",
       "matterFile": "2026-01274",
       "matterId": null,
       "matterType": "Receive & File",
@@ -6337,7 +6417,7 @@
       "fileUrl": "https://lims.minneapolismn.gov/File/2026-01276",
       "votes": [
         {
-          "memberName": "Linea Palmisano",
+          "memberName": "Elliott Payne",
           "value": "Aye"
         },
         {
@@ -6345,19 +6425,11 @@
           "value": "Aye"
         },
         {
-          "memberName": "Robin Wonsley",
-          "value": "Aye"
-        },
-        {
-          "memberName": "LaTrisha Vetaw",
-          "value": "Aye"
-        },
-        {
           "memberName": "Aisha Chughtai",
           "value": "Aye"
         },
         {
-          "memberName": "Jason Chavez",
+          "memberName": "Robin Wonsley",
           "value": "Aye"
         },
         {
@@ -6365,11 +6437,7 @@
           "value": "Aye"
         },
         {
-          "memberName": "Elliott Payne",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Aurin Chowdhury",
+          "memberName": "LaTrisha Vetaw",
           "value": "Aye"
         },
         {
@@ -6377,15 +6445,27 @@
           "value": "Aye"
         },
         {
-          "memberName": "Soren Stevenson",
-          "value": "Aye"
-        },
-        {
           "memberName": "Elizabeth Shaffer",
           "value": "Aye"
         },
         {
+          "memberName": "Soren Stevenson",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Jason Chavez",
+          "value": "Aye"
+        },
+        {
           "memberName": "Jamison Whiting",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Aurin Chowdhury",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Linea Palmisano",
           "value": "Aye"
         }
       ]
@@ -6405,7 +6485,7 @@
       "fileUrl": "https://lims.minneapolismn.gov/File/2026-01278",
       "votes": [
         {
-          "memberName": "Linea Palmisano",
+          "memberName": "Elliott Payne",
           "value": "Aye"
         },
         {
@@ -6413,19 +6493,11 @@
           "value": "Aye"
         },
         {
-          "memberName": "Robin Wonsley",
-          "value": "Aye"
-        },
-        {
-          "memberName": "LaTrisha Vetaw",
-          "value": "Aye"
-        },
-        {
           "memberName": "Aisha Chughtai",
           "value": "Aye"
         },
         {
-          "memberName": "Jason Chavez",
+          "memberName": "Robin Wonsley",
           "value": "Aye"
         },
         {
@@ -6433,11 +6505,7 @@
           "value": "Aye"
         },
         {
-          "memberName": "Elliott Payne",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Aurin Chowdhury",
+          "memberName": "LaTrisha Vetaw",
           "value": "Aye"
         },
         {
@@ -6445,15 +6513,27 @@
           "value": "Aye"
         },
         {
-          "memberName": "Soren Stevenson",
-          "value": "Aye"
-        },
-        {
           "memberName": "Elizabeth Shaffer",
           "value": "Aye"
         },
         {
+          "memberName": "Soren Stevenson",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Jason Chavez",
+          "value": "Aye"
+        },
+        {
           "memberName": "Jamison Whiting",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Aurin Chowdhury",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Linea Palmisano",
           "value": "Aye"
         }
       ]
@@ -6541,7 +6621,7 @@
       "fileUrl": "https://lims.minneapolismn.gov/File/2026-01280",
       "votes": [
         {
-          "memberName": "Linea Palmisano",
+          "memberName": "Elliott Payne",
           "value": "Aye"
         },
         {
@@ -6549,19 +6629,11 @@
           "value": "Aye"
         },
         {
-          "memberName": "Robin Wonsley",
-          "value": "Aye"
-        },
-        {
-          "memberName": "LaTrisha Vetaw",
-          "value": "Aye"
-        },
-        {
           "memberName": "Aisha Chughtai",
           "value": "Aye"
         },
         {
-          "memberName": "Jason Chavez",
+          "memberName": "Robin Wonsley",
           "value": "Aye"
         },
         {
@@ -6569,11 +6641,7 @@
           "value": "Aye"
         },
         {
-          "memberName": "Elliott Payne",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Aurin Chowdhury",
+          "memberName": "LaTrisha Vetaw",
           "value": "Aye"
         },
         {
@@ -6581,15 +6649,27 @@
           "value": "Aye"
         },
         {
-          "memberName": "Soren Stevenson",
-          "value": "Aye"
-        },
-        {
           "memberName": "Elizabeth Shaffer",
           "value": "Aye"
         },
         {
+          "memberName": "Soren Stevenson",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Jason Chavez",
+          "value": "Aye"
+        },
+        {
           "memberName": "Jamison Whiting",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Aurin Chowdhury",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Linea Palmisano",
           "value": "Aye"
         }
       ]
@@ -6609,7 +6689,7 @@
       "fileUrl": "https://lims.minneapolismn.gov/File/2026-01281",
       "votes": [
         {
-          "memberName": "Linea Palmisano",
+          "memberName": "Elliott Payne",
           "value": "Aye"
         },
         {
@@ -6617,19 +6697,11 @@
           "value": "Aye"
         },
         {
-          "memberName": "Robin Wonsley",
-          "value": "Aye"
-        },
-        {
-          "memberName": "LaTrisha Vetaw",
-          "value": "Aye"
-        },
-        {
           "memberName": "Aisha Chughtai",
           "value": "Aye"
         },
         {
-          "memberName": "Jason Chavez",
+          "memberName": "Robin Wonsley",
           "value": "Aye"
         },
         {
@@ -6637,11 +6709,7 @@
           "value": "Aye"
         },
         {
-          "memberName": "Elliott Payne",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Aurin Chowdhury",
+          "memberName": "LaTrisha Vetaw",
           "value": "Aye"
         },
         {
@@ -6649,15 +6717,27 @@
           "value": "Aye"
         },
         {
-          "memberName": "Soren Stevenson",
-          "value": "Aye"
-        },
-        {
           "memberName": "Elizabeth Shaffer",
           "value": "Aye"
         },
         {
+          "memberName": "Soren Stevenson",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Jason Chavez",
+          "value": "Aye"
+        },
+        {
           "memberName": "Jamison Whiting",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Aurin Chowdhury",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Linea Palmisano",
           "value": "Aye"
         }
       ]
@@ -6677,7 +6757,7 @@
       "fileUrl": "https://lims.minneapolismn.gov/File/2026-01282",
       "votes": [
         {
-          "memberName": "Linea Palmisano",
+          "memberName": "Elliott Payne",
           "value": "Aye"
         },
         {
@@ -6685,19 +6765,11 @@
           "value": "Aye"
         },
         {
-          "memberName": "Robin Wonsley",
-          "value": "Aye"
-        },
-        {
-          "memberName": "LaTrisha Vetaw",
-          "value": "Aye"
-        },
-        {
           "memberName": "Aisha Chughtai",
           "value": "Aye"
         },
         {
-          "memberName": "Jason Chavez",
+          "memberName": "Robin Wonsley",
           "value": "Aye"
         },
         {
@@ -6705,11 +6777,7 @@
           "value": "Aye"
         },
         {
-          "memberName": "Elliott Payne",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Aurin Chowdhury",
+          "memberName": "LaTrisha Vetaw",
           "value": "Aye"
         },
         {
@@ -6717,15 +6785,27 @@
           "value": "Aye"
         },
         {
-          "memberName": "Soren Stevenson",
-          "value": "Aye"
-        },
-        {
           "memberName": "Elizabeth Shaffer",
           "value": "Aye"
         },
         {
+          "memberName": "Soren Stevenson",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Jason Chavez",
+          "value": "Aye"
+        },
+        {
           "memberName": "Jamison Whiting",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Aurin Chowdhury",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Linea Palmisano",
           "value": "Aye"
         }
       ]
@@ -6745,7 +6825,7 @@
       "fileUrl": "https://lims.minneapolismn.gov/File/2026-01283",
       "votes": [
         {
-          "memberName": "Linea Palmisano",
+          "memberName": "Elliott Payne",
           "value": "Aye"
         },
         {
@@ -6753,19 +6833,11 @@
           "value": "Aye"
         },
         {
-          "memberName": "Robin Wonsley",
-          "value": "Aye"
-        },
-        {
-          "memberName": "LaTrisha Vetaw",
-          "value": "Aye"
-        },
-        {
           "memberName": "Aisha Chughtai",
           "value": "Aye"
         },
         {
-          "memberName": "Jason Chavez",
+          "memberName": "Robin Wonsley",
           "value": "Aye"
         },
         {
@@ -6773,11 +6845,7 @@
           "value": "Aye"
         },
         {
-          "memberName": "Elliott Payne",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Aurin Chowdhury",
+          "memberName": "LaTrisha Vetaw",
           "value": "Aye"
         },
         {
@@ -6785,15 +6853,27 @@
           "value": "Aye"
         },
         {
-          "memberName": "Soren Stevenson",
-          "value": "Aye"
-        },
-        {
           "memberName": "Elizabeth Shaffer",
           "value": "Aye"
         },
         {
+          "memberName": "Soren Stevenson",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Jason Chavez",
+          "value": "Aye"
+        },
+        {
           "memberName": "Jamison Whiting",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Aurin Chowdhury",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Linea Palmisano",
           "value": "Aye"
         }
       ]
@@ -6813,7 +6893,7 @@
       "fileUrl": "https://lims.minneapolismn.gov/File/2026-01283",
       "votes": [
         {
-          "memberName": "Linea Palmisano",
+          "memberName": "Elliott Payne",
           "value": "Aye"
         },
         {
@@ -6821,19 +6901,11 @@
           "value": "Aye"
         },
         {
-          "memberName": "Robin Wonsley",
-          "value": "Aye"
-        },
-        {
-          "memberName": "LaTrisha Vetaw",
-          "value": "Aye"
-        },
-        {
           "memberName": "Aisha Chughtai",
           "value": "Aye"
         },
         {
-          "memberName": "Jason Chavez",
+          "memberName": "Robin Wonsley",
           "value": "Aye"
         },
         {
@@ -6841,11 +6913,7 @@
           "value": "Aye"
         },
         {
-          "memberName": "Elliott Payne",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Aurin Chowdhury",
+          "memberName": "LaTrisha Vetaw",
           "value": "Aye"
         },
         {
@@ -6853,15 +6921,27 @@
           "value": "Aye"
         },
         {
-          "memberName": "Soren Stevenson",
-          "value": "Aye"
-        },
-        {
           "memberName": "Elizabeth Shaffer",
           "value": "Aye"
         },
         {
+          "memberName": "Soren Stevenson",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Jason Chavez",
+          "value": "Aye"
+        },
+        {
           "memberName": "Jamison Whiting",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Aurin Chowdhury",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Linea Palmisano",
           "value": "Aye"
         }
       ]
@@ -6881,7 +6961,7 @@
       "fileUrl": "https://lims.minneapolismn.gov/File/2026-01283",
       "votes": [
         {
-          "memberName": "Linea Palmisano",
+          "memberName": "Elliott Payne",
           "value": "Aye"
         },
         {
@@ -6889,19 +6969,11 @@
           "value": "Aye"
         },
         {
-          "memberName": "Robin Wonsley",
-          "value": "Aye"
-        },
-        {
-          "memberName": "LaTrisha Vetaw",
-          "value": "Aye"
-        },
-        {
           "memberName": "Aisha Chughtai",
           "value": "Aye"
         },
         {
-          "memberName": "Jason Chavez",
+          "memberName": "Robin Wonsley",
           "value": "Aye"
         },
         {
@@ -6909,11 +6981,7 @@
           "value": "Aye"
         },
         {
-          "memberName": "Elliott Payne",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Aurin Chowdhury",
+          "memberName": "LaTrisha Vetaw",
           "value": "Aye"
         },
         {
@@ -6921,15 +6989,27 @@
           "value": "Aye"
         },
         {
-          "memberName": "Soren Stevenson",
-          "value": "Aye"
-        },
-        {
           "memberName": "Elizabeth Shaffer",
           "value": "Aye"
         },
         {
+          "memberName": "Soren Stevenson",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Jason Chavez",
+          "value": "Aye"
+        },
+        {
           "memberName": "Jamison Whiting",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Aurin Chowdhury",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Linea Palmisano",
           "value": "Aye"
         }
       ]
@@ -6949,7 +7029,7 @@
       "fileUrl": "https://lims.minneapolismn.gov/File/2026-01283",
       "votes": [
         {
-          "memberName": "Linea Palmisano",
+          "memberName": "Elliott Payne",
           "value": "Aye"
         },
         {
@@ -6957,19 +7037,11 @@
           "value": "Aye"
         },
         {
-          "memberName": "Robin Wonsley",
-          "value": "Aye"
-        },
-        {
-          "memberName": "LaTrisha Vetaw",
-          "value": "Aye"
-        },
-        {
           "memberName": "Aisha Chughtai",
           "value": "Aye"
         },
         {
-          "memberName": "Jason Chavez",
+          "memberName": "Robin Wonsley",
           "value": "Aye"
         },
         {
@@ -6977,11 +7049,7 @@
           "value": "Aye"
         },
         {
-          "memberName": "Elliott Payne",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Aurin Chowdhury",
+          "memberName": "LaTrisha Vetaw",
           "value": "Aye"
         },
         {
@@ -6989,15 +7057,27 @@
           "value": "Aye"
         },
         {
-          "memberName": "Soren Stevenson",
-          "value": "Aye"
-        },
-        {
           "memberName": "Elizabeth Shaffer",
           "value": "Aye"
         },
         {
+          "memberName": "Soren Stevenson",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Jason Chavez",
+          "value": "Aye"
+        },
+        {
           "memberName": "Jamison Whiting",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Aurin Chowdhury",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Linea Palmisano",
           "value": "Aye"
         }
       ]
@@ -7017,7 +7097,7 @@
       "fileUrl": "https://lims.minneapolismn.gov/File/2026-01284",
       "votes": [
         {
-          "memberName": "Linea Palmisano",
+          "memberName": "Elliott Payne",
           "value": "Aye"
         },
         {
@@ -7025,19 +7105,11 @@
           "value": "Aye"
         },
         {
-          "memberName": "Robin Wonsley",
-          "value": "Aye"
-        },
-        {
-          "memberName": "LaTrisha Vetaw",
-          "value": "Aye"
-        },
-        {
           "memberName": "Aisha Chughtai",
           "value": "Aye"
         },
         {
-          "memberName": "Jason Chavez",
+          "memberName": "Robin Wonsley",
           "value": "Aye"
         },
         {
@@ -7045,11 +7117,7 @@
           "value": "Aye"
         },
         {
-          "memberName": "Elliott Payne",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Aurin Chowdhury",
+          "memberName": "LaTrisha Vetaw",
           "value": "Aye"
         },
         {
@@ -7057,15 +7125,27 @@
           "value": "Aye"
         },
         {
-          "memberName": "Soren Stevenson",
-          "value": "Aye"
-        },
-        {
           "memberName": "Elizabeth Shaffer",
           "value": "Aye"
         },
         {
+          "memberName": "Soren Stevenson",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Jason Chavez",
+          "value": "Aye"
+        },
+        {
           "memberName": "Jamison Whiting",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Aurin Chowdhury",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Linea Palmisano",
           "value": "Aye"
         }
       ]
@@ -7153,7 +7233,7 @@
       "fileUrl": "https://lims.minneapolismn.gov/File/2026-01286",
       "votes": [
         {
-          "memberName": "Linea Palmisano",
+          "memberName": "Elliott Payne",
           "value": "Aye"
         },
         {
@@ -7161,19 +7241,11 @@
           "value": "Aye"
         },
         {
-          "memberName": "Robin Wonsley",
-          "value": "Aye"
-        },
-        {
-          "memberName": "LaTrisha Vetaw",
-          "value": "Aye"
-        },
-        {
           "memberName": "Aisha Chughtai",
           "value": "Aye"
         },
         {
-          "memberName": "Jason Chavez",
+          "memberName": "Robin Wonsley",
           "value": "Aye"
         },
         {
@@ -7181,11 +7253,7 @@
           "value": "Aye"
         },
         {
-          "memberName": "Elliott Payne",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Aurin Chowdhury",
+          "memberName": "LaTrisha Vetaw",
           "value": "Aye"
         },
         {
@@ -7193,15 +7261,27 @@
           "value": "Aye"
         },
         {
-          "memberName": "Soren Stevenson",
-          "value": "Aye"
-        },
-        {
           "memberName": "Elizabeth Shaffer",
           "value": "Aye"
         },
         {
+          "memberName": "Soren Stevenson",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Jason Chavez",
+          "value": "Aye"
+        },
+        {
           "memberName": "Jamison Whiting",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Aurin Chowdhury",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Linea Palmisano",
           "value": "Aye"
         }
       ]
@@ -7289,7 +7369,7 @@
       "fileUrl": "https://lims.minneapolismn.gov/File/2026-01288",
       "votes": [
         {
-          "memberName": "Linea Palmisano",
+          "memberName": "Elliott Payne",
           "value": "Aye"
         },
         {
@@ -7297,19 +7377,11 @@
           "value": "Aye"
         },
         {
-          "memberName": "Robin Wonsley",
-          "value": "Aye"
-        },
-        {
-          "memberName": "LaTrisha Vetaw",
-          "value": "Aye"
-        },
-        {
           "memberName": "Aisha Chughtai",
           "value": "Aye"
         },
         {
-          "memberName": "Jason Chavez",
+          "memberName": "Robin Wonsley",
           "value": "Aye"
         },
         {
@@ -7317,11 +7389,7 @@
           "value": "Aye"
         },
         {
-          "memberName": "Elliott Payne",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Aurin Chowdhury",
+          "memberName": "LaTrisha Vetaw",
           "value": "Aye"
         },
         {
@@ -7329,15 +7397,27 @@
           "value": "Aye"
         },
         {
-          "memberName": "Soren Stevenson",
-          "value": "Aye"
-        },
-        {
           "memberName": "Elizabeth Shaffer",
           "value": "Aye"
         },
         {
+          "memberName": "Soren Stevenson",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Jason Chavez",
+          "value": "Aye"
+        },
+        {
           "memberName": "Jamison Whiting",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Aurin Chowdhury",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Linea Palmisano",
           "value": "Aye"
         }
       ]
@@ -7357,7 +7437,7 @@
       "fileUrl": "https://lims.minneapolismn.gov/File/2026-01290",
       "votes": [
         {
-          "memberName": "Linea Palmisano",
+          "memberName": "Elliott Payne",
           "value": "Aye"
         },
         {
@@ -7365,19 +7445,11 @@
           "value": "Aye"
         },
         {
-          "memberName": "Robin Wonsley",
-          "value": "Aye"
-        },
-        {
-          "memberName": "LaTrisha Vetaw",
-          "value": "Aye"
-        },
-        {
           "memberName": "Aisha Chughtai",
           "value": "Aye"
         },
         {
-          "memberName": "Jason Chavez",
+          "memberName": "Robin Wonsley",
           "value": "Aye"
         },
         {
@@ -7385,11 +7457,7 @@
           "value": "Aye"
         },
         {
-          "memberName": "Elliott Payne",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Aurin Chowdhury",
+          "memberName": "LaTrisha Vetaw",
           "value": "Aye"
         },
         {
@@ -7397,15 +7465,27 @@
           "value": "Aye"
         },
         {
-          "memberName": "Soren Stevenson",
-          "value": "Aye"
-        },
-        {
           "memberName": "Elizabeth Shaffer",
           "value": "Aye"
         },
         {
+          "memberName": "Soren Stevenson",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Jason Chavez",
+          "value": "Aye"
+        },
+        {
           "memberName": "Jamison Whiting",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Aurin Chowdhury",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Linea Palmisano",
           "value": "Aye"
         }
       ]
@@ -7425,7 +7505,7 @@
       "fileUrl": "https://lims.minneapolismn.gov/File/2026-01290",
       "votes": [
         {
-          "memberName": "Linea Palmisano",
+          "memberName": "Elliott Payne",
           "value": "Aye"
         },
         {
@@ -7433,19 +7513,11 @@
           "value": "Aye"
         },
         {
-          "memberName": "Robin Wonsley",
-          "value": "Aye"
-        },
-        {
-          "memberName": "LaTrisha Vetaw",
-          "value": "Aye"
-        },
-        {
           "memberName": "Aisha Chughtai",
           "value": "Aye"
         },
         {
-          "memberName": "Jason Chavez",
+          "memberName": "Robin Wonsley",
           "value": "Aye"
         },
         {
@@ -7453,11 +7525,7 @@
           "value": "Aye"
         },
         {
-          "memberName": "Elliott Payne",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Aurin Chowdhury",
+          "memberName": "LaTrisha Vetaw",
           "value": "Aye"
         },
         {
@@ -7465,15 +7533,27 @@
           "value": "Aye"
         },
         {
-          "memberName": "Soren Stevenson",
-          "value": "Aye"
-        },
-        {
           "memberName": "Elizabeth Shaffer",
           "value": "Aye"
         },
         {
+          "memberName": "Soren Stevenson",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Jason Chavez",
+          "value": "Aye"
+        },
+        {
           "memberName": "Jamison Whiting",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Aurin Chowdhury",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Linea Palmisano",
           "value": "Aye"
         }
       ]
@@ -7493,7 +7573,7 @@
       "fileUrl": "https://lims.minneapolismn.gov/File/2026-01290",
       "votes": [
         {
-          "memberName": "Linea Palmisano",
+          "memberName": "Elliott Payne",
           "value": "Aye"
         },
         {
@@ -7501,19 +7581,11 @@
           "value": "Aye"
         },
         {
-          "memberName": "Robin Wonsley",
-          "value": "Aye"
-        },
-        {
-          "memberName": "LaTrisha Vetaw",
-          "value": "Aye"
-        },
-        {
           "memberName": "Aisha Chughtai",
           "value": "Aye"
         },
         {
-          "memberName": "Jason Chavez",
+          "memberName": "Robin Wonsley",
           "value": "Aye"
         },
         {
@@ -7521,11 +7593,7 @@
           "value": "Aye"
         },
         {
-          "memberName": "Elliott Payne",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Aurin Chowdhury",
+          "memberName": "LaTrisha Vetaw",
           "value": "Aye"
         },
         {
@@ -7533,15 +7601,27 @@
           "value": "Aye"
         },
         {
-          "memberName": "Soren Stevenson",
-          "value": "Aye"
-        },
-        {
           "memberName": "Elizabeth Shaffer",
           "value": "Aye"
         },
         {
+          "memberName": "Soren Stevenson",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Jason Chavez",
+          "value": "Aye"
+        },
+        {
           "memberName": "Jamison Whiting",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Aurin Chowdhury",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Linea Palmisano",
           "value": "Aye"
         }
       ]
@@ -7765,7 +7845,7 @@
       "fileUrl": "https://lims.minneapolismn.gov/File/2026-01293",
       "votes": [
         {
-          "memberName": "Linea Palmisano",
+          "memberName": "Elliott Payne",
           "value": "Aye"
         },
         {
@@ -7773,19 +7853,11 @@
           "value": "Aye"
         },
         {
-          "memberName": "Robin Wonsley",
-          "value": "Aye"
-        },
-        {
-          "memberName": "LaTrisha Vetaw",
-          "value": "Aye"
-        },
-        {
           "memberName": "Aisha Chughtai",
           "value": "Aye"
         },
         {
-          "memberName": "Jason Chavez",
+          "memberName": "Robin Wonsley",
           "value": "Aye"
         },
         {
@@ -7793,11 +7865,7 @@
           "value": "Aye"
         },
         {
-          "memberName": "Elliott Payne",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Aurin Chowdhury",
+          "memberName": "LaTrisha Vetaw",
           "value": "Aye"
         },
         {
@@ -7805,15 +7873,27 @@
           "value": "Aye"
         },
         {
-          "memberName": "Soren Stevenson",
-          "value": "Aye"
-        },
-        {
           "memberName": "Elizabeth Shaffer",
           "value": "Aye"
         },
         {
+          "memberName": "Soren Stevenson",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Jason Chavez",
+          "value": "Aye"
+        },
+        {
           "memberName": "Jamison Whiting",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Aurin Chowdhury",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Linea Palmisano",
           "value": "Aye"
         }
       ]
@@ -7833,7 +7913,7 @@
       "fileUrl": "https://lims.minneapolismn.gov/File/2026-01293",
       "votes": [
         {
-          "memberName": "Linea Palmisano",
+          "memberName": "Elliott Payne",
           "value": "Aye"
         },
         {
@@ -7841,19 +7921,11 @@
           "value": "Aye"
         },
         {
-          "memberName": "Robin Wonsley",
-          "value": "Aye"
-        },
-        {
-          "memberName": "LaTrisha Vetaw",
-          "value": "Aye"
-        },
-        {
           "memberName": "Aisha Chughtai",
           "value": "Aye"
         },
         {
-          "memberName": "Jason Chavez",
+          "memberName": "Robin Wonsley",
           "value": "Aye"
         },
         {
@@ -7861,11 +7933,7 @@
           "value": "Aye"
         },
         {
-          "memberName": "Elliott Payne",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Aurin Chowdhury",
+          "memberName": "LaTrisha Vetaw",
           "value": "Aye"
         },
         {
@@ -7873,15 +7941,27 @@
           "value": "Aye"
         },
         {
-          "memberName": "Soren Stevenson",
-          "value": "Aye"
-        },
-        {
           "memberName": "Elizabeth Shaffer",
           "value": "Aye"
         },
         {
+          "memberName": "Soren Stevenson",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Jason Chavez",
+          "value": "Aye"
+        },
+        {
           "memberName": "Jamison Whiting",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Aurin Chowdhury",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Linea Palmisano",
           "value": "Aye"
         }
       ]
@@ -7901,7 +7981,7 @@
       "fileUrl": "https://lims.minneapolismn.gov/File/2026-01293",
       "votes": [
         {
-          "memberName": "Linea Palmisano",
+          "memberName": "Elliott Payne",
           "value": "Aye"
         },
         {
@@ -7909,19 +7989,11 @@
           "value": "Aye"
         },
         {
-          "memberName": "Robin Wonsley",
-          "value": "Aye"
-        },
-        {
-          "memberName": "LaTrisha Vetaw",
-          "value": "Aye"
-        },
-        {
           "memberName": "Aisha Chughtai",
           "value": "Aye"
         },
         {
-          "memberName": "Jason Chavez",
+          "memberName": "Robin Wonsley",
           "value": "Aye"
         },
         {
@@ -7929,11 +8001,7 @@
           "value": "Aye"
         },
         {
-          "memberName": "Elliott Payne",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Aurin Chowdhury",
+          "memberName": "LaTrisha Vetaw",
           "value": "Aye"
         },
         {
@@ -7941,15 +8009,27 @@
           "value": "Aye"
         },
         {
-          "memberName": "Soren Stevenson",
-          "value": "Aye"
-        },
-        {
           "memberName": "Elizabeth Shaffer",
           "value": "Aye"
         },
         {
+          "memberName": "Soren Stevenson",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Jason Chavez",
+          "value": "Aye"
+        },
+        {
           "memberName": "Jamison Whiting",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Aurin Chowdhury",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Linea Palmisano",
           "value": "Aye"
         }
       ]
@@ -7969,7 +8049,7 @@
       "fileUrl": "https://lims.minneapolismn.gov/File/2026-01294",
       "votes": [
         {
-          "memberName": "Linea Palmisano",
+          "memberName": "Elliott Payne",
           "value": "Aye"
         },
         {
@@ -7977,19 +8057,11 @@
           "value": "Aye"
         },
         {
-          "memberName": "Robin Wonsley",
-          "value": "Aye"
-        },
-        {
-          "memberName": "LaTrisha Vetaw",
-          "value": "Aye"
-        },
-        {
           "memberName": "Aisha Chughtai",
           "value": "Aye"
         },
         {
-          "memberName": "Jason Chavez",
+          "memberName": "Robin Wonsley",
           "value": "Aye"
         },
         {
@@ -7997,11 +8069,7 @@
           "value": "Aye"
         },
         {
-          "memberName": "Elliott Payne",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Aurin Chowdhury",
+          "memberName": "LaTrisha Vetaw",
           "value": "Aye"
         },
         {
@@ -8009,15 +8077,27 @@
           "value": "Aye"
         },
         {
-          "memberName": "Soren Stevenson",
-          "value": "Aye"
-        },
-        {
           "memberName": "Elizabeth Shaffer",
           "value": "Aye"
         },
         {
+          "memberName": "Soren Stevenson",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Jason Chavez",
+          "value": "Aye"
+        },
+        {
           "memberName": "Jamison Whiting",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Aurin Chowdhury",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Linea Palmisano",
           "value": "Aye"
         }
       ]
@@ -8037,7 +8117,7 @@
       "fileUrl": "https://lims.minneapolismn.gov/File/2026-01295",
       "votes": [
         {
-          "memberName": "Linea Palmisano",
+          "memberName": "Elliott Payne",
           "value": "Aye"
         },
         {
@@ -8045,19 +8125,11 @@
           "value": "Aye"
         },
         {
-          "memberName": "Robin Wonsley",
-          "value": "Aye"
-        },
-        {
-          "memberName": "LaTrisha Vetaw",
-          "value": "Aye"
-        },
-        {
           "memberName": "Aisha Chughtai",
           "value": "Aye"
         },
         {
-          "memberName": "Jason Chavez",
+          "memberName": "Robin Wonsley",
           "value": "Aye"
         },
         {
@@ -8065,11 +8137,7 @@
           "value": "Aye"
         },
         {
-          "memberName": "Elliott Payne",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Aurin Chowdhury",
+          "memberName": "LaTrisha Vetaw",
           "value": "Aye"
         },
         {
@@ -8077,15 +8145,27 @@
           "value": "Aye"
         },
         {
-          "memberName": "Soren Stevenson",
-          "value": "Aye"
-        },
-        {
           "memberName": "Elizabeth Shaffer",
           "value": "Aye"
         },
         {
+          "memberName": "Soren Stevenson",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Jason Chavez",
+          "value": "Aye"
+        },
+        {
           "memberName": "Jamison Whiting",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Aurin Chowdhury",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Linea Palmisano",
           "value": "Aye"
         }
       ]
@@ -8105,7 +8185,7 @@
       "fileUrl": "https://lims.minneapolismn.gov/File/2026-01296",
       "votes": [
         {
-          "memberName": "Linea Palmisano",
+          "memberName": "Elliott Payne",
           "value": "Aye"
         },
         {
@@ -8113,19 +8193,11 @@
           "value": "Aye"
         },
         {
-          "memberName": "Robin Wonsley",
-          "value": "Aye"
-        },
-        {
-          "memberName": "LaTrisha Vetaw",
-          "value": "Aye"
-        },
-        {
           "memberName": "Aisha Chughtai",
           "value": "Aye"
         },
         {
-          "memberName": "Jason Chavez",
+          "memberName": "Robin Wonsley",
           "value": "Aye"
         },
         {
@@ -8133,11 +8205,7 @@
           "value": "Aye"
         },
         {
-          "memberName": "Elliott Payne",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Aurin Chowdhury",
+          "memberName": "LaTrisha Vetaw",
           "value": "Aye"
         },
         {
@@ -8145,15 +8213,27 @@
           "value": "Aye"
         },
         {
-          "memberName": "Soren Stevenson",
-          "value": "Aye"
-        },
-        {
           "memberName": "Elizabeth Shaffer",
           "value": "Aye"
         },
         {
+          "memberName": "Soren Stevenson",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Jason Chavez",
+          "value": "Aye"
+        },
+        {
           "memberName": "Jamison Whiting",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Aurin Chowdhury",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Linea Palmisano",
           "value": "Aye"
         }
       ]
@@ -8173,7 +8253,7 @@
       "fileUrl": "https://lims.minneapolismn.gov/File/2026-01296",
       "votes": [
         {
-          "memberName": "Linea Palmisano",
+          "memberName": "Elliott Payne",
           "value": "Aye"
         },
         {
@@ -8181,19 +8261,11 @@
           "value": "Aye"
         },
         {
-          "memberName": "Robin Wonsley",
-          "value": "Aye"
-        },
-        {
-          "memberName": "LaTrisha Vetaw",
-          "value": "Aye"
-        },
-        {
           "memberName": "Aisha Chughtai",
           "value": "Aye"
         },
         {
-          "memberName": "Jason Chavez",
+          "memberName": "Robin Wonsley",
           "value": "Aye"
         },
         {
@@ -8201,11 +8273,7 @@
           "value": "Aye"
         },
         {
-          "memberName": "Elliott Payne",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Aurin Chowdhury",
+          "memberName": "LaTrisha Vetaw",
           "value": "Aye"
         },
         {
@@ -8213,15 +8281,27 @@
           "value": "Aye"
         },
         {
-          "memberName": "Soren Stevenson",
-          "value": "Aye"
-        },
-        {
           "memberName": "Elizabeth Shaffer",
           "value": "Aye"
         },
         {
+          "memberName": "Soren Stevenson",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Jason Chavez",
+          "value": "Aye"
+        },
+        {
           "memberName": "Jamison Whiting",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Aurin Chowdhury",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Linea Palmisano",
           "value": "Aye"
         }
       ]
@@ -8241,7 +8321,7 @@
       "fileUrl": "https://lims.minneapolismn.gov/File/2026-01297",
       "votes": [
         {
-          "memberName": "Linea Palmisano",
+          "memberName": "Elliott Payne",
           "value": "Aye"
         },
         {
@@ -8249,19 +8329,11 @@
           "value": "Aye"
         },
         {
-          "memberName": "Robin Wonsley",
-          "value": "Aye"
-        },
-        {
-          "memberName": "LaTrisha Vetaw",
-          "value": "Aye"
-        },
-        {
           "memberName": "Aisha Chughtai",
           "value": "Aye"
         },
         {
-          "memberName": "Jason Chavez",
+          "memberName": "Robin Wonsley",
           "value": "Aye"
         },
         {
@@ -8269,11 +8341,7 @@
           "value": "Aye"
         },
         {
-          "memberName": "Elliott Payne",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Aurin Chowdhury",
+          "memberName": "LaTrisha Vetaw",
           "value": "Aye"
         },
         {
@@ -8281,15 +8349,27 @@
           "value": "Aye"
         },
         {
-          "memberName": "Soren Stevenson",
-          "value": "Aye"
-        },
-        {
           "memberName": "Elizabeth Shaffer",
           "value": "Aye"
         },
         {
+          "memberName": "Soren Stevenson",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Jason Chavez",
+          "value": "Aye"
+        },
+        {
           "memberName": "Jamison Whiting",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Aurin Chowdhury",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Linea Palmisano",
           "value": "Aye"
         }
       ]
@@ -8309,7 +8389,7 @@
       "fileUrl": "https://lims.minneapolismn.gov/File/2026-01298",
       "votes": [
         {
-          "memberName": "Linea Palmisano",
+          "memberName": "Elliott Payne",
           "value": "Aye"
         },
         {
@@ -8317,19 +8397,11 @@
           "value": "Aye"
         },
         {
-          "memberName": "Robin Wonsley",
-          "value": "Nay"
-        },
-        {
-          "memberName": "LaTrisha Vetaw",
-          "value": "Aye"
-        },
-        {
           "memberName": "Aisha Chughtai",
           "value": "Nay"
         },
         {
-          "memberName": "Jason Chavez",
+          "memberName": "Robin Wonsley",
           "value": "Nay"
         },
         {
@@ -8337,11 +8409,7 @@
           "value": "Aye"
         },
         {
-          "memberName": "Elliott Payne",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Aurin Chowdhury",
+          "memberName": "LaTrisha Vetaw",
           "value": "Aye"
         },
         {
@@ -8349,15 +8417,27 @@
           "value": "Aye"
         },
         {
-          "memberName": "Soren Stevenson",
-          "value": "Nay"
-        },
-        {
           "memberName": "Elizabeth Shaffer",
           "value": "Aye"
         },
         {
+          "memberName": "Soren Stevenson",
+          "value": "Nay"
+        },
+        {
+          "memberName": "Jason Chavez",
+          "value": "Nay"
+        },
+        {
           "memberName": "Jamison Whiting",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Aurin Chowdhury",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Linea Palmisano",
           "value": "Aye"
         }
       ]
@@ -8445,7 +8525,7 @@
       "fileUrl": "https://lims.minneapolismn.gov/File/2026-01300",
       "votes": [
         {
-          "memberName": "Linea Palmisano",
+          "memberName": "Elliott Payne",
           "value": "Aye"
         },
         {
@@ -8453,19 +8533,11 @@
           "value": "Aye"
         },
         {
-          "memberName": "Robin Wonsley",
-          "value": "Aye"
-        },
-        {
-          "memberName": "LaTrisha Vetaw",
-          "value": "Aye"
-        },
-        {
           "memberName": "Aisha Chughtai",
           "value": "Aye"
         },
         {
-          "memberName": "Jason Chavez",
+          "memberName": "Robin Wonsley",
           "value": "Aye"
         },
         {
@@ -8473,11 +8545,7 @@
           "value": "Aye"
         },
         {
-          "memberName": "Elliott Payne",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Aurin Chowdhury",
+          "memberName": "LaTrisha Vetaw",
           "value": "Aye"
         },
         {
@@ -8485,15 +8553,27 @@
           "value": "Aye"
         },
         {
-          "memberName": "Soren Stevenson",
-          "value": "Aye"
-        },
-        {
           "memberName": "Elizabeth Shaffer",
           "value": "Aye"
         },
         {
+          "memberName": "Soren Stevenson",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Jason Chavez",
+          "value": "Aye"
+        },
+        {
           "memberName": "Jamison Whiting",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Aurin Chowdhury",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Linea Palmisano",
           "value": "Aye"
         }
       ]
@@ -8513,7 +8593,7 @@
       "fileUrl": "https://lims.minneapolismn.gov/File/2026-01301",
       "votes": [
         {
-          "memberName": "Linea Palmisano",
+          "memberName": "Elliott Payne",
           "value": "Aye"
         },
         {
@@ -8521,19 +8601,11 @@
           "value": "Aye"
         },
         {
-          "memberName": "Robin Wonsley",
-          "value": "Aye"
-        },
-        {
-          "memberName": "LaTrisha Vetaw",
-          "value": "Aye"
-        },
-        {
           "memberName": "Aisha Chughtai",
           "value": "Aye"
         },
         {
-          "memberName": "Jason Chavez",
+          "memberName": "Robin Wonsley",
           "value": "Aye"
         },
         {
@@ -8541,11 +8613,7 @@
           "value": "Aye"
         },
         {
-          "memberName": "Elliott Payne",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Aurin Chowdhury",
+          "memberName": "LaTrisha Vetaw",
           "value": "Aye"
         },
         {
@@ -8553,15 +8621,27 @@
           "value": "Aye"
         },
         {
-          "memberName": "Soren Stevenson",
-          "value": "Aye"
-        },
-        {
           "memberName": "Elizabeth Shaffer",
           "value": "Aye"
         },
         {
+          "memberName": "Soren Stevenson",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Jason Chavez",
+          "value": "Aye"
+        },
+        {
           "memberName": "Jamison Whiting",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Aurin Chowdhury",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Linea Palmisano",
           "value": "Aye"
         }
       ]
@@ -8581,7 +8661,7 @@
       "fileUrl": "https://lims.minneapolismn.gov/File/2026-01302",
       "votes": [
         {
-          "memberName": "Linea Palmisano",
+          "memberName": "Elliott Payne",
           "value": "Aye"
         },
         {
@@ -8589,19 +8669,11 @@
           "value": "Aye"
         },
         {
-          "memberName": "Robin Wonsley",
-          "value": "Aye"
-        },
-        {
-          "memberName": "LaTrisha Vetaw",
-          "value": "Aye"
-        },
-        {
           "memberName": "Aisha Chughtai",
           "value": "Aye"
         },
         {
-          "memberName": "Jason Chavez",
+          "memberName": "Robin Wonsley",
           "value": "Aye"
         },
         {
@@ -8609,11 +8681,7 @@
           "value": "Aye"
         },
         {
-          "memberName": "Elliott Payne",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Aurin Chowdhury",
+          "memberName": "LaTrisha Vetaw",
           "value": "Aye"
         },
         {
@@ -8621,15 +8689,27 @@
           "value": "Aye"
         },
         {
-          "memberName": "Soren Stevenson",
-          "value": "Aye"
-        },
-        {
           "memberName": "Elizabeth Shaffer",
           "value": "Aye"
         },
         {
+          "memberName": "Soren Stevenson",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Jason Chavez",
+          "value": "Aye"
+        },
+        {
           "memberName": "Jamison Whiting",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Aurin Chowdhury",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Linea Palmisano",
           "value": "Aye"
         }
       ]
@@ -8717,7 +8797,7 @@
       "fileUrl": "https://lims.minneapolismn.gov/File/2026-01305",
       "votes": [
         {
-          "memberName": "Linea Palmisano",
+          "memberName": "Elliott Payne",
           "value": "Aye"
         },
         {
@@ -8725,19 +8805,11 @@
           "value": "Aye"
         },
         {
-          "memberName": "Robin Wonsley",
-          "value": "Aye"
-        },
-        {
-          "memberName": "LaTrisha Vetaw",
-          "value": "Aye"
-        },
-        {
           "memberName": "Aisha Chughtai",
           "value": "Aye"
         },
         {
-          "memberName": "Jason Chavez",
+          "memberName": "Robin Wonsley",
           "value": "Aye"
         },
         {
@@ -8745,11 +8817,7 @@
           "value": "Aye"
         },
         {
-          "memberName": "Elliott Payne",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Aurin Chowdhury",
+          "memberName": "LaTrisha Vetaw",
           "value": "Aye"
         },
         {
@@ -8757,15 +8825,27 @@
           "value": "Aye"
         },
         {
-          "memberName": "Soren Stevenson",
-          "value": "Aye"
-        },
-        {
           "memberName": "Elizabeth Shaffer",
           "value": "Aye"
         },
         {
+          "memberName": "Soren Stevenson",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Jason Chavez",
+          "value": "Aye"
+        },
+        {
           "memberName": "Jamison Whiting",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Aurin Chowdhury",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Linea Palmisano",
           "value": "Aye"
         }
       ]
@@ -8868,7 +8948,7 @@
       "fileUrl": "https://lims.minneapolismn.gov/File/2026-01308",
       "votes": [
         {
-          "memberName": "Linea Palmisano",
+          "memberName": "Elliott Payne",
           "value": "Aye"
         },
         {
@@ -8876,19 +8956,11 @@
           "value": "Aye"
         },
         {
-          "memberName": "Robin Wonsley",
-          "value": "Aye"
-        },
-        {
-          "memberName": "LaTrisha Vetaw",
-          "value": "Aye"
-        },
-        {
           "memberName": "Aisha Chughtai",
           "value": "Aye"
         },
         {
-          "memberName": "Jason Chavez",
+          "memberName": "Robin Wonsley",
           "value": "Aye"
         },
         {
@@ -8896,11 +8968,7 @@
           "value": "Aye"
         },
         {
-          "memberName": "Elliott Payne",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Aurin Chowdhury",
+          "memberName": "LaTrisha Vetaw",
           "value": "Aye"
         },
         {
@@ -8908,15 +8976,27 @@
           "value": "Aye"
         },
         {
-          "memberName": "Soren Stevenson",
-          "value": "Aye"
-        },
-        {
           "memberName": "Elizabeth Shaffer",
           "value": "Aye"
         },
         {
+          "memberName": "Soren Stevenson",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Jason Chavez",
+          "value": "Aye"
+        },
+        {
           "memberName": "Jamison Whiting",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Aurin Chowdhury",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Linea Palmisano",
           "value": "Aye"
         }
       ]
@@ -8936,7 +9016,7 @@
       "fileUrl": "https://lims.minneapolismn.gov/File/2026-01309",
       "votes": [
         {
-          "memberName": "Linea Palmisano",
+          "memberName": "Elliott Payne",
           "value": "Aye"
         },
         {
@@ -8944,19 +9024,11 @@
           "value": "Aye"
         },
         {
-          "memberName": "Robin Wonsley",
-          "value": "Aye"
-        },
-        {
-          "memberName": "LaTrisha Vetaw",
-          "value": "Aye"
-        },
-        {
           "memberName": "Aisha Chughtai",
           "value": "Aye"
         },
         {
-          "memberName": "Jason Chavez",
+          "memberName": "Robin Wonsley",
           "value": "Aye"
         },
         {
@@ -8964,11 +9036,7 @@
           "value": "Aye"
         },
         {
-          "memberName": "Elliott Payne",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Aurin Chowdhury",
+          "memberName": "LaTrisha Vetaw",
           "value": "Aye"
         },
         {
@@ -8976,15 +9044,27 @@
           "value": "Aye"
         },
         {
-          "memberName": "Soren Stevenson",
-          "value": "Aye"
-        },
-        {
           "memberName": "Elizabeth Shaffer",
           "value": "Aye"
         },
         {
+          "memberName": "Soren Stevenson",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Jason Chavez",
+          "value": "Aye"
+        },
+        {
           "memberName": "Jamison Whiting",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Aurin Chowdhury",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Linea Palmisano",
           "value": "Aye"
         }
       ]
@@ -9820,7 +9900,7 @@
       "fileUrl": "https://lims.minneapolismn.gov/File/2026-01312",
       "votes": [
         {
-          "memberName": "Linea Palmisano",
+          "memberName": "Elliott Payne",
           "value": "Aye"
         },
         {
@@ -9828,19 +9908,11 @@
           "value": "Aye"
         },
         {
-          "memberName": "Robin Wonsley",
-          "value": "Aye"
-        },
-        {
-          "memberName": "LaTrisha Vetaw",
-          "value": "Aye"
-        },
-        {
           "memberName": "Aisha Chughtai",
           "value": "Aye"
         },
         {
-          "memberName": "Jason Chavez",
+          "memberName": "Robin Wonsley",
           "value": "Aye"
         },
         {
@@ -9848,11 +9920,7 @@
           "value": "Aye"
         },
         {
-          "memberName": "Elliott Payne",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Aurin Chowdhury",
+          "memberName": "LaTrisha Vetaw",
           "value": "Aye"
         },
         {
@@ -9860,15 +9928,27 @@
           "value": "Aye"
         },
         {
-          "memberName": "Soren Stevenson",
-          "value": "Aye"
-        },
-        {
           "memberName": "Elizabeth Shaffer",
           "value": "Aye"
         },
         {
+          "memberName": "Soren Stevenson",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Jason Chavez",
+          "value": "Aye"
+        },
+        {
           "memberName": "Jamison Whiting",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Aurin Chowdhury",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Linea Palmisano",
           "value": "Aye"
         }
       ]
@@ -9888,7 +9968,7 @@
       "fileUrl": "https://lims.minneapolismn.gov/File/2026-01312",
       "votes": [
         {
-          "memberName": "Linea Palmisano",
+          "memberName": "Elliott Payne",
           "value": "Aye"
         },
         {
@@ -9896,19 +9976,11 @@
           "value": "Aye"
         },
         {
-          "memberName": "Robin Wonsley",
-          "value": "Aye"
-        },
-        {
-          "memberName": "LaTrisha Vetaw",
-          "value": "Aye"
-        },
-        {
           "memberName": "Aisha Chughtai",
           "value": "Aye"
         },
         {
-          "memberName": "Jason Chavez",
+          "memberName": "Robin Wonsley",
           "value": "Aye"
         },
         {
@@ -9916,11 +9988,7 @@
           "value": "Aye"
         },
         {
-          "memberName": "Elliott Payne",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Aurin Chowdhury",
+          "memberName": "LaTrisha Vetaw",
           "value": "Aye"
         },
         {
@@ -9928,15 +9996,27 @@
           "value": "Aye"
         },
         {
-          "memberName": "Soren Stevenson",
-          "value": "Aye"
-        },
-        {
           "memberName": "Elizabeth Shaffer",
           "value": "Aye"
         },
         {
+          "memberName": "Soren Stevenson",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Jason Chavez",
+          "value": "Aye"
+        },
+        {
           "memberName": "Jamison Whiting",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Aurin Chowdhury",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Linea Palmisano",
           "value": "Aye"
         }
       ]
@@ -9956,7 +10036,7 @@
       "fileUrl": "https://lims.minneapolismn.gov/File/2026-01312",
       "votes": [
         {
-          "memberName": "Linea Palmisano",
+          "memberName": "Elliott Payne",
           "value": "Aye"
         },
         {
@@ -9964,19 +10044,11 @@
           "value": "Aye"
         },
         {
-          "memberName": "Robin Wonsley",
-          "value": "Aye"
-        },
-        {
-          "memberName": "LaTrisha Vetaw",
-          "value": "Aye"
-        },
-        {
           "memberName": "Aisha Chughtai",
           "value": "Aye"
         },
         {
-          "memberName": "Jason Chavez",
+          "memberName": "Robin Wonsley",
           "value": "Aye"
         },
         {
@@ -9984,11 +10056,7 @@
           "value": "Aye"
         },
         {
-          "memberName": "Elliott Payne",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Aurin Chowdhury",
+          "memberName": "LaTrisha Vetaw",
           "value": "Aye"
         },
         {
@@ -9996,15 +10064,27 @@
           "value": "Aye"
         },
         {
-          "memberName": "Soren Stevenson",
-          "value": "Aye"
-        },
-        {
           "memberName": "Elizabeth Shaffer",
           "value": "Aye"
         },
         {
+          "memberName": "Soren Stevenson",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Jason Chavez",
+          "value": "Aye"
+        },
+        {
           "memberName": "Jamison Whiting",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Aurin Chowdhury",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Linea Palmisano",
           "value": "Aye"
         }
       ]
@@ -10024,7 +10104,7 @@
       "fileUrl": "https://lims.minneapolismn.gov/File/2026-01313",
       "votes": [
         {
-          "memberName": "Linea Palmisano",
+          "memberName": "Elliott Payne",
           "value": "Aye"
         },
         {
@@ -10032,19 +10112,11 @@
           "value": "Aye"
         },
         {
-          "memberName": "Robin Wonsley",
-          "value": "Aye"
-        },
-        {
-          "memberName": "LaTrisha Vetaw",
-          "value": "Aye"
-        },
-        {
           "memberName": "Aisha Chughtai",
           "value": "Aye"
         },
         {
-          "memberName": "Jason Chavez",
+          "memberName": "Robin Wonsley",
           "value": "Aye"
         },
         {
@@ -10052,11 +10124,7 @@
           "value": "Aye"
         },
         {
-          "memberName": "Elliott Payne",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Aurin Chowdhury",
+          "memberName": "LaTrisha Vetaw",
           "value": "Aye"
         },
         {
@@ -10064,15 +10132,27 @@
           "value": "Aye"
         },
         {
-          "memberName": "Soren Stevenson",
-          "value": "Aye"
-        },
-        {
           "memberName": "Elizabeth Shaffer",
           "value": "Aye"
         },
         {
+          "memberName": "Soren Stevenson",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Jason Chavez",
+          "value": "Aye"
+        },
+        {
           "memberName": "Jamison Whiting",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Aurin Chowdhury",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Linea Palmisano",
           "value": "Aye"
         }
       ]
@@ -10092,7 +10172,7 @@
       "fileUrl": "https://lims.minneapolismn.gov/File/2026-01313",
       "votes": [
         {
-          "memberName": "Linea Palmisano",
+          "memberName": "Elliott Payne",
           "value": "Aye"
         },
         {
@@ -10100,19 +10180,11 @@
           "value": "Aye"
         },
         {
-          "memberName": "Robin Wonsley",
-          "value": "Aye"
-        },
-        {
-          "memberName": "LaTrisha Vetaw",
-          "value": "Aye"
-        },
-        {
           "memberName": "Aisha Chughtai",
           "value": "Aye"
         },
         {
-          "memberName": "Jason Chavez",
+          "memberName": "Robin Wonsley",
           "value": "Aye"
         },
         {
@@ -10120,11 +10192,7 @@
           "value": "Aye"
         },
         {
-          "memberName": "Elliott Payne",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Aurin Chowdhury",
+          "memberName": "LaTrisha Vetaw",
           "value": "Aye"
         },
         {
@@ -10132,15 +10200,27 @@
           "value": "Aye"
         },
         {
-          "memberName": "Soren Stevenson",
-          "value": "Aye"
-        },
-        {
           "memberName": "Elizabeth Shaffer",
           "value": "Aye"
         },
         {
+          "memberName": "Soren Stevenson",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Jason Chavez",
+          "value": "Aye"
+        },
+        {
           "memberName": "Jamison Whiting",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Aurin Chowdhury",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Linea Palmisano",
           "value": "Aye"
         }
       ]
@@ -10160,7 +10240,7 @@
       "fileUrl": "https://lims.minneapolismn.gov/File/2026-01313",
       "votes": [
         {
-          "memberName": "Linea Palmisano",
+          "memberName": "Elliott Payne",
           "value": "Aye"
         },
         {
@@ -10168,19 +10248,11 @@
           "value": "Aye"
         },
         {
-          "memberName": "Robin Wonsley",
-          "value": "Aye"
-        },
-        {
-          "memberName": "LaTrisha Vetaw",
-          "value": "Aye"
-        },
-        {
           "memberName": "Aisha Chughtai",
           "value": "Aye"
         },
         {
-          "memberName": "Jason Chavez",
+          "memberName": "Robin Wonsley",
           "value": "Aye"
         },
         {
@@ -10188,11 +10260,7 @@
           "value": "Aye"
         },
         {
-          "memberName": "Elliott Payne",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Aurin Chowdhury",
+          "memberName": "LaTrisha Vetaw",
           "value": "Aye"
         },
         {
@@ -10200,15 +10268,27 @@
           "value": "Aye"
         },
         {
-          "memberName": "Soren Stevenson",
-          "value": "Aye"
-        },
-        {
           "memberName": "Elizabeth Shaffer",
           "value": "Aye"
         },
         {
+          "memberName": "Soren Stevenson",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Jason Chavez",
+          "value": "Aye"
+        },
+        {
           "memberName": "Jamison Whiting",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Aurin Chowdhury",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Linea Palmisano",
           "value": "Aye"
         }
       ]
@@ -10228,7 +10308,7 @@
       "fileUrl": "https://lims.minneapolismn.gov/File/2026-01313",
       "votes": [
         {
-          "memberName": "Linea Palmisano",
+          "memberName": "Elliott Payne",
           "value": "Aye"
         },
         {
@@ -10236,19 +10316,11 @@
           "value": "Aye"
         },
         {
-          "memberName": "Robin Wonsley",
-          "value": "Aye"
-        },
-        {
-          "memberName": "LaTrisha Vetaw",
-          "value": "Aye"
-        },
-        {
           "memberName": "Aisha Chughtai",
           "value": "Aye"
         },
         {
-          "memberName": "Jason Chavez",
+          "memberName": "Robin Wonsley",
           "value": "Aye"
         },
         {
@@ -10256,11 +10328,7 @@
           "value": "Aye"
         },
         {
-          "memberName": "Elliott Payne",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Aurin Chowdhury",
+          "memberName": "LaTrisha Vetaw",
           "value": "Aye"
         },
         {
@@ -10268,15 +10336,27 @@
           "value": "Aye"
         },
         {
-          "memberName": "Soren Stevenson",
-          "value": "Aye"
-        },
-        {
           "memberName": "Elizabeth Shaffer",
           "value": "Aye"
         },
         {
+          "memberName": "Soren Stevenson",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Jason Chavez",
+          "value": "Aye"
+        },
+        {
           "memberName": "Jamison Whiting",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Aurin Chowdhury",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Linea Palmisano",
           "value": "Aye"
         }
       ]
@@ -10296,7 +10376,7 @@
       "fileUrl": "https://lims.minneapolismn.gov/File/2026-01313",
       "votes": [
         {
-          "memberName": "Linea Palmisano",
+          "memberName": "Elliott Payne",
           "value": "Aye"
         },
         {
@@ -10304,19 +10384,11 @@
           "value": "Aye"
         },
         {
-          "memberName": "Robin Wonsley",
-          "value": "Aye"
-        },
-        {
-          "memberName": "LaTrisha Vetaw",
-          "value": "Aye"
-        },
-        {
           "memberName": "Aisha Chughtai",
           "value": "Aye"
         },
         {
-          "memberName": "Jason Chavez",
+          "memberName": "Robin Wonsley",
           "value": "Aye"
         },
         {
@@ -10324,11 +10396,7 @@
           "value": "Aye"
         },
         {
-          "memberName": "Elliott Payne",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Aurin Chowdhury",
+          "memberName": "LaTrisha Vetaw",
           "value": "Aye"
         },
         {
@@ -10336,15 +10404,27 @@
           "value": "Aye"
         },
         {
-          "memberName": "Soren Stevenson",
-          "value": "Aye"
-        },
-        {
           "memberName": "Elizabeth Shaffer",
           "value": "Aye"
         },
         {
+          "memberName": "Soren Stevenson",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Jason Chavez",
+          "value": "Aye"
+        },
+        {
           "memberName": "Jamison Whiting",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Aurin Chowdhury",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Linea Palmisano",
           "value": "Aye"
         }
       ]
@@ -10364,7 +10444,7 @@
       "fileUrl": "https://lims.minneapolismn.gov/File/2026-01313",
       "votes": [
         {
-          "memberName": "Linea Palmisano",
+          "memberName": "Elliott Payne",
           "value": "Aye"
         },
         {
@@ -10372,19 +10452,11 @@
           "value": "Aye"
         },
         {
-          "memberName": "Robin Wonsley",
-          "value": "Aye"
-        },
-        {
-          "memberName": "LaTrisha Vetaw",
-          "value": "Aye"
-        },
-        {
           "memberName": "Aisha Chughtai",
           "value": "Aye"
         },
         {
-          "memberName": "Jason Chavez",
+          "memberName": "Robin Wonsley",
           "value": "Aye"
         },
         {
@@ -10392,11 +10464,7 @@
           "value": "Aye"
         },
         {
-          "memberName": "Elliott Payne",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Aurin Chowdhury",
+          "memberName": "LaTrisha Vetaw",
           "value": "Aye"
         },
         {
@@ -10404,15 +10472,27 @@
           "value": "Aye"
         },
         {
-          "memberName": "Soren Stevenson",
-          "value": "Aye"
-        },
-        {
           "memberName": "Elizabeth Shaffer",
           "value": "Aye"
         },
         {
+          "memberName": "Soren Stevenson",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Jason Chavez",
+          "value": "Aye"
+        },
+        {
           "memberName": "Jamison Whiting",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Aurin Chowdhury",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Linea Palmisano",
           "value": "Aye"
         }
       ]
@@ -10432,7 +10512,7 @@
       "fileUrl": "https://lims.minneapolismn.gov/File/2026-01313",
       "votes": [
         {
-          "memberName": "Linea Palmisano",
+          "memberName": "Elliott Payne",
           "value": "Aye"
         },
         {
@@ -10440,19 +10520,11 @@
           "value": "Aye"
         },
         {
-          "memberName": "Robin Wonsley",
-          "value": "Aye"
-        },
-        {
-          "memberName": "LaTrisha Vetaw",
-          "value": "Aye"
-        },
-        {
           "memberName": "Aisha Chughtai",
           "value": "Aye"
         },
         {
-          "memberName": "Jason Chavez",
+          "memberName": "Robin Wonsley",
           "value": "Aye"
         },
         {
@@ -10460,11 +10532,7 @@
           "value": "Aye"
         },
         {
-          "memberName": "Elliott Payne",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Aurin Chowdhury",
+          "memberName": "LaTrisha Vetaw",
           "value": "Aye"
         },
         {
@@ -10472,15 +10540,27 @@
           "value": "Aye"
         },
         {
-          "memberName": "Soren Stevenson",
-          "value": "Aye"
-        },
-        {
           "memberName": "Elizabeth Shaffer",
           "value": "Aye"
         },
         {
+          "memberName": "Soren Stevenson",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Jason Chavez",
+          "value": "Aye"
+        },
+        {
           "memberName": "Jamison Whiting",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Aurin Chowdhury",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Linea Palmisano",
           "value": "Aye"
         }
       ]
@@ -10500,7 +10580,7 @@
       "fileUrl": "https://lims.minneapolismn.gov/File/2026-01313",
       "votes": [
         {
-          "memberName": "Linea Palmisano",
+          "memberName": "Elliott Payne",
           "value": "Aye"
         },
         {
@@ -10508,19 +10588,11 @@
           "value": "Aye"
         },
         {
-          "memberName": "Robin Wonsley",
-          "value": "Aye"
-        },
-        {
-          "memberName": "LaTrisha Vetaw",
-          "value": "Aye"
-        },
-        {
           "memberName": "Aisha Chughtai",
           "value": "Aye"
         },
         {
-          "memberName": "Jason Chavez",
+          "memberName": "Robin Wonsley",
           "value": "Aye"
         },
         {
@@ -10528,11 +10600,7 @@
           "value": "Aye"
         },
         {
-          "memberName": "Elliott Payne",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Aurin Chowdhury",
+          "memberName": "LaTrisha Vetaw",
           "value": "Aye"
         },
         {
@@ -10540,15 +10608,27 @@
           "value": "Aye"
         },
         {
-          "memberName": "Soren Stevenson",
-          "value": "Aye"
-        },
-        {
           "memberName": "Elizabeth Shaffer",
           "value": "Aye"
         },
         {
+          "memberName": "Soren Stevenson",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Jason Chavez",
+          "value": "Aye"
+        },
+        {
           "memberName": "Jamison Whiting",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Aurin Chowdhury",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Linea Palmisano",
           "value": "Aye"
         }
       ]
@@ -10568,7 +10648,7 @@
       "fileUrl": "https://lims.minneapolismn.gov/File/2026-01314",
       "votes": [
         {
-          "memberName": "Linea Palmisano",
+          "memberName": "Elliott Payne",
           "value": "Aye"
         },
         {
@@ -10576,19 +10656,11 @@
           "value": "Aye"
         },
         {
-          "memberName": "Robin Wonsley",
-          "value": "Aye"
-        },
-        {
-          "memberName": "LaTrisha Vetaw",
-          "value": "Aye"
-        },
-        {
           "memberName": "Aisha Chughtai",
           "value": "Aye"
         },
         {
-          "memberName": "Jason Chavez",
+          "memberName": "Robin Wonsley",
           "value": "Aye"
         },
         {
@@ -10596,11 +10668,7 @@
           "value": "Aye"
         },
         {
-          "memberName": "Elliott Payne",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Aurin Chowdhury",
+          "memberName": "LaTrisha Vetaw",
           "value": "Aye"
         },
         {
@@ -10608,15 +10676,27 @@
           "value": "Aye"
         },
         {
-          "memberName": "Soren Stevenson",
-          "value": "Aye"
-        },
-        {
           "memberName": "Elizabeth Shaffer",
           "value": "Aye"
         },
         {
+          "memberName": "Soren Stevenson",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Jason Chavez",
+          "value": "Aye"
+        },
+        {
           "memberName": "Jamison Whiting",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Aurin Chowdhury",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Linea Palmisano",
           "value": "Aye"
         }
       ]
@@ -10636,7 +10716,7 @@
       "fileUrl": "https://lims.minneapolismn.gov/File/2026-01314",
       "votes": [
         {
-          "memberName": "Linea Palmisano",
+          "memberName": "Elliott Payne",
           "value": "Aye"
         },
         {
@@ -10644,19 +10724,11 @@
           "value": "Aye"
         },
         {
-          "memberName": "Robin Wonsley",
-          "value": "Aye"
-        },
-        {
-          "memberName": "LaTrisha Vetaw",
-          "value": "Aye"
-        },
-        {
           "memberName": "Aisha Chughtai",
           "value": "Aye"
         },
         {
-          "memberName": "Jason Chavez",
+          "memberName": "Robin Wonsley",
           "value": "Aye"
         },
         {
@@ -10664,11 +10736,7 @@
           "value": "Aye"
         },
         {
-          "memberName": "Elliott Payne",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Aurin Chowdhury",
+          "memberName": "LaTrisha Vetaw",
           "value": "Aye"
         },
         {
@@ -10676,15 +10744,27 @@
           "value": "Aye"
         },
         {
-          "memberName": "Soren Stevenson",
-          "value": "Aye"
-        },
-        {
           "memberName": "Elizabeth Shaffer",
           "value": "Aye"
         },
         {
+          "memberName": "Soren Stevenson",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Jason Chavez",
+          "value": "Aye"
+        },
+        {
           "memberName": "Jamison Whiting",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Aurin Chowdhury",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Linea Palmisano",
           "value": "Aye"
         }
       ]
@@ -10704,7 +10784,7 @@
       "fileUrl": "https://lims.minneapolismn.gov/File/2026-01314",
       "votes": [
         {
-          "memberName": "Linea Palmisano",
+          "memberName": "Elliott Payne",
           "value": "Aye"
         },
         {
@@ -10712,19 +10792,11 @@
           "value": "Aye"
         },
         {
-          "memberName": "Robin Wonsley",
-          "value": "Aye"
-        },
-        {
-          "memberName": "LaTrisha Vetaw",
-          "value": "Aye"
-        },
-        {
           "memberName": "Aisha Chughtai",
           "value": "Aye"
         },
         {
-          "memberName": "Jason Chavez",
+          "memberName": "Robin Wonsley",
           "value": "Aye"
         },
         {
@@ -10732,11 +10804,7 @@
           "value": "Aye"
         },
         {
-          "memberName": "Elliott Payne",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Aurin Chowdhury",
+          "memberName": "LaTrisha Vetaw",
           "value": "Aye"
         },
         {
@@ -10744,15 +10812,27 @@
           "value": "Aye"
         },
         {
-          "memberName": "Soren Stevenson",
-          "value": "Aye"
-        },
-        {
           "memberName": "Elizabeth Shaffer",
           "value": "Aye"
         },
         {
+          "memberName": "Soren Stevenson",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Jason Chavez",
+          "value": "Aye"
+        },
+        {
           "memberName": "Jamison Whiting",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Aurin Chowdhury",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Linea Palmisano",
           "value": "Aye"
         }
       ]
@@ -10772,7 +10852,7 @@
       "fileUrl": "https://lims.minneapolismn.gov/File/2026-01315",
       "votes": [
         {
-          "memberName": "Linea Palmisano",
+          "memberName": "Elliott Payne",
           "value": "Aye"
         },
         {
@@ -10780,19 +10860,11 @@
           "value": "Aye"
         },
         {
-          "memberName": "Robin Wonsley",
-          "value": "Aye"
-        },
-        {
-          "memberName": "LaTrisha Vetaw",
-          "value": "Aye"
-        },
-        {
           "memberName": "Aisha Chughtai",
           "value": "Aye"
         },
         {
-          "memberName": "Jason Chavez",
+          "memberName": "Robin Wonsley",
           "value": "Aye"
         },
         {
@@ -10800,11 +10872,7 @@
           "value": "Aye"
         },
         {
-          "memberName": "Elliott Payne",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Aurin Chowdhury",
+          "memberName": "LaTrisha Vetaw",
           "value": "Aye"
         },
         {
@@ -10812,15 +10880,27 @@
           "value": "Aye"
         },
         {
-          "memberName": "Soren Stevenson",
-          "value": "Aye"
-        },
-        {
           "memberName": "Elizabeth Shaffer",
           "value": "Aye"
         },
         {
+          "memberName": "Soren Stevenson",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Jason Chavez",
+          "value": "Aye"
+        },
+        {
           "memberName": "Jamison Whiting",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Aurin Chowdhury",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Linea Palmisano",
           "value": "Aye"
         }
       ]
@@ -10840,7 +10920,7 @@
       "fileUrl": "https://lims.minneapolismn.gov/File/2026-01316",
       "votes": [
         {
-          "memberName": "Linea Palmisano",
+          "memberName": "Elliott Payne",
           "value": "Aye"
         },
         {
@@ -10848,19 +10928,11 @@
           "value": "Aye"
         },
         {
-          "memberName": "Robin Wonsley",
-          "value": "Aye"
-        },
-        {
-          "memberName": "LaTrisha Vetaw",
-          "value": "Aye"
-        },
-        {
           "memberName": "Aisha Chughtai",
           "value": "Aye"
         },
         {
-          "memberName": "Jason Chavez",
+          "memberName": "Robin Wonsley",
           "value": "Aye"
         },
         {
@@ -10868,11 +10940,7 @@
           "value": "Aye"
         },
         {
-          "memberName": "Elliott Payne",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Aurin Chowdhury",
+          "memberName": "LaTrisha Vetaw",
           "value": "Aye"
         },
         {
@@ -10880,15 +10948,27 @@
           "value": "Aye"
         },
         {
-          "memberName": "Soren Stevenson",
-          "value": "Aye"
-        },
-        {
           "memberName": "Elizabeth Shaffer",
           "value": "Aye"
         },
         {
+          "memberName": "Soren Stevenson",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Jason Chavez",
+          "value": "Aye"
+        },
+        {
           "memberName": "Jamison Whiting",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Aurin Chowdhury",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Linea Palmisano",
           "value": "Aye"
         }
       ]
@@ -10908,7 +10988,7 @@
       "fileUrl": "https://lims.minneapolismn.gov/File/2026-01317",
       "votes": [
         {
-          "memberName": "Linea Palmisano",
+          "memberName": "Elliott Payne",
           "value": "Aye"
         },
         {
@@ -10916,19 +10996,11 @@
           "value": "Aye"
         },
         {
-          "memberName": "Robin Wonsley",
-          "value": "Aye"
-        },
-        {
-          "memberName": "LaTrisha Vetaw",
-          "value": "Aye"
-        },
-        {
           "memberName": "Aisha Chughtai",
           "value": "Aye"
         },
         {
-          "memberName": "Jason Chavez",
+          "memberName": "Robin Wonsley",
           "value": "Aye"
         },
         {
@@ -10936,11 +11008,7 @@
           "value": "Aye"
         },
         {
-          "memberName": "Elliott Payne",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Aurin Chowdhury",
+          "memberName": "LaTrisha Vetaw",
           "value": "Aye"
         },
         {
@@ -10948,15 +11016,27 @@
           "value": "Aye"
         },
         {
-          "memberName": "Soren Stevenson",
-          "value": "Aye"
-        },
-        {
           "memberName": "Elizabeth Shaffer",
           "value": "Aye"
         },
         {
+          "memberName": "Soren Stevenson",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Jason Chavez",
+          "value": "Aye"
+        },
+        {
           "memberName": "Jamison Whiting",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Aurin Chowdhury",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Linea Palmisano",
           "value": "Aye"
         }
       ]
@@ -10976,7 +11056,7 @@
       "fileUrl": "https://lims.minneapolismn.gov/File/2026-01318",
       "votes": [
         {
-          "memberName": "Linea Palmisano",
+          "memberName": "Elliott Payne",
           "value": "Aye"
         },
         {
@@ -10984,19 +11064,11 @@
           "value": "Aye"
         },
         {
-          "memberName": "Robin Wonsley",
-          "value": "Aye"
-        },
-        {
-          "memberName": "LaTrisha Vetaw",
-          "value": "Aye"
-        },
-        {
           "memberName": "Aisha Chughtai",
           "value": "Aye"
         },
         {
-          "memberName": "Jason Chavez",
+          "memberName": "Robin Wonsley",
           "value": "Aye"
         },
         {
@@ -11004,11 +11076,7 @@
           "value": "Aye"
         },
         {
-          "memberName": "Elliott Payne",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Aurin Chowdhury",
+          "memberName": "LaTrisha Vetaw",
           "value": "Aye"
         },
         {
@@ -11016,15 +11084,27 @@
           "value": "Aye"
         },
         {
-          "memberName": "Soren Stevenson",
-          "value": "Aye"
-        },
-        {
           "memberName": "Elizabeth Shaffer",
           "value": "Aye"
         },
         {
+          "memberName": "Soren Stevenson",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Jason Chavez",
+          "value": "Aye"
+        },
+        {
           "memberName": "Jamison Whiting",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Aurin Chowdhury",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Linea Palmisano",
           "value": "Aye"
         }
       ]
@@ -11044,7 +11124,7 @@
       "fileUrl": "https://lims.minneapolismn.gov/File/2026-01319",
       "votes": [
         {
-          "memberName": "Linea Palmisano",
+          "memberName": "Elliott Payne",
           "value": "Aye"
         },
         {
@@ -11052,19 +11132,11 @@
           "value": "Aye"
         },
         {
-          "memberName": "Robin Wonsley",
-          "value": "Aye"
-        },
-        {
-          "memberName": "LaTrisha Vetaw",
-          "value": "Aye"
-        },
-        {
           "memberName": "Aisha Chughtai",
           "value": "Aye"
         },
         {
-          "memberName": "Jason Chavez",
+          "memberName": "Robin Wonsley",
           "value": "Aye"
         },
         {
@@ -11072,11 +11144,7 @@
           "value": "Aye"
         },
         {
-          "memberName": "Elliott Payne",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Aurin Chowdhury",
+          "memberName": "LaTrisha Vetaw",
           "value": "Aye"
         },
         {
@@ -11084,15 +11152,27 @@
           "value": "Aye"
         },
         {
-          "memberName": "Soren Stevenson",
-          "value": "Aye"
-        },
-        {
           "memberName": "Elizabeth Shaffer",
           "value": "Aye"
         },
         {
+          "memberName": "Soren Stevenson",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Jason Chavez",
+          "value": "Aye"
+        },
+        {
           "memberName": "Jamison Whiting",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Aurin Chowdhury",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Linea Palmisano",
           "value": "Aye"
         }
       ]
@@ -11112,7 +11192,7 @@
       "fileUrl": "https://lims.minneapolismn.gov/File/2026-01320",
       "votes": [
         {
-          "memberName": "Linea Palmisano",
+          "memberName": "Elliott Payne",
           "value": "Aye"
         },
         {
@@ -11120,19 +11200,11 @@
           "value": "Aye"
         },
         {
-          "memberName": "Robin Wonsley",
-          "value": "Aye"
-        },
-        {
-          "memberName": "LaTrisha Vetaw",
-          "value": "Aye"
-        },
-        {
           "memberName": "Aisha Chughtai",
           "value": "Aye"
         },
         {
-          "memberName": "Jason Chavez",
+          "memberName": "Robin Wonsley",
           "value": "Aye"
         },
         {
@@ -11140,11 +11212,7 @@
           "value": "Aye"
         },
         {
-          "memberName": "Elliott Payne",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Aurin Chowdhury",
+          "memberName": "LaTrisha Vetaw",
           "value": "Aye"
         },
         {
@@ -11152,15 +11220,27 @@
           "value": "Aye"
         },
         {
-          "memberName": "Soren Stevenson",
-          "value": "Aye"
-        },
-        {
           "memberName": "Elizabeth Shaffer",
           "value": "Aye"
         },
         {
+          "memberName": "Soren Stevenson",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Jason Chavez",
+          "value": "Aye"
+        },
+        {
           "memberName": "Jamison Whiting",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Aurin Chowdhury",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Linea Palmisano",
           "value": "Aye"
         }
       ]
@@ -11452,7 +11532,7 @@
       "fileUrl": "https://lims.minneapolismn.gov/File/2026-01324",
       "votes": [
         {
-          "memberName": "Linea Palmisano",
+          "memberName": "Elliott Payne",
           "value": "Aye"
         },
         {
@@ -11460,19 +11540,11 @@
           "value": "Aye"
         },
         {
-          "memberName": "Robin Wonsley",
-          "value": "Aye"
-        },
-        {
-          "memberName": "LaTrisha Vetaw",
-          "value": "Aye"
-        },
-        {
           "memberName": "Aisha Chughtai",
           "value": "Aye"
         },
         {
-          "memberName": "Jason Chavez",
+          "memberName": "Robin Wonsley",
           "value": "Aye"
         },
         {
@@ -11480,11 +11552,7 @@
           "value": "Aye"
         },
         {
-          "memberName": "Elliott Payne",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Aurin Chowdhury",
+          "memberName": "LaTrisha Vetaw",
           "value": "Aye"
         },
         {
@@ -11492,15 +11560,27 @@
           "value": "Aye"
         },
         {
-          "memberName": "Soren Stevenson",
-          "value": "Aye"
-        },
-        {
           "memberName": "Elizabeth Shaffer",
           "value": "Aye"
         },
         {
+          "memberName": "Soren Stevenson",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Jason Chavez",
+          "value": "Aye"
+        },
+        {
           "memberName": "Jamison Whiting",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Aurin Chowdhury",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Linea Palmisano",
           "value": "Aye"
         }
       ]
@@ -11520,7 +11600,7 @@
       "fileUrl": "https://lims.minneapolismn.gov/File/2026-01329",
       "votes": [
         {
-          "memberName": "Linea Palmisano",
+          "memberName": "Elliott Payne",
           "value": "Aye"
         },
         {
@@ -11528,19 +11608,11 @@
           "value": "Aye"
         },
         {
-          "memberName": "Robin Wonsley",
-          "value": "Aye"
-        },
-        {
-          "memberName": "LaTrisha Vetaw",
-          "value": "Aye"
-        },
-        {
           "memberName": "Aisha Chughtai",
           "value": "Aye"
         },
         {
-          "memberName": "Jason Chavez",
+          "memberName": "Robin Wonsley",
           "value": "Aye"
         },
         {
@@ -11548,11 +11620,7 @@
           "value": "Aye"
         },
         {
-          "memberName": "Elliott Payne",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Aurin Chowdhury",
+          "memberName": "LaTrisha Vetaw",
           "value": "Aye"
         },
         {
@@ -11560,15 +11628,27 @@
           "value": "Aye"
         },
         {
-          "memberName": "Soren Stevenson",
-          "value": "Aye"
-        },
-        {
           "memberName": "Elizabeth Shaffer",
           "value": "Aye"
         },
         {
+          "memberName": "Soren Stevenson",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Jason Chavez",
+          "value": "Aye"
+        },
+        {
           "memberName": "Jamison Whiting",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Aurin Chowdhury",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Linea Palmisano",
           "value": "Aye"
         }
       ]
@@ -11588,7 +11668,7 @@
       "fileUrl": "https://lims.minneapolismn.gov/File/2026-01330",
       "votes": [
         {
-          "memberName": "Linea Palmisano",
+          "memberName": "Elliott Payne",
           "value": "Aye"
         },
         {
@@ -11596,19 +11676,11 @@
           "value": "Aye"
         },
         {
-          "memberName": "Robin Wonsley",
-          "value": "Aye"
-        },
-        {
-          "memberName": "LaTrisha Vetaw",
-          "value": "Aye"
-        },
-        {
           "memberName": "Aisha Chughtai",
           "value": "Aye"
         },
         {
-          "memberName": "Jason Chavez",
+          "memberName": "Robin Wonsley",
           "value": "Aye"
         },
         {
@@ -11616,11 +11688,7 @@
           "value": "Aye"
         },
         {
-          "memberName": "Elliott Payne",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Aurin Chowdhury",
+          "memberName": "LaTrisha Vetaw",
           "value": "Aye"
         },
         {
@@ -11628,15 +11696,27 @@
           "value": "Aye"
         },
         {
-          "memberName": "Soren Stevenson",
-          "value": "Aye"
-        },
-        {
           "memberName": "Elizabeth Shaffer",
           "value": "Aye"
         },
         {
+          "memberName": "Soren Stevenson",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Jason Chavez",
+          "value": "Aye"
+        },
+        {
           "memberName": "Jamison Whiting",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Aurin Chowdhury",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Linea Palmisano",
           "value": "Aye"
         }
       ]
@@ -11671,7 +11751,7 @@
       "fileUrl": "https://lims.minneapolismn.gov/File/2026-01331",
       "votes": [
         {
-          "memberName": "Linea Palmisano",
+          "memberName": "Elliott Payne",
           "value": "Aye"
         },
         {
@@ -11679,19 +11759,11 @@
           "value": "Aye"
         },
         {
-          "memberName": "Robin Wonsley",
-          "value": "Aye"
-        },
-        {
-          "memberName": "LaTrisha Vetaw",
-          "value": "Aye"
-        },
-        {
           "memberName": "Aisha Chughtai",
           "value": "Aye"
         },
         {
-          "memberName": "Jason Chavez",
+          "memberName": "Robin Wonsley",
           "value": "Aye"
         },
         {
@@ -11699,11 +11771,7 @@
           "value": "Aye"
         },
         {
-          "memberName": "Elliott Payne",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Aurin Chowdhury",
+          "memberName": "LaTrisha Vetaw",
           "value": "Aye"
         },
         {
@@ -11711,15 +11779,27 @@
           "value": "Aye"
         },
         {
-          "memberName": "Soren Stevenson",
-          "value": "Aye"
-        },
-        {
           "memberName": "Elizabeth Shaffer",
           "value": "Aye"
         },
         {
+          "memberName": "Soren Stevenson",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Jason Chavez",
+          "value": "Aye"
+        },
+        {
           "memberName": "Jamison Whiting",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Aurin Chowdhury",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Linea Palmisano",
           "value": "Aye"
         }
       ]
@@ -11731,8 +11811,8 @@
       "agendaNumber": null,
       "title": "Setting a public hearing for January 6, 2027, to consider the following appointments to the Minneapolis Commission on Civil Rights: Sarah Carthen Watson, Ward 5, Seat 1; Rachel Chambers, Ward 4, Seat 4; Destiny Prosper, Ward 4, Seat 3; Bob Fine, Ward 13, Seat 2; Jo Hamburge, Ward 3, Seat 5; Olajoke Olateju, Ward 6, Seat 6; Viviana Salazar, Ward 5, Seat 7; Meg O'Brien, Ward 13, Seat 12.",
       "isConsent": false,
-      "actionName": "Scheduled",
-      "passedFlagName": "Failed",
+      "actionName": "Public hearing set for   1/6/2027",
+      "passedFlagName": "Passed",
       "matterFile": "2026-01334",
       "matterId": null,
       "matterType": "Action",
@@ -11836,8 +11916,8 @@
       "agendaNumber": null,
       "title": "Authorizing a State of Minnesota Joint Powers Agreement with the Bureau of Criminal Apprehension (BCA), in the amount of $85,800 annually over 5 years for a total amount not to exceed $429,000, for access to the Minnesota Criminal Justice Data Communications Network (CJDN).",
       "isConsent": false,
-      "actionName": "Scheduled",
-      "passedFlagName": "Failed",
+      "actionName": "Approved",
+      "passedFlagName": "Passed",
       "matterFile": "2026-01341",
       "matterId": null,
       "matterType": "Action",
@@ -11851,8 +11931,8 @@
       "agendaNumber": null,
       "title": "Passage of Resolution authorizing Minneapolis Policeto enter into Joint Powers Agreements with the State of Minnesota, Department of Public Safety, Bureau of Criminal Apprehension, to use systems and tools available over the State’s Criminal Justice Data Communications Network (CJDN).",
       "isConsent": false,
-      "actionName": "Scheduled",
-      "passedFlagName": "Failed",
+      "actionName": "Approved",
+      "passedFlagName": "Passed",
       "matterFile": "2026-01341",
       "matterId": null,
       "matterType": "Resolution",
@@ -11866,8 +11946,8 @@
       "agendaNumber": null,
       "title": "Authorizing an increase to contract COM0003838 with Canopy Roots, LLC, in the amount of $4,916,667 for a total amount not to exceed $33,242,352, and an extension through October 31, 2027, for behavioral crisis response services.",
       "isConsent": false,
-      "actionName": "Scheduled",
-      "passedFlagName": "Failed",
+      "actionName": "Approved",
+      "passedFlagName": "Passed",
       "matterFile": "2026-01344",
       "matterId": null,
       "matterType": "Action",
@@ -11881,8 +11961,8 @@
       "agendaNumber": null,
       "title": "Authorizing an agreement with Hennepin County Sheriff's Office to work collaboratively as the Multi-Jurisdictional Dive Team for a period of five (5) years beginning January 1, 2027, to December 31, 2031.",
       "isConsent": false,
-      "actionName": "Scheduled",
-      "passedFlagName": "Failed",
+      "actionName": "Approved",
+      "passedFlagName": "Passed",
       "matterFile": "2026-01345",
       "matterId": null,
       "matterType": "Action",
@@ -11896,8 +11976,8 @@
       "agendaNumber": null,
       "title": "Accepting a federal grant from the Minnesota Department of Public Safety, in the amount of $33,550, for Towards Zero Death traffic enforcement efforts.",
       "isConsent": false,
-      "actionName": "Scheduled",
-      "passedFlagName": "Failed",
+      "actionName": "Approved",
+      "passedFlagName": "Passed",
       "matterFile": "2026-01346",
       "matterId": null,
       "matterType": "Action",
@@ -11911,8 +11991,8 @@
       "agendaNumber": null,
       "title": "Authorizing a contract with the State ofMinnesota, Department of Public Safety, for theTowards Zero Death Traffic Enforcement Program,to be executed in accordance with Resolution 2025R-112 related to federally-funded grants.",
       "isConsent": false,
-      "actionName": "Scheduled",
-      "passedFlagName": "Failed",
+      "actionName": "Approved",
+      "passedFlagName": "Passed",
       "matterFile": "2026-01346",
       "matterId": null,
       "matterType": "Action",
@@ -11926,8 +12006,8 @@
       "agendaNumber": null,
       "title": "Passage of Resolution approving the disposition of surplus expired surgical and N95 masks by donation to non-profit organizations subject to the requirements of Minneapolis Code of Ordinances &sect;18.160, the City's Surplus Property Disposal Policy and Procedures, and applicable law.",
       "isConsent": false,
-      "actionName": "Scheduled",
-      "passedFlagName": "Failed",
+      "actionName": "Approved",
+      "passedFlagName": "Passed",
       "matterFile": "2026-01347",
       "matterId": null,
       "matterType": "Resolution",
@@ -12346,8 +12426,8 @@
       "agendaNumber": null,
       "title": "Authorizing a contract with The Division of Indian Work, in the amount of $75,000, from December 28, 2026, through September 30, 2027, with the option to extend for up to two (2) additional one-year terms, for a total contract duration of up to three years based on performance, for Doula and Care Coordination services.",
       "isConsent": false,
-      "actionName": "Scheduled",
-      "passedFlagName": "Failed",
+      "actionName": "Approved",
+      "passedFlagName": "Passed",
       "matterFile": "2026-01365",
       "matterId": null,
       "matterType": "Action",
@@ -12361,8 +12441,8 @@
       "agendaNumber": null,
       "title": "Authorizing a contract with Liberty Community Church, in the amount of $75,000, from December 28, 2026, through September 30, 2027, with the option to extend for up to two (2) additional one-year terms, for a total contract duration of up to three yearsbased on performance, for Doula and Care Coordination services.",
       "isConsent": false,
-      "actionName": "Scheduled",
-      "passedFlagName": "Failed",
+      "actionName": "Approved",
+      "passedFlagName": "Passed",
       "matterFile": "2026-01365",
       "matterId": null,
       "matterType": "Action",
@@ -12376,8 +12456,8 @@
       "agendaNumber": null,
       "title": "Authorizing a contract with Cultural Wellness Center in the amount of $75,000, from December 28, 2026, through September 30, 2027, with the option to extend for up to two (2) additional one-year terms, for a total contract duration of up to three yearsbased on performance, for Doula and Care Coordination services.",
       "isConsent": false,
-      "actionName": "Scheduled",
-      "passedFlagName": "Failed",
+      "actionName": "Approved",
+      "passedFlagName": "Passed",
       "matterFile": "2026-01365",
       "matterId": null,
       "matterType": "Action",
@@ -12421,8 +12501,8 @@
       "agendaNumber": null,
       "title": "Authorizing a contract with Mid-Minnesota Legal Aid, in the amount of $90,000, starting on January 1, 2027, to December 31, 2027, with the option for two one-year extensions, for immigration legal services.",
       "isConsent": false,
-      "actionName": "Scheduled",
-      "passedFlagName": "Failed",
+      "actionName": "Approved",
+      "passedFlagName": "Passed",
       "matterFile": "2026-01367",
       "matterId": null,
       "matterType": "Action",
@@ -12436,8 +12516,8 @@
       "agendaNumber": null,
       "title": "Authorizing a contract with Immigrant Law Center of Minnesota, in the amount of $60,000, starting on January 1, 2027, to December 31, 2027, with the option for two one-year extensions, for immigration legal services.",
       "isConsent": false,
-      "actionName": "Scheduled",
-      "passedFlagName": "Failed",
+      "actionName": "Approved",
+      "passedFlagName": "Passed",
       "matterFile": "2026-01367",
       "matterId": null,
       "matterType": "Action",
@@ -12451,8 +12531,8 @@
       "agendaNumber": null,
       "title": "Authorizing a contract with Advocates for Human Rights, in the amount of $80,000, starting on January 1, 2027, to December 31, 2027, with the option for two one-year extensions, for immigration legal services.",
       "isConsent": false,
-      "actionName": "Scheduled",
-      "passedFlagName": "Failed",
+      "actionName": "Approved",
+      "passedFlagName": "Passed",
       "matterFile": "2026-01367",
       "matterId": null,
       "matterType": "Action",
@@ -12466,8 +12546,8 @@
       "agendaNumber": null,
       "title": "Authorizing a contract with International Institute of Minnesota, in the amount of $61,478, starting on January 1, 2027, to December 31, 2027, with the option for two one-year extensions, for immigration legal services.",
       "isConsent": false,
-      "actionName": "Scheduled",
-      "passedFlagName": "Failed",
+      "actionName": "Approved",
+      "passedFlagName": "Passed",
       "matterFile": "2026-01367",
       "matterId": null,
       "matterType": "Action",
@@ -12481,8 +12561,8 @@
       "agendaNumber": null,
       "title": "Authorizing a contract with Volunteer Lawyers Network, in the amount of $80,000, starting on January 1, 2027, to December 31, 2027, with the option for two one-year extensions, for immigration legal services.",
       "isConsent": false,
-      "actionName": "Scheduled",
-      "passedFlagName": "Failed",
+      "actionName": "Approved",
+      "passedFlagName": "Passed",
       "matterFile": "2026-01367",
       "matterId": null,
       "matterType": "Action",
@@ -12496,8 +12576,8 @@
       "agendaNumber": null,
       "title": "Authorizing a contract with Hennepin County Adult Representation Services, in the amount of $25,000, starting on January 1, 2027 to December 31, 2027, with the option for two one-year extensions, for immigration legal services.",
       "isConsent": false,
-      "actionName": "Scheduled",
-      "passedFlagName": "Failed",
+      "actionName": "Approved",
+      "passedFlagName": "Passed",
       "matterFile": "2026-01367",
       "matterId": null,
       "matterType": "Action",
@@ -12511,8 +12591,8 @@
       "agendaNumber": null,
       "title": "Authorizing a contract with Roots Wellness Center dba Minnesota CarePartner LLC, in the amount of $175,000, from April 1, 2027, through March 30, 2028, for community-led mental health and wellbeing services through the South Minneapolis Community Safety Center.",
       "isConsent": false,
-      "actionName": "Scheduled",
-      "passedFlagName": "Failed",
+      "actionName": "Approved",
+      "passedFlagName": "Passed",
       "matterFile": "2026-01368",
       "matterId": null,
       "matterType": "Action",
@@ -12526,8 +12606,8 @@
       "agendaNumber": null,
       "title": "Authorizing a contract with WellShare International, in the amount of $174,991, from April1, 2027, through March 30, 2028, for community-led mental health and wellbeing services through the South Minneapolis Community Safety Center.",
       "isConsent": false,
-      "actionName": "Scheduled",
-      "passedFlagName": "Failed",
+      "actionName": "Approved",
+      "passedFlagName": "Passed",
       "matterFile": "2026-01368",
       "matterId": null,
       "matterType": "Action",
@@ -12541,8 +12621,8 @@
       "agendaNumber": null,
       "title": "Authorizing a contract with Minnesota Indian Women's Resource Center, in the amount of $150,000, from April1, 2027, through March 30, 2028, for community-led mental health and wellbeing services through the South Minneapolis Community Safety Center.",
       "isConsent": false,
-      "actionName": "Scheduled",
-      "passedFlagName": "Failed",
+      "actionName": "Approved",
+      "passedFlagName": "Passed",
       "matterFile": "2026-01368",
       "matterId": null,
       "matterType": "Action",
@@ -12556,8 +12636,8 @@
       "agendaNumber": null,
       "title": "Accepting a grant from the American Society for the Prevention of Cruelty to Animals (ASPCA), in the amount of $100,000, for a full-time Foster Coordinator position at Animal Care & Control through December 2027.",
       "isConsent": false,
-      "actionName": "Scheduled",
-      "passedFlagName": "Failed",
+      "actionName": "Approved",
+      "passedFlagName": "Passed",
       "matterFile": "2026-01369",
       "matterId": null,
       "matterType": "Action",
@@ -12571,8 +12651,8 @@
       "agendaNumber": null,
       "title": "Passage of Resolution approving appropriation of funds to the Regulatory Services Department.",
       "isConsent": false,
-      "actionName": "Scheduled",
-      "passedFlagName": "Failed",
+      "actionName": "Approved",
+      "passedFlagName": "Passed",
       "matterFile": "2026-01369",
       "matterId": null,
       "matterType": "Resolution",
@@ -12586,8 +12666,8 @@
       "agendaNumber": null,
       "title": "Accepting a grant from PetSmart Charities, in the amount of $77,000, for a full-time Adoption Coordinator Position and Animal Care Expo conference attendance.",
       "isConsent": false,
-      "actionName": "Scheduled",
-      "passedFlagName": "Failed",
+      "actionName": "Approved",
+      "passedFlagName": "Passed",
       "matterFile": "2026-01370",
       "matterId": null,
       "matterType": "Action",
@@ -12601,8 +12681,8 @@
       "agendaNumber": null,
       "title": "Passage of Resolution approving appropriation of funds to the Regulatory Services Department.",
       "isConsent": false,
-      "actionName": "Scheduled",
-      "passedFlagName": "Failed",
+      "actionName": "Approved",
+      "passedFlagName": "Passed",
       "matterFile": "2026-01370",
       "matterId": null,
       "matterType": "Resolution",
@@ -13036,8 +13116,8 @@
       "agendaNumber": null,
       "title": "Approving a legislative directive related to tiny home villages, a temporary managed location for unsheltered residents, shelter bed availability, and a mobile shower program.",
       "isConsent": false,
-      "actionName": "Scheduled",
-      "passedFlagName": "Failed",
+      "actionName": "Approved",
+      "passedFlagName": "Passed",
       "matterFile": "2026-01394",
       "matterId": null,
       "matterType": "Action",
@@ -13089,7 +13169,7 @@
       "fileUrl": "https://lims.minneapolismn.gov/File/2026-01397",
       "votes": [
         {
-          "memberName": "Linea Palmisano",
+          "memberName": "Elliott Payne",
           "value": "Aye"
         },
         {
@@ -13097,19 +13177,11 @@
           "value": "Aye"
         },
         {
-          "memberName": "Robin Wonsley",
-          "value": "Aye"
-        },
-        {
-          "memberName": "LaTrisha Vetaw",
-          "value": "Aye"
-        },
-        {
           "memberName": "Aisha Chughtai",
           "value": "Aye"
         },
         {
-          "memberName": "Jason Chavez",
+          "memberName": "Robin Wonsley",
           "value": "Aye"
         },
         {
@@ -13117,11 +13189,7 @@
           "value": "Aye"
         },
         {
-          "memberName": "Elliott Payne",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Aurin Chowdhury",
+          "memberName": "LaTrisha Vetaw",
           "value": "Aye"
         },
         {
@@ -13129,15 +13197,27 @@
           "value": "Aye"
         },
         {
-          "memberName": "Soren Stevenson",
-          "value": "Aye"
-        },
-        {
           "memberName": "Elizabeth Shaffer",
           "value": "Aye"
         },
         {
+          "memberName": "Soren Stevenson",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Jason Chavez",
+          "value": "Aye"
+        },
+        {
           "memberName": "Jamison Whiting",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Aurin Chowdhury",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Linea Palmisano",
           "value": "Aye"
         }
       ]
@@ -13157,7 +13237,7 @@
       "fileUrl": "https://lims.minneapolismn.gov/File/2026-01398",
       "votes": [
         {
-          "memberName": "Linea Palmisano",
+          "memberName": "Elliott Payne",
           "value": "Aye"
         },
         {
@@ -13165,19 +13245,11 @@
           "value": "Aye"
         },
         {
-          "memberName": "Robin Wonsley",
-          "value": "Aye"
-        },
-        {
-          "memberName": "LaTrisha Vetaw",
-          "value": "Aye"
-        },
-        {
           "memberName": "Aisha Chughtai",
           "value": "Aye"
         },
         {
-          "memberName": "Jason Chavez",
+          "memberName": "Robin Wonsley",
           "value": "Aye"
         },
         {
@@ -13185,11 +13257,7 @@
           "value": "Aye"
         },
         {
-          "memberName": "Elliott Payne",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Aurin Chowdhury",
+          "memberName": "LaTrisha Vetaw",
           "value": "Aye"
         },
         {
@@ -13197,15 +13265,27 @@
           "value": "Aye"
         },
         {
-          "memberName": "Soren Stevenson",
-          "value": "Aye"
-        },
-        {
           "memberName": "Elizabeth Shaffer",
           "value": "Aye"
         },
         {
+          "memberName": "Soren Stevenson",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Jason Chavez",
+          "value": "Aye"
+        },
+        {
           "memberName": "Jamison Whiting",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Aurin Chowdhury",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Linea Palmisano",
           "value": "Aye"
         }
       ]
@@ -13217,8 +13297,8 @@
       "agendaNumber": null,
       "title": "Setting a public hearing for January 6, 2027, to consider a 3-year Joint Purchasing Letter (JPL) with Axon Enterprises Inc, for DroneSense Drone Management System for Police Department Special Operations.",
       "isConsent": false,
-      "actionName": "Scheduled",
-      "passedFlagName": "Failed",
+      "actionName": "Public hearing set for   1/6/2027",
+      "passedFlagName": "Passed",
       "matterFile": "2026-01399",
       "matterId": null,
       "matterType": "Action",
@@ -13232,8 +13312,8 @@
       "agendaNumber": null,
       "title": "Approving a legislative directive related to an update on the Police Department's internal review of the 2025 Lethality Risk pilot, including the release of the 2025 pilot data for independent evaluation and validation.",
       "isConsent": false,
-      "actionName": "Scheduled",
-      "passedFlagName": "Failed",
+      "actionName": "Approved",
+      "passedFlagName": "Passed",
       "matterFile": "2026-01400",
       "matterId": null,
       "matterType": "Action",
@@ -13255,7 +13335,7 @@
       "fileUrl": "https://lims.minneapolismn.gov/File/2026-01401",
       "votes": [
         {
-          "memberName": "Linea Palmisano",
+          "memberName": "Elliott Payne",
           "value": "Aye"
         },
         {
@@ -13263,19 +13343,11 @@
           "value": "Aye"
         },
         {
-          "memberName": "Robin Wonsley",
-          "value": "Aye"
-        },
-        {
-          "memberName": "LaTrisha Vetaw",
-          "value": "Aye"
-        },
-        {
           "memberName": "Aisha Chughtai",
           "value": "Aye"
         },
         {
-          "memberName": "Jason Chavez",
+          "memberName": "Robin Wonsley",
           "value": "Aye"
         },
         {
@@ -13283,11 +13355,7 @@
           "value": "Aye"
         },
         {
-          "memberName": "Elliott Payne",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Aurin Chowdhury",
+          "memberName": "LaTrisha Vetaw",
           "value": "Aye"
         },
         {
@@ -13295,15 +13363,27 @@
           "value": "Aye"
         },
         {
-          "memberName": "Soren Stevenson",
-          "value": "Aye"
-        },
-        {
           "memberName": "Elizabeth Shaffer",
           "value": "Aye"
         },
         {
+          "memberName": "Soren Stevenson",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Jason Chavez",
+          "value": "Aye"
+        },
+        {
           "memberName": "Jamison Whiting",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Aurin Chowdhury",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Linea Palmisano",
           "value": "Aye"
         }
       ]
@@ -13324,7 +13404,22 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-3275-4",
+      "id": "lims-minneapolis-fileitem-3223-0",
+      "meeting_id": "lims-minneapolis-meeting-public-health-safety-equity-2026-12-09T13:30:00",
+      "sequence": null,
+      "agendaNumber": null,
+      "title": "Directing the Legislative Department to conduct a landscape analysis, identify trends and common practices, and provide a benchmarking comparison to current practices related to how municipal law enforcement agencies implement, utilize, and manage criminal and civil asset forfeiture processes.",
+      "isConsent": false,
+      "actionName": "Approved",
+      "passedFlagName": "Passed",
+      "matterFile": "2026-01407",
+      "matterId": null,
+      "matterType": "Action",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2026-01407",
+      "votes": []
+    },
+    {
+      "id": "lims-minneapolis-fileitem-3276-4",
       "meeting_id": "lims-minneapolis-meeting-charter-commission-2026-12-02T16:00:00",
       "sequence": null,
       "agendaNumber": null,
@@ -13339,59 +13434,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-3281-2",
-      "meeting_id": "lims-minneapolis-meeting-charter-commission-amendment-review-committee-2026-11-24T16:00:00",
-      "sequence": null,
-      "agendaNumber": null,
-      "title": "Receiving and filing a letter from the Mayor related toelected officials’ salaries.",
-      "isConsent": false,
-      "actionName": "Approved",
-      "passedFlagName": "Passed",
-      "matterFile": "CH2026-00004",
-      "matterId": null,
-      "matterType": "Receive & File",
-      "fileUrl": "https://lims.minneapolismn.gov/File/CH2026-00004",
-      "votes": [
-        {
-          "memberName": "Matt Perry",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Barry Clegg",
-          "value": "Absent"
-        },
-        {
-          "memberName": "Andrea Rubenstein",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Andrew Kozak",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Peter Ginder",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Julie Doherty",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Sherri Boone",
-          "value": "Absent"
-        },
-        {
-          "memberName": "Mariam DeMello",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Ben Cooper",
-          "value": "Aye"
-        }
-      ]
-    },
-    {
-      "id": "lims-minneapolis-fileitem-3281-3",
+      "id": "lims-minneapolis-fileitem-3282-3",
       "meeting_id": "lims-minneapolis-meeting-charter-commission-2026-12-02T16:00:00",
       "sequence": null,
       "agendaNumber": null,
@@ -13406,59 +13449,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-3284-1",
-      "meeting_id": "lims-minneapolis-meeting-charter-commission-amendment-review-committee-2026-11-24T16:00:00",
-      "sequence": null,
-      "agendaNumber": null,
-      "title": "Receiving and filing a charter amendment request from the Board of Estimate & Taxation to designated alternates, as further set forth in Resolution No. 2026-006, on file in the Office of City Clerk.",
-      "isConsent": false,
-      "actionName": "Approved",
-      "passedFlagName": "Passed",
-      "matterFile": "CH2026-00006",
-      "matterId": null,
-      "matterType": "Receive & File",
-      "fileUrl": "https://lims.minneapolismn.gov/File/CH2026-00006",
-      "votes": [
-        {
-          "memberName": "Matt Perry",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Barry Clegg",
-          "value": "Absent"
-        },
-        {
-          "memberName": "Andrea Rubenstein",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Andrew Kozak",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Peter Ginder",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Julie Doherty",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Sherri Boone",
-          "value": "Absent"
-        },
-        {
-          "memberName": "Mariam DeMello",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Ben Cooper",
-          "value": "Aye"
-        }
-      ]
-    },
-    {
-      "id": "lims-minneapolis-fileitem-3284-2",
+      "id": "lims-minneapolis-fileitem-3285-2",
       "meeting_id": "lims-minneapolis-meeting-charter-commission-2026-12-02T16:00:00",
       "sequence": null,
       "agendaNumber": null,
@@ -13473,7 +13464,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-3285-0",
+      "id": "lims-minneapolis-fileitem-3286-0",
       "meeting_id": "lims-minneapolis-meeting-charter-commission-2026-12-02T16:00:00",
       "sequence": null,
       "agendaNumber": null,
@@ -13488,7 +13479,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-3286-0",
+      "id": "lims-minneapolis-fileitem-3287-0",
       "meeting_id": "lims-minneapolis-meeting-charter-commission-2026-12-02T16:00:00",
       "sequence": null,
       "agendaNumber": null,
@@ -13503,7 +13494,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-3287-0",
+      "id": "lims-minneapolis-fileitem-3288-0",
       "meeting_id": "lims-minneapolis-meeting-charter-commission-2026-12-02T16:00:00",
       "sequence": null,
       "agendaNumber": null,
@@ -13519,30 +13510,50 @@
     }
   ],
   "diff": {
-    "addedIds": [],
-    "removedIds": [],
+    "addedIds": [
+      "lims-minneapolis-meeting-public-health-advisory-committee-2026-12-15T17:00:00",
+      "lims-minneapolis-meeting-committee-of-the-whole-2027-03-09T13:30:00",
+      "lims-minneapolis-meeting-charter-commission-government-structure-work-group-2027-03-10T16:00:00"
+    ],
+    "removedIds": [
+      "lims-minneapolis-meeting-civil-service-commission-2026-11-24T14:00:00",
+      "lims-minneapolis-meeting-charter-commission-amendment-review-committee-2026-11-24T16:00:00",
+      "lims-minneapolis-meeting-public-health-advisory-committee-2026-11-24T17:00:00"
+    ],
     "changed": [
       {
-        "id": "lims-minneapolis-meeting-enterprise-labor-relations-committee-2026-12-07T13:30:00",
+        "id": "lims-minneapolis-meeting-committee-of-the-whole-2026-12-01T13:30:00",
         "field": "minutesUrl",
         "from": null,
-        "to": "https://lims.minneapolismn.gov/api/v1/downloads/CommitteeReport/5112/ELR_12072026_Committee_Report.pdf"
+        "to": "https://lims.minneapolismn.gov/api/v1/downloads/CommitteeReport/5114/COW_12012026_Committee_Report.pdf"
       },
       {
-        "id": "lims-minneapolis-meeting-budget-committee-2026-12-10T10:00:00",
+        "id": "lims-minneapolis-meeting-heritage-preservation-commission-2026-12-08T16:30:00",
         "field": "agendaUrl",
-        "from": "https://lims.minneapolismn.gov/Agenda/Budget/",
-        "to": "https://lims.minneapolismn.gov/Agenda/Budget/16402"
+        "from": "https://lims.minneapolismn.gov/Agenda/HPC/16389",
+        "to": "https://lims.minneapolismn.gov/Board/MarkedAgenda/HPC/16389"
       },
       {
-        "id": "lims-minneapolis-meeting-audit-committee-2026-12-14T10:00:00",
+        "id": "lims-minneapolis-meeting-heritage-preservation-commission-2026-12-08T16:30:00",
+        "field": "minutesUrl",
+        "from": null,
+        "to": "https://lims.minneapolismn.gov/api/v1/downloads/CommitteeReport/5113/HPC_20261208_minutes.pdf"
+      },
+      {
+        "id": "lims-minneapolis-meeting-public-health-safety-equity-2026-12-09T13:30:00",
+        "field": "minutesUrl",
+        "from": null,
+        "to": "https://lims.minneapolismn.gov/api/v1/downloads/CommitteeReport/5115/PHSE_12092026_Committee_Report.pdf"
+      },
+      {
+        "id": "lims-minneapolis-meeting-planning-commission-2026-12-14T16:30:00",
         "field": "agendaUrl",
-        "from": "https://lims.minneapolismn.gov/Agenda/Audit/",
-        "to": "https://lims.minneapolismn.gov/Agenda/Audit/16400"
+        "from": "https://lims.minneapolismn.gov/Agenda/CPC/",
+        "to": "https://lims.minneapolismn.gov/Agenda/CPC/16403"
       }
     ]
   },
-  "previousGeneratedAt": "2026-12-08T01:36:28.990Z",
+  "previousGeneratedAt": "2026-12-08T23:19:52.514Z",
   "knownGaps": [
     "Consent-agenda flagging not implemented — LIMS has no field structurally equivalent to Legistar's EventItemConsent; every agenda item ships isConsent: false rather than a guess."
   ]
