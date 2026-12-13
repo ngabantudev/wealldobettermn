@@ -2,22 +2,22 @@
   "schemaVersion": 1,
   "client": "minneapolis",
   "jurisdiction": "Minneapolis City Council",
-  "generatedAt": "2026-12-12T05:30:06.946Z",
+  "generatedAt": "2026-12-13T04:05:29.287Z",
   "status": "ingested",
-  "note": "99 meeting(s) and 251 agenda item(s) ingested for 2026-11-28–2027-03-12.",
+  "note": "99 meeting(s) and 251 agenda item(s) ingested for 2026-11-29–2027-03-13.",
   "provenance": {
     "primarySourceUrl": "https://lims.minneapolismn.gov/",
     "sourceAgency": "City of Minneapolis, Office of the City Clerk",
     "documentType": "LIMS API v1 — meetingCalendar/FileItemSearch",
     "documentId": null,
     "issuedDate": null,
-    "fetchedAt": "2026-12-12T05:30:06.946Z",
+    "fetchedAt": "2026-12-13T04:05:29.288Z",
     "licence": "Public records served via the City of Minneapolis LIMS API; no separate machine-reuse licence published as of this writing.",
     "contentHash": null
   },
   "window": {
-    "startIso": "2026-11-28",
-    "endIso": "2027-03-12"
+    "startIso": "2026-11-29",
+    "endIso": "2027-03-13"
   },
   "meetings": [
     {
@@ -14240,22 +14240,9 @@
   "diff": {
     "addedIds": [],
     "removedIds": [],
-    "changed": [
-      {
-        "id": "lims-minneapolis-meeting-city-council-2026-12-03T09:30:00",
-        "field": "minutesUrl",
-        "from": null,
-        "to": "https://lims.minneapolismn.gov/api/v1/downloads/CommitteeReport/5122/Council-Proceedings-12-03.pdf"
-      },
-      {
-        "id": "lims-minneapolis-meeting-budget-committee-2026-12-11T10:00:00",
-        "field": "minutesUrl",
-        "from": null,
-        "to": "https://lims.minneapolismn.gov/api/v1/downloads/CommitteeReport/5123/2027-Budget-Markup-Summary_Dec-11-2026.pdf"
-      }
-    ]
+    "changed": []
   },
-  "previousGeneratedAt": "2026-12-11T05:34:25.218Z",
+  "previousGeneratedAt": "2026-12-12T05:30:06.946Z",
   "knownGaps": [
     "Consent-agenda flagging not implemented — LIMS has no field structurally equivalent to Legistar's EventItemConsent; every agenda item ships isConsent: false rather than a guess."
   ]
