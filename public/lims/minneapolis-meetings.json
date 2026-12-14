@@ -2,22 +2,22 @@
   "schemaVersion": 1,
   "client": "minneapolis",
   "jurisdiction": "Minneapolis City Council",
-  "generatedAt": "2026-12-13T04:05:29.287Z",
+  "generatedAt": "2026-12-14T03:32:24.356Z",
   "status": "ingested",
-  "note": "99 meeting(s) and 251 agenda item(s) ingested for 2026-11-29–2027-03-13.",
+  "note": "99 meeting(s) and 251 agenda item(s) ingested for 2026-11-30–2027-03-14.",
   "provenance": {
     "primarySourceUrl": "https://lims.minneapolismn.gov/",
     "sourceAgency": "City of Minneapolis, Office of the City Clerk",
     "documentType": "LIMS API v1 — meetingCalendar/FileItemSearch",
     "documentId": null,
     "issuedDate": null,
-    "fetchedAt": "2026-12-13T04:05:29.288Z",
+    "fetchedAt": "2026-12-14T03:32:24.356Z",
     "licence": "Public records served via the City of Minneapolis LIMS API; no separate machine-reuse licence published as of this writing.",
     "contentHash": null
   },
   "window": {
-    "startIso": "2026-11-29",
-    "endIso": "2027-03-13"
+    "startIso": "2026-11-30",
+    "endIso": "2027-03-14"
   },
   "meetings": [
     {
@@ -14242,7 +14242,7 @@
     "removedIds": [],
     "changed": []
   },
-  "previousGeneratedAt": "2026-12-12T05:30:06.946Z",
+  "previousGeneratedAt": "2026-12-13T04:05:29.287Z",
   "knownGaps": [
     "Consent-agenda flagging not implemented — LIMS has no field structurally equivalent to Legistar's EventItemConsent; every agenda item ships isConsent: false rather than a guess."
   ]
