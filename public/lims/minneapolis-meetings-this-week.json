@@ -1,44 +1,6 @@
 {
-  "generatedAt": "2026-12-16T20:54:53.545Z",
+  "generatedAt": "2026-12-17T17:48:43.798Z",
   "meetingsThisWeek": [
-    {
-      "client": "minneapolis",
-      "jurisdiction": "Minneapolis City Council",
-      "bodyName": "Minneapolis Arts Commission",
-      "date": "2026-12-16",
-      "time": "17:30",
-      "location": null,
-      "sourceUrl": "https://lims.minneapolismn.gov/Agenda/ARTS/",
-      "agendaUrl": "https://lims.minneapolismn.gov/Agenda/ARTS/",
-      "isCancelled": true,
-      "members": [
-        {
-          "id": 6710,
-          "name": "Lucy Thompson",
-          "type": "ABC Member"
-        },
-        {
-          "id": 6711,
-          "name": "Anna Wienke",
-          "type": "ABC Member"
-        },
-        {
-          "id": 6726,
-          "name": "Boo McCaleb",
-          "type": "ABC Member"
-        },
-        {
-          "id": 6871,
-          "name": "Kaytie Kamphoff",
-          "type": "ABC Member"
-        },
-        {
-          "id": 6917,
-          "name": "Juan PEREZ LA CRUZ",
-          "type": "ABC Member"
-        }
-      ]
-    },
     {
       "client": "minneapolis",
       "jurisdiction": "Minneapolis City Council",
@@ -227,7 +189,7 @@
       "location": null,
       "sourceUrl": "https://lims.minneapolismn.gov/Agenda/CSC/",
       "agendaUrl": "https://lims.minneapolismn.gov/Agenda/CSC/",
-      "isCancelled": false,
+      "isCancelled": true,
       "members": [
         {
           "id": 6964,
