@@ -2,22 +2,22 @@
   "schemaVersion": 1,
   "client": "minneapolis",
   "jurisdiction": "Minneapolis City Council",
-  "generatedAt": "2026-12-18T17:31:58.639Z",
+  "generatedAt": "2026-12-19T16:45:19.931Z",
   "status": "ingested",
-  "note": "104 meeting(s) and 273 agenda item(s) ingested for 2026-12-04–2027-03-18.",
+  "note": "104 meeting(s) and 273 agenda item(s) ingested for 2026-12-05–2027-03-19.",
   "provenance": {
     "primarySourceUrl": "https://lims.minneapolismn.gov/",
     "sourceAgency": "City of Minneapolis, Office of the City Clerk",
     "documentType": "LIMS API v1 — meetingCalendar/FileItemSearch",
     "documentId": null,
     "issuedDate": null,
-    "fetchedAt": "2026-12-18T17:31:58.639Z",
+    "fetchedAt": "2026-12-19T16:45:19.931Z",
     "licence": "Public records served via the City of Minneapolis LIMS API; no separate machine-reuse licence published as of this writing.",
     "contentHash": null
   },
   "window": {
-    "startIso": "2026-12-04",
-    "endIso": "2027-03-18"
+    "startIso": "2026-12-05",
+    "endIso": "2027-03-19"
   },
   "meetings": [
     {
@@ -955,7 +955,7 @@
       "location": null,
       "agendaStatus": null,
       "agendaUrl": "https://lims.minneapolismn.gov/Agenda/Budget/16417",
-      "minutesUrl": null,
+      "minutesUrl": "https://lims.minneapolismn.gov/api/v1/downloads/CommitteeReport/5134/2027-Budget-Markup-Summary_Dec-15-2026.pdf",
       "videoStatus": null,
       "sourceUrl": "https://lims.minneapolismn.gov/Agenda/Budget/16417",
       "lastModifiedUtc": null,
@@ -1336,10 +1336,10 @@
       "time": "09:30",
       "location": null,
       "agendaStatus": null,
-      "agendaUrl": "https://lims.minneapolismn.gov/Agenda/Council/",
+      "agendaUrl": "https://lims.minneapolismn.gov/Agenda/Council/16419",
       "minutesUrl": null,
       "videoStatus": null,
-      "sourceUrl": "https://lims.minneapolismn.gov/Agenda/Council/",
+      "sourceUrl": "https://lims.minneapolismn.gov/Agenda/Council/16419",
       "lastModifiedUtc": null,
       "members": [
         {
@@ -5511,7 +5511,7 @@
   ],
   "agendaItems": [
     {
-      "id": "lims-minneapolis-fileitem-531-0",
+      "id": "lims-minneapolis-fileitem-409-0",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026-051",
@@ -5579,7 +5579,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-538-2",
+      "id": "lims-minneapolis-fileitem-416-2",
       "meeting_id": "lims-minneapolis-meeting-enterprise-labor-relations-committee-2026-12-07T13:30:00",
       "sequence": null,
       "agendaNumber": null,
@@ -5594,7 +5594,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-577-2",
+      "id": "lims-minneapolis-fileitem-455-2",
       "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2026-12-08T13:30:00",
       "sequence": null,
       "agendaNumber": null,
@@ -5609,7 +5609,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-720-10",
+      "id": "lims-minneapolis-fileitem-598-10",
       "meeting_id": "lims-minneapolis-meeting-public-health-safety-equity-2026-12-09T13:30:00",
       "sequence": null,
       "agendaNumber": null,
@@ -5624,7 +5624,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-1283-0",
+      "id": "lims-minneapolis-fileitem-1160-0",
       "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2026-12-08T13:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0897",
@@ -5639,7 +5639,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-1283-1",
+      "id": "lims-minneapolis-fileitem-1160-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0897",
@@ -5707,7 +5707,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-1285-0",
+      "id": "lims-minneapolis-fileitem-1162-0",
       "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2026-12-08T13:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0897",
@@ -5722,7 +5722,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-1285-1",
+      "id": "lims-minneapolis-fileitem-1162-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0897",
@@ -5790,7 +5790,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-1712-3",
+      "id": "lims-minneapolis-fileitem-1588-3",
       "meeting_id": "lims-minneapolis-meeting-public-health-safety-equity-2026-12-09T13:30:00",
       "sequence": null,
       "agendaNumber": null,
@@ -5805,7 +5805,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-2078-4",
+      "id": "lims-minneapolis-fileitem-1953-4",
       "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2026-12-08T13:30:00",
       "sequence": null,
       "agendaNumber": "2026-048",
@@ -5820,7 +5820,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-2078-5",
+      "id": "lims-minneapolis-fileitem-1953-5",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026-048",
@@ -5888,7 +5888,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-2168-0",
+      "id": "lims-minneapolis-fileitem-2043-0",
       "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2026-12-08T13:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0893",
@@ -5903,7 +5903,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-2168-1",
+      "id": "lims-minneapolis-fileitem-2043-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0893",
@@ -5971,7 +5971,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-2331-0",
+      "id": "lims-minneapolis-fileitem-2206-0",
       "meeting_id": "lims-minneapolis-meeting-budget-committee-2026-12-10T10:00:00",
       "sequence": null,
       "agendaNumber": "2026R-489",
@@ -5986,7 +5986,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-2331-1",
+      "id": "lims-minneapolis-fileitem-2206-1",
       "meeting_id": "lims-minneapolis-meeting-budget-committee-2026-12-11T10:00:00",
       "sequence": null,
       "agendaNumber": "2026R-489",
@@ -6001,7 +6001,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-2331-2",
+      "id": "lims-minneapolis-fileitem-2206-2",
       "meeting_id": "lims-minneapolis-meeting-budget-committee-2026-12-14T13:30:00",
       "sequence": null,
       "agendaNumber": "2026R-489",
@@ -6016,7 +6016,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-2331-3",
+      "id": "lims-minneapolis-fileitem-2206-3",
       "meeting_id": "lims-minneapolis-meeting-budget-committee-2026-12-15T13:30:00",
       "sequence": null,
       "agendaNumber": "2026R-489",
@@ -6031,7 +6031,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-2331-4",
+      "id": "lims-minneapolis-fileitem-2206-4",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-15T18:05:00",
       "sequence": null,
       "agendaNumber": "2026R-489",
@@ -6099,7 +6099,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-2332-0",
+      "id": "lims-minneapolis-fileitem-2207-0",
       "meeting_id": "lims-minneapolis-meeting-budget-committee-2026-12-10T10:00:00",
       "sequence": null,
       "agendaNumber": "2026R-490",
@@ -6114,7 +6114,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-2332-1",
+      "id": "lims-minneapolis-fileitem-2207-1",
       "meeting_id": "lims-minneapolis-meeting-budget-committee-2026-12-11T10:00:00",
       "sequence": null,
       "agendaNumber": "2026R-490",
@@ -6129,7 +6129,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-2332-2",
+      "id": "lims-minneapolis-fileitem-2207-2",
       "meeting_id": "lims-minneapolis-meeting-budget-committee-2026-12-14T13:30:00",
       "sequence": null,
       "agendaNumber": "2026R-490",
@@ -6144,7 +6144,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-2332-3",
+      "id": "lims-minneapolis-fileitem-2207-3",
       "meeting_id": "lims-minneapolis-meeting-budget-committee-2026-12-15T13:30:00",
       "sequence": null,
       "agendaNumber": "2026R-490",
@@ -6159,7 +6159,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-2332-4",
+      "id": "lims-minneapolis-fileitem-2207-4",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-15T18:05:00",
       "sequence": null,
       "agendaNumber": "2026R-490",
@@ -6227,7 +6227,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-2333-0",
+      "id": "lims-minneapolis-fileitem-2208-0",
       "meeting_id": "lims-minneapolis-meeting-budget-committee-2026-12-10T10:00:00",
       "sequence": null,
       "agendaNumber": "2026R-491",
@@ -6242,7 +6242,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-2333-1",
+      "id": "lims-minneapolis-fileitem-2208-1",
       "meeting_id": "lims-minneapolis-meeting-budget-committee-2026-12-11T10:00:00",
       "sequence": null,
       "agendaNumber": "2026R-491",
@@ -6257,7 +6257,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-2333-2",
+      "id": "lims-minneapolis-fileitem-2208-2",
       "meeting_id": "lims-minneapolis-meeting-budget-committee-2026-12-14T13:30:00",
       "sequence": null,
       "agendaNumber": "2026R-491",
@@ -6272,7 +6272,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-2333-3",
+      "id": "lims-minneapolis-fileitem-2208-3",
       "meeting_id": "lims-minneapolis-meeting-budget-committee-2026-12-15T13:30:00",
       "sequence": null,
       "agendaNumber": "2026R-491",
@@ -6287,7 +6287,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-2333-4",
+      "id": "lims-minneapolis-fileitem-2208-4",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-15T18:05:00",
       "sequence": null,
       "agendaNumber": "2026R-491",
@@ -6355,7 +6355,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-2334-0",
+      "id": "lims-minneapolis-fileitem-2209-0",
       "meeting_id": "lims-minneapolis-meeting-budget-committee-2026-12-10T10:00:00",
       "sequence": null,
       "agendaNumber": "2026R-492",
@@ -6370,7 +6370,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-2334-1",
+      "id": "lims-minneapolis-fileitem-2209-1",
       "meeting_id": "lims-minneapolis-meeting-budget-committee-2026-12-11T10:00:00",
       "sequence": null,
       "agendaNumber": "2026R-492",
@@ -6385,7 +6385,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-2334-2",
+      "id": "lims-minneapolis-fileitem-2209-2",
       "meeting_id": "lims-minneapolis-meeting-budget-committee-2026-12-14T13:30:00",
       "sequence": null,
       "agendaNumber": "2026R-492",
@@ -6400,7 +6400,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-2334-3",
+      "id": "lims-minneapolis-fileitem-2209-3",
       "meeting_id": "lims-minneapolis-meeting-budget-committee-2026-12-15T13:30:00",
       "sequence": null,
       "agendaNumber": "2026R-492",
@@ -6415,7 +6415,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-2334-4",
+      "id": "lims-minneapolis-fileitem-2209-4",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-15T18:05:00",
       "sequence": null,
       "agendaNumber": "2026R-492",
@@ -6483,7 +6483,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-2335-0",
+      "id": "lims-minneapolis-fileitem-2210-0",
       "meeting_id": "lims-minneapolis-meeting-budget-committee-2026-12-10T10:00:00",
       "sequence": null,
       "agendaNumber": "2026R-493",
@@ -6498,7 +6498,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-2335-1",
+      "id": "lims-minneapolis-fileitem-2210-1",
       "meeting_id": "lims-minneapolis-meeting-budget-committee-2026-12-11T10:00:00",
       "sequence": null,
       "agendaNumber": "2026R-493",
@@ -6513,7 +6513,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-2335-2",
+      "id": "lims-minneapolis-fileitem-2210-2",
       "meeting_id": "lims-minneapolis-meeting-budget-committee-2026-12-14T13:30:00",
       "sequence": null,
       "agendaNumber": "2026R-493",
@@ -6528,7 +6528,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-2335-3",
+      "id": "lims-minneapolis-fileitem-2210-3",
       "meeting_id": "lims-minneapolis-meeting-budget-committee-2026-12-15T13:30:00",
       "sequence": null,
       "agendaNumber": "2026R-493",
@@ -6543,7 +6543,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-2335-4",
+      "id": "lims-minneapolis-fileitem-2210-4",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-15T18:05:00",
       "sequence": null,
       "agendaNumber": "2026R-493",
@@ -6611,7 +6611,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-2336-0",
+      "id": "lims-minneapolis-fileitem-2211-0",
       "meeting_id": "lims-minneapolis-meeting-budget-committee-2026-12-10T10:00:00",
       "sequence": null,
       "agendaNumber": "2026R-494",
@@ -6626,7 +6626,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-2336-1",
+      "id": "lims-minneapolis-fileitem-2211-1",
       "meeting_id": "lims-minneapolis-meeting-budget-committee-2026-12-11T10:00:00",
       "sequence": null,
       "agendaNumber": "2026R-494",
@@ -6641,7 +6641,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-2336-2",
+      "id": "lims-minneapolis-fileitem-2211-2",
       "meeting_id": "lims-minneapolis-meeting-budget-committee-2026-12-14T13:30:00",
       "sequence": null,
       "agendaNumber": "2026R-494",
@@ -6656,7 +6656,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-2336-3",
+      "id": "lims-minneapolis-fileitem-2211-3",
       "meeting_id": "lims-minneapolis-meeting-budget-committee-2026-12-15T13:30:00",
       "sequence": null,
       "agendaNumber": "2026R-494",
@@ -6671,7 +6671,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-2336-4",
+      "id": "lims-minneapolis-fileitem-2211-4",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-15T18:05:00",
       "sequence": null,
       "agendaNumber": "2026R-494",
@@ -6739,7 +6739,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-2337-0",
+      "id": "lims-minneapolis-fileitem-2212-0",
       "meeting_id": "lims-minneapolis-meeting-budget-committee-2026-12-10T10:00:00",
       "sequence": null,
       "agendaNumber": "2026R-495",
@@ -6754,7 +6754,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-2337-1",
+      "id": "lims-minneapolis-fileitem-2212-1",
       "meeting_id": "lims-minneapolis-meeting-budget-committee-2026-12-11T10:00:00",
       "sequence": null,
       "agendaNumber": "2026R-495",
@@ -6769,7 +6769,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-2337-2",
+      "id": "lims-minneapolis-fileitem-2212-2",
       "meeting_id": "lims-minneapolis-meeting-budget-committee-2026-12-14T13:30:00",
       "sequence": null,
       "agendaNumber": "2026R-495",
@@ -6784,7 +6784,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-2337-3",
+      "id": "lims-minneapolis-fileitem-2212-3",
       "meeting_id": "lims-minneapolis-meeting-budget-committee-2026-12-15T13:30:00",
       "sequence": null,
       "agendaNumber": "2026R-495",
@@ -6799,7 +6799,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-2337-4",
+      "id": "lims-minneapolis-fileitem-2212-4",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-15T18:05:00",
       "sequence": null,
       "agendaNumber": "2026R-495",
@@ -6867,7 +6867,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-2339-0",
+      "id": "lims-minneapolis-fileitem-2214-0",
       "meeting_id": "lims-minneapolis-meeting-committee-of-the-whole-2026-12-15T13:30:00",
       "sequence": null,
       "agendaNumber": "2026R-507",
@@ -6882,7 +6882,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-2339-1",
+      "id": "lims-minneapolis-fileitem-2214-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026R-507",
@@ -6950,7 +6950,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-2437-0",
+      "id": "lims-minneapolis-fileitem-2312-0",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026-052",
@@ -7018,7 +7018,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-2459-3",
+      "id": "lims-minneapolis-fileitem-2334-3",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-15T18:05:00",
       "sequence": null,
       "agendaNumber": null,
@@ -7033,7 +7033,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-2789-4",
+      "id": "lims-minneapolis-fileitem-2662-4",
       "meeting_id": "lims-minneapolis-meeting-climate-infrastructure-committee-2026-12-10T13:30:00",
       "sequence": null,
       "agendaNumber": "2026-049",
@@ -7048,7 +7048,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-2789-5",
+      "id": "lims-minneapolis-fileitem-2662-5",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026-049",
@@ -7116,7 +7116,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-2790-3",
+      "id": "lims-minneapolis-fileitem-2663-3",
       "meeting_id": "lims-minneapolis-meeting-public-health-safety-equity-2026-12-09T13:30:00",
       "sequence": null,
       "agendaNumber": null,
@@ -7131,7 +7131,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-2901-4",
+      "id": "lims-minneapolis-fileitem-2774-4",
       "meeting_id": "lims-minneapolis-meeting-enterprise-labor-relations-committee-2026-12-07T13:30:00",
       "sequence": null,
       "agendaNumber": "2026-050",
@@ -7146,7 +7146,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-2901-5",
+      "id": "lims-minneapolis-fileitem-2774-5",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026-050",
@@ -7214,7 +7214,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3041-0",
+      "id": "lims-minneapolis-fileitem-2914-0",
       "meeting_id": "lims-minneapolis-meeting-public-health-safety-equity-2026-12-09T13:30:00",
       "sequence": null,
       "agendaNumber": null,
@@ -7229,13 +7229,13 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-3078-3",
+      "id": "lims-minneapolis-fileitem-2951-3",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0853",
       "title": "Denying a resolution designating the project location and improvements proposed on Quincy St from Broadway St to 15th St and 14th Ave from Quincy St to the BNSF railroad line as Phase II of the Logan Park Industrial street reconstruction project.",
       "isConsent": false,
-      "actionName": "Veto Overridden",
+      "actionName": "Veto overridden",
       "passedFlagName": "Passed",
       "matterFile": "2026-01304",
       "matterId": null,
@@ -7297,7 +7297,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3081-0",
+      "id": "lims-minneapolis-fileitem-2954-0",
       "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2026-12-08T13:30:00",
       "sequence": null,
       "agendaNumber": null,
@@ -7312,7 +7312,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-3127-2",
+      "id": "lims-minneapolis-fileitem-3000-2",
       "meeting_id": "lims-minneapolis-meeting-climate-infrastructure-committee-2026-12-10T13:30:00",
       "sequence": null,
       "agendaNumber": null,
@@ -7327,7 +7327,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-3129-0",
+      "id": "lims-minneapolis-fileitem-3002-0",
       "meeting_id": "lims-minneapolis-meeting-public-health-safety-equity-2026-12-09T13:30:00",
       "sequence": null,
       "agendaNumber": null,
@@ -7342,7 +7342,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-3130-0",
+      "id": "lims-minneapolis-fileitem-3003-0",
       "meeting_id": "lims-minneapolis-meeting-enterprise-labor-relations-committee-2026-12-07T13:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0922",
@@ -7357,7 +7357,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-3130-1",
+      "id": "lims-minneapolis-fileitem-3003-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0922",
@@ -7425,7 +7425,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3131-0",
+      "id": "lims-minneapolis-fileitem-3004-0",
       "meeting_id": "lims-minneapolis-meeting-enterprise-labor-relations-committee-2026-12-07T13:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0923",
@@ -7440,7 +7440,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-3131-1",
+      "id": "lims-minneapolis-fileitem-3004-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0923",
@@ -7508,7 +7508,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3132-0",
+      "id": "lims-minneapolis-fileitem-3005-0",
       "meeting_id": "lims-minneapolis-meeting-enterprise-labor-relations-committee-2026-12-07T13:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0924",
@@ -7523,7 +7523,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-3132-1",
+      "id": "lims-minneapolis-fileitem-3005-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0924",
@@ -7591,7 +7591,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3133-0",
+      "id": "lims-minneapolis-fileitem-3006-0",
       "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2026-12-08T13:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0890",
@@ -7606,7 +7606,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-3133-1",
+      "id": "lims-minneapolis-fileitem-3006-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0890",
@@ -7674,7 +7674,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3134-0",
+      "id": "lims-minneapolis-fileitem-3007-0",
       "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2026-12-08T13:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0889",
@@ -7689,7 +7689,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-3134-1",
+      "id": "lims-minneapolis-fileitem-3007-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0889",
@@ -7757,7 +7757,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3135-0",
+      "id": "lims-minneapolis-fileitem-3008-0",
       "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2026-12-08T13:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0888",
@@ -7772,7 +7772,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-3135-1",
+      "id": "lims-minneapolis-fileitem-3008-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0888",
@@ -7840,7 +7840,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3136-0",
+      "id": "lims-minneapolis-fileitem-3009-0",
       "meeting_id": "lims-minneapolis-meeting-public-health-safety-equity-2026-12-09T13:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0929",
@@ -7855,7 +7855,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-3136-1",
+      "id": "lims-minneapolis-fileitem-3009-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0929",
@@ -7923,7 +7923,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3137-0",
+      "id": "lims-minneapolis-fileitem-3010-0",
       "meeting_id": "lims-minneapolis-meeting-public-health-safety-equity-2026-12-09T13:30:00",
       "sequence": null,
       "agendaNumber": "2026R-511",
@@ -7938,7 +7938,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-3137-1",
+      "id": "lims-minneapolis-fileitem-3010-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026R-511",
@@ -8006,7 +8006,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3138-1",
+      "id": "lims-minneapolis-fileitem-3011-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026-053",
@@ -8074,7 +8074,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3139-0",
+      "id": "lims-minneapolis-fileitem-3012-0",
       "meeting_id": "lims-minneapolis-meeting-public-health-safety-equity-2026-12-09T13:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0933",
@@ -8089,7 +8089,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-3139-1",
+      "id": "lims-minneapolis-fileitem-3012-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0933",
@@ -8157,7 +8157,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3140-0",
+      "id": "lims-minneapolis-fileitem-3013-0",
       "meeting_id": "lims-minneapolis-meeting-public-health-safety-equity-2026-12-09T13:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0934",
@@ -8172,7 +8172,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-3140-1",
+      "id": "lims-minneapolis-fileitem-3013-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0934",
@@ -8240,7 +8240,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3141-0",
+      "id": "lims-minneapolis-fileitem-3014-0",
       "meeting_id": "lims-minneapolis-meeting-public-health-safety-equity-2026-12-09T13:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0928",
@@ -8255,7 +8255,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-3141-1",
+      "id": "lims-minneapolis-fileitem-3014-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0928",
@@ -8323,7 +8323,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3142-0",
+      "id": "lims-minneapolis-fileitem-3015-0",
       "meeting_id": "lims-minneapolis-meeting-public-health-safety-equity-2026-12-09T13:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0928",
@@ -8338,7 +8338,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-3142-1",
+      "id": "lims-minneapolis-fileitem-3015-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0928",
@@ -8406,7 +8406,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3143-0",
+      "id": "lims-minneapolis-fileitem-3016-0",
       "meeting_id": "lims-minneapolis-meeting-public-health-safety-equity-2026-12-09T13:30:00",
       "sequence": null,
       "agendaNumber": "2026R-508",
@@ -8421,7 +8421,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-3143-2",
+      "id": "lims-minneapolis-fileitem-3016-2",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026R-508",
@@ -8489,7 +8489,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3144-0",
+      "id": "lims-minneapolis-fileitem-3017-0",
       "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2026-12-08T13:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0886",
@@ -8504,7 +8504,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-3144-1",
+      "id": "lims-minneapolis-fileitem-3017-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0886",
@@ -8572,7 +8572,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3145-0",
+      "id": "lims-minneapolis-fileitem-3018-0",
       "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2026-12-08T13:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0886",
@@ -8587,7 +8587,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-3145-1",
+      "id": "lims-minneapolis-fileitem-3018-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0886",
@@ -8655,7 +8655,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3146-0",
+      "id": "lims-minneapolis-fileitem-3019-0",
       "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2026-12-08T13:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0887",
@@ -8670,7 +8670,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-3146-1",
+      "id": "lims-minneapolis-fileitem-3019-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0887",
@@ -8738,7 +8738,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3147-0",
+      "id": "lims-minneapolis-fileitem-3020-0",
       "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2026-12-08T13:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0884",
@@ -8753,7 +8753,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-3147-1",
+      "id": "lims-minneapolis-fileitem-3020-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0884",
@@ -8821,7 +8821,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3148-0",
+      "id": "lims-minneapolis-fileitem-3021-0",
       "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2026-12-08T13:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0885",
@@ -8836,7 +8836,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-3148-1",
+      "id": "lims-minneapolis-fileitem-3021-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0885",
@@ -8904,7 +8904,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3149-0",
+      "id": "lims-minneapolis-fileitem-3022-0",
       "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2026-12-08T13:30:00",
       "sequence": null,
       "agendaNumber": null,
@@ -8919,7 +8919,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-3150-0",
+      "id": "lims-minneapolis-fileitem-3023-0",
       "meeting_id": "lims-minneapolis-meeting-enterprise-labor-relations-committee-2026-12-07T13:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0916",
@@ -8934,7 +8934,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-3150-1",
+      "id": "lims-minneapolis-fileitem-3023-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0916",
@@ -9002,7 +9002,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3151-0",
+      "id": "lims-minneapolis-fileitem-3024-0",
       "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2026-12-08T13:30:00",
       "sequence": null,
       "agendaNumber": "2026R-498",
@@ -9017,7 +9017,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-3151-1",
+      "id": "lims-minneapolis-fileitem-3024-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026R-498",
@@ -9085,7 +9085,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3152-0",
+      "id": "lims-minneapolis-fileitem-3025-0",
       "meeting_id": "lims-minneapolis-meeting-enterprise-labor-relations-committee-2026-12-07T13:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0917",
@@ -9100,7 +9100,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-3152-1",
+      "id": "lims-minneapolis-fileitem-3025-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0917",
@@ -9168,7 +9168,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3153-0",
+      "id": "lims-minneapolis-fileitem-3026-0",
       "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2026-12-08T13:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0894",
@@ -9183,7 +9183,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-3153-1",
+      "id": "lims-minneapolis-fileitem-3026-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0894",
@@ -9251,7 +9251,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3154-0",
+      "id": "lims-minneapolis-fileitem-3027-0",
       "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2026-12-08T13:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0894",
@@ -9266,7 +9266,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-3154-1",
+      "id": "lims-minneapolis-fileitem-3027-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0894",
@@ -9334,7 +9334,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3155-0",
+      "id": "lims-minneapolis-fileitem-3028-0",
       "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2026-12-08T13:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0894",
@@ -9349,7 +9349,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-3155-1",
+      "id": "lims-minneapolis-fileitem-3028-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0894",
@@ -9417,7 +9417,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3156-0",
+      "id": "lims-minneapolis-fileitem-3029-0",
       "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2026-12-08T13:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0894",
@@ -9432,7 +9432,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-3156-1",
+      "id": "lims-minneapolis-fileitem-3029-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0894",
@@ -9500,7 +9500,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3157-0",
+      "id": "lims-minneapolis-fileitem-3030-0",
       "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2026-12-08T13:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0894",
@@ -9515,7 +9515,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-3157-1",
+      "id": "lims-minneapolis-fileitem-3030-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0894",
@@ -9583,7 +9583,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3158-0",
+      "id": "lims-minneapolis-fileitem-3031-0",
       "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2026-12-08T13:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0894",
@@ -9598,7 +9598,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-3158-1",
+      "id": "lims-minneapolis-fileitem-3031-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0894",
@@ -9666,7 +9666,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3159-0",
+      "id": "lims-minneapolis-fileitem-3032-0",
       "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2026-12-08T13:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0894",
@@ -9681,7 +9681,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-3159-1",
+      "id": "lims-minneapolis-fileitem-3032-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0894",
@@ -9749,7 +9749,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3160-0",
+      "id": "lims-minneapolis-fileitem-3033-0",
       "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2026-12-08T13:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0894",
@@ -9764,7 +9764,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-3160-1",
+      "id": "lims-minneapolis-fileitem-3033-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0894",
@@ -9832,7 +9832,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3161-0",
+      "id": "lims-minneapolis-fileitem-3034-0",
       "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2026-12-08T13:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0894",
@@ -9847,7 +9847,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-3161-1",
+      "id": "lims-minneapolis-fileitem-3034-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0894",
@@ -9915,7 +9915,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3162-0",
+      "id": "lims-minneapolis-fileitem-3035-0",
       "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2026-12-08T13:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0898",
@@ -9930,7 +9930,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-3162-1",
+      "id": "lims-minneapolis-fileitem-3035-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0898",
@@ -9998,7 +9998,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3163-0",
+      "id": "lims-minneapolis-fileitem-3036-0",
       "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2026-12-08T13:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0896",
@@ -10013,7 +10013,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-3163-1",
+      "id": "lims-minneapolis-fileitem-3036-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0896",
@@ -10081,7 +10081,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3164-0",
+      "id": "lims-minneapolis-fileitem-3037-0",
       "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2026-12-08T13:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0891",
@@ -10096,7 +10096,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-3164-1",
+      "id": "lims-minneapolis-fileitem-3037-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0891",
@@ -10164,7 +10164,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3165-0",
+      "id": "lims-minneapolis-fileitem-3038-0",
       "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2026-12-08T13:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0891",
@@ -10179,7 +10179,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-3165-1",
+      "id": "lims-minneapolis-fileitem-3038-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0891",
@@ -10247,7 +10247,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3166-0",
+      "id": "lims-minneapolis-fileitem-3039-0",
       "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2026-12-08T13:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0891",
@@ -10262,7 +10262,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-3166-1",
+      "id": "lims-minneapolis-fileitem-3039-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0891",
@@ -10330,7 +10330,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3167-0",
+      "id": "lims-minneapolis-fileitem-3040-0",
       "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2026-12-08T13:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0891",
@@ -10345,7 +10345,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-3167-1",
+      "id": "lims-minneapolis-fileitem-3040-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0891",
@@ -10413,7 +10413,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3168-0",
+      "id": "lims-minneapolis-fileitem-3041-0",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026R-512",
@@ -10481,7 +10481,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3169-0",
+      "id": "lims-minneapolis-fileitem-3042-0",
       "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2026-12-08T13:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0892",
@@ -10496,7 +10496,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-3169-1",
+      "id": "lims-minneapolis-fileitem-3042-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0892",
@@ -10564,7 +10564,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3170-0",
+      "id": "lims-minneapolis-fileitem-3043-0",
       "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2026-12-08T13:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0900",
@@ -10579,7 +10579,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-3170-1",
+      "id": "lims-minneapolis-fileitem-3043-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0900",
@@ -10647,7 +10647,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3171-0",
+      "id": "lims-minneapolis-fileitem-3044-0",
       "meeting_id": "lims-minneapolis-meeting-enterprise-labor-relations-committee-2026-12-07T13:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0913",
@@ -10662,7 +10662,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-3171-1",
+      "id": "lims-minneapolis-fileitem-3044-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0913",
@@ -10730,7 +10730,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3172-0",
+      "id": "lims-minneapolis-fileitem-3045-0",
       "meeting_id": "lims-minneapolis-meeting-public-health-safety-equity-2026-12-09T13:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0931",
@@ -10745,7 +10745,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-3172-2",
+      "id": "lims-minneapolis-fileitem-3045-2",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0931",
@@ -10813,7 +10813,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3173-0",
+      "id": "lims-minneapolis-fileitem-3046-0",
       "meeting_id": "lims-minneapolis-meeting-public-health-safety-equity-2026-12-09T13:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0931",
@@ -10828,7 +10828,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-3173-2",
+      "id": "lims-minneapolis-fileitem-3046-2",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0931",
@@ -10896,7 +10896,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3174-0",
+      "id": "lims-minneapolis-fileitem-3047-0",
       "meeting_id": "lims-minneapolis-meeting-public-health-safety-equity-2026-12-09T13:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0931",
@@ -10911,7 +10911,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-3174-2",
+      "id": "lims-minneapolis-fileitem-3047-2",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0931",
@@ -10979,7 +10979,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3175-0",
+      "id": "lims-minneapolis-fileitem-3048-0",
       "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2026-12-08T13:30:00",
       "sequence": null,
       "agendaNumber": "2026R-497",
@@ -10994,7 +10994,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-3175-2",
+      "id": "lims-minneapolis-fileitem-3048-2",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026R-497",
@@ -11062,7 +11062,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3176-0",
+      "id": "lims-minneapolis-fileitem-3049-0",
       "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2026-12-08T13:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0895",
@@ -11077,7 +11077,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-3176-2",
+      "id": "lims-minneapolis-fileitem-3049-2",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0895",
@@ -11145,7 +11145,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3177-0",
+      "id": "lims-minneapolis-fileitem-3050-0",
       "meeting_id": "lims-minneapolis-meeting-public-health-safety-equity-2026-12-09T13:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0932",
@@ -11160,7 +11160,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-3177-2",
+      "id": "lims-minneapolis-fileitem-3050-2",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0932",
@@ -11228,7 +11228,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3178-0",
+      "id": "lims-minneapolis-fileitem-3051-0",
       "meeting_id": "lims-minneapolis-meeting-public-health-safety-equity-2026-12-09T13:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0932",
@@ -11243,7 +11243,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-3178-2",
+      "id": "lims-minneapolis-fileitem-3051-2",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0932",
@@ -11311,7 +11311,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3179-0",
+      "id": "lims-minneapolis-fileitem-3052-0",
       "meeting_id": "lims-minneapolis-meeting-public-health-safety-equity-2026-12-09T13:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0932",
@@ -11326,7 +11326,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-3179-2",
+      "id": "lims-minneapolis-fileitem-3052-2",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0932",
@@ -11394,7 +11394,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3180-0",
+      "id": "lims-minneapolis-fileitem-3053-0",
       "meeting_id": "lims-minneapolis-meeting-public-health-safety-equity-2026-12-09T13:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0932",
@@ -11409,7 +11409,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-3180-2",
+      "id": "lims-minneapolis-fileitem-3053-2",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0932",
@@ -11477,7 +11477,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3181-0",
+      "id": "lims-minneapolis-fileitem-3054-0",
       "meeting_id": "lims-minneapolis-meeting-public-health-safety-equity-2026-12-09T13:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0932",
@@ -11492,7 +11492,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-3181-2",
+      "id": "lims-minneapolis-fileitem-3054-2",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0932",
@@ -11560,7 +11560,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3182-0",
+      "id": "lims-minneapolis-fileitem-3055-0",
       "meeting_id": "lims-minneapolis-meeting-public-health-safety-equity-2026-12-09T13:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0932",
@@ -11575,7 +11575,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-3182-2",
+      "id": "lims-minneapolis-fileitem-3055-2",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0932",
@@ -11643,7 +11643,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3183-0",
+      "id": "lims-minneapolis-fileitem-3056-0",
       "meeting_id": "lims-minneapolis-meeting-public-health-safety-equity-2026-12-09T13:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0930",
@@ -11658,7 +11658,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-3183-1",
+      "id": "lims-minneapolis-fileitem-3056-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0930",
@@ -11726,7 +11726,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3184-0",
+      "id": "lims-minneapolis-fileitem-3057-0",
       "meeting_id": "lims-minneapolis-meeting-public-health-safety-equity-2026-12-09T13:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0930",
@@ -11741,7 +11741,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-3184-1",
+      "id": "lims-minneapolis-fileitem-3057-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0930",
@@ -11809,7 +11809,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3185-0",
+      "id": "lims-minneapolis-fileitem-3058-0",
       "meeting_id": "lims-minneapolis-meeting-public-health-safety-equity-2026-12-09T13:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0930",
@@ -11824,7 +11824,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-3185-1",
+      "id": "lims-minneapolis-fileitem-3058-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0930",
@@ -11892,7 +11892,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3186-0",
+      "id": "lims-minneapolis-fileitem-3059-0",
       "meeting_id": "lims-minneapolis-meeting-public-health-safety-equity-2026-12-09T13:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0926",
@@ -11907,7 +11907,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-3186-1",
+      "id": "lims-minneapolis-fileitem-3059-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0926",
@@ -11975,7 +11975,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3187-0",
+      "id": "lims-minneapolis-fileitem-3060-0",
       "meeting_id": "lims-minneapolis-meeting-public-health-safety-equity-2026-12-09T13:30:00",
       "sequence": null,
       "agendaNumber": "2026R-509",
@@ -11990,7 +11990,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-3187-1",
+      "id": "lims-minneapolis-fileitem-3060-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026R-509",
@@ -12058,7 +12058,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3188-0",
+      "id": "lims-minneapolis-fileitem-3061-0",
       "meeting_id": "lims-minneapolis-meeting-public-health-safety-equity-2026-12-09T13:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0927",
@@ -12073,7 +12073,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-3188-1",
+      "id": "lims-minneapolis-fileitem-3061-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0927",
@@ -12141,7 +12141,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3189-0",
+      "id": "lims-minneapolis-fileitem-3062-0",
       "meeting_id": "lims-minneapolis-meeting-public-health-safety-equity-2026-12-09T13:30:00",
       "sequence": null,
       "agendaNumber": "2026R-510",
@@ -12156,7 +12156,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-3189-1",
+      "id": "lims-minneapolis-fileitem-3062-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026R-510",
@@ -12224,7 +12224,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3190-0",
+      "id": "lims-minneapolis-fileitem-3063-0",
       "meeting_id": "lims-minneapolis-meeting-climate-infrastructure-committee-2026-12-10T13:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0903",
@@ -12239,7 +12239,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-3190-1",
+      "id": "lims-minneapolis-fileitem-3063-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0903",
@@ -12307,7 +12307,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3191-0",
+      "id": "lims-minneapolis-fileitem-3064-0",
       "meeting_id": "lims-minneapolis-meeting-climate-infrastructure-committee-2026-12-10T13:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0902",
@@ -12322,7 +12322,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-3191-1",
+      "id": "lims-minneapolis-fileitem-3064-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0902",
@@ -12390,7 +12390,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3192-0",
+      "id": "lims-minneapolis-fileitem-3065-0",
       "meeting_id": "lims-minneapolis-meeting-enterprise-labor-relations-committee-2026-12-07T13:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0915",
@@ -12405,7 +12405,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-3192-1",
+      "id": "lims-minneapolis-fileitem-3065-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0915",
@@ -12473,7 +12473,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3193-0",
+      "id": "lims-minneapolis-fileitem-3066-0",
       "meeting_id": "lims-minneapolis-meeting-climate-infrastructure-committee-2026-12-10T13:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0908",
@@ -12488,7 +12488,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-3193-1",
+      "id": "lims-minneapolis-fileitem-3066-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0908",
@@ -12556,7 +12556,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3194-0",
+      "id": "lims-minneapolis-fileitem-3067-0",
       "meeting_id": "lims-minneapolis-meeting-climate-infrastructure-committee-2026-12-10T13:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0910",
@@ -12571,7 +12571,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-3194-1",
+      "id": "lims-minneapolis-fileitem-3067-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0910",
@@ -12639,7 +12639,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3195-0",
+      "id": "lims-minneapolis-fileitem-3068-0",
       "meeting_id": "lims-minneapolis-meeting-climate-infrastructure-committee-2026-12-10T13:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0905",
@@ -12654,7 +12654,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-3195-1",
+      "id": "lims-minneapolis-fileitem-3068-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0905",
@@ -12722,7 +12722,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3197-0",
+      "id": "lims-minneapolis-fileitem-3070-0",
       "meeting_id": "lims-minneapolis-meeting-enterprise-labor-relations-committee-2026-12-07T13:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0918",
@@ -12737,7 +12737,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-3197-2",
+      "id": "lims-minneapolis-fileitem-3070-2",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0918",
@@ -12805,7 +12805,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3198-0",
+      "id": "lims-minneapolis-fileitem-3071-0",
       "meeting_id": "lims-minneapolis-meeting-enterprise-labor-relations-committee-2026-12-07T13:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0919",
@@ -12820,7 +12820,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-3198-1",
+      "id": "lims-minneapolis-fileitem-3071-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0919",
@@ -12888,7 +12888,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3199-0",
+      "id": "lims-minneapolis-fileitem-3072-0",
       "meeting_id": "lims-minneapolis-meeting-enterprise-labor-relations-committee-2026-12-07T13:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0920",
@@ -12903,7 +12903,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-3199-1",
+      "id": "lims-minneapolis-fileitem-3072-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0920",
@@ -12971,7 +12971,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3200-0",
+      "id": "lims-minneapolis-fileitem-3073-0",
       "meeting_id": "lims-minneapolis-meeting-enterprise-labor-relations-committee-2026-12-07T13:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0921",
@@ -12986,7 +12986,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-3200-1",
+      "id": "lims-minneapolis-fileitem-3073-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0921",
@@ -13054,7 +13054,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3201-0",
+      "id": "lims-minneapolis-fileitem-3074-0",
       "meeting_id": "lims-minneapolis-meeting-climate-infrastructure-committee-2026-12-10T13:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0907",
@@ -13069,7 +13069,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-3201-1",
+      "id": "lims-minneapolis-fileitem-3074-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0907",
@@ -13137,7 +13137,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3202-0",
+      "id": "lims-minneapolis-fileitem-3075-0",
       "meeting_id": "lims-minneapolis-meeting-climate-infrastructure-committee-2026-12-10T13:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0909",
@@ -13152,7 +13152,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-3202-1",
+      "id": "lims-minneapolis-fileitem-3075-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0909",
@@ -13220,7 +13220,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3203-0",
+      "id": "lims-minneapolis-fileitem-3076-0",
       "meeting_id": "lims-minneapolis-meeting-climate-infrastructure-committee-2026-12-10T13:30:00",
       "sequence": null,
       "agendaNumber": "2026R-499",
@@ -13235,7 +13235,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-3203-1",
+      "id": "lims-minneapolis-fileitem-3076-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026R-499",
@@ -13303,7 +13303,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3204-0",
+      "id": "lims-minneapolis-fileitem-3077-0",
       "meeting_id": "lims-minneapolis-meeting-climate-infrastructure-committee-2026-12-10T13:30:00",
       "sequence": null,
       "agendaNumber": "2026R-500",
@@ -13318,7 +13318,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-3204-1",
+      "id": "lims-minneapolis-fileitem-3077-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026R-500",
@@ -13386,7 +13386,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3205-0",
+      "id": "lims-minneapolis-fileitem-3078-0",
       "meeting_id": "lims-minneapolis-meeting-climate-infrastructure-committee-2026-12-10T13:30:00",
       "sequence": null,
       "agendaNumber": "2026R-501",
@@ -13401,7 +13401,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-3205-1",
+      "id": "lims-minneapolis-fileitem-3078-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026R-501",
@@ -13469,7 +13469,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3206-0",
+      "id": "lims-minneapolis-fileitem-3079-0",
       "meeting_id": "lims-minneapolis-meeting-climate-infrastructure-committee-2026-12-10T13:30:00",
       "sequence": null,
       "agendaNumber": "2026R-502",
@@ -13484,7 +13484,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-3206-1",
+      "id": "lims-minneapolis-fileitem-3079-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026R-502",
@@ -13552,7 +13552,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3207-0",
+      "id": "lims-minneapolis-fileitem-3080-0",
       "meeting_id": "lims-minneapolis-meeting-climate-infrastructure-committee-2026-12-10T13:30:00",
       "sequence": null,
       "agendaNumber": "2026R-503",
@@ -13567,7 +13567,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-3207-1",
+      "id": "lims-minneapolis-fileitem-3080-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026R-503",
@@ -13635,7 +13635,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3208-0",
+      "id": "lims-minneapolis-fileitem-3081-0",
       "meeting_id": "lims-minneapolis-meeting-climate-infrastructure-committee-2026-12-10T13:30:00",
       "sequence": null,
       "agendaNumber": "2026R-504",
@@ -13650,7 +13650,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-3208-1",
+      "id": "lims-minneapolis-fileitem-3081-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026R-504",
@@ -13718,7 +13718,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3209-0",
+      "id": "lims-minneapolis-fileitem-3082-0",
       "meeting_id": "lims-minneapolis-meeting-climate-infrastructure-committee-2026-12-10T13:30:00",
       "sequence": null,
       "agendaNumber": "2026R-506",
@@ -13733,7 +13733,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-3209-1",
+      "id": "lims-minneapolis-fileitem-3082-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026R-506",
@@ -13801,7 +13801,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3210-0",
+      "id": "lims-minneapolis-fileitem-3083-0",
       "meeting_id": "lims-minneapolis-meeting-climate-infrastructure-committee-2026-12-10T13:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0904",
@@ -13816,7 +13816,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-3210-1",
+      "id": "lims-minneapolis-fileitem-3083-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0904",
@@ -13884,7 +13884,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3211-0",
+      "id": "lims-minneapolis-fileitem-3084-0",
       "meeting_id": "lims-minneapolis-meeting-climate-infrastructure-committee-2026-12-10T13:30:00",
       "sequence": null,
       "agendaNumber": null,
@@ -13899,7 +13899,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-3212-0",
+      "id": "lims-minneapolis-fileitem-3085-0",
       "meeting_id": "lims-minneapolis-meeting-climate-infrastructure-committee-2026-12-10T13:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0912",
@@ -13914,7 +13914,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-3212-1",
+      "id": "lims-minneapolis-fileitem-3085-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0912",
@@ -13982,7 +13982,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3213-0",
+      "id": "lims-minneapolis-fileitem-3086-0",
       "meeting_id": "lims-minneapolis-meeting-climate-infrastructure-committee-2026-12-10T13:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0906",
@@ -13997,7 +13997,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-3213-1",
+      "id": "lims-minneapolis-fileitem-3086-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0906",
@@ -14065,7 +14065,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3214-0",
+      "id": "lims-minneapolis-fileitem-3087-0",
       "meeting_id": "lims-minneapolis-meeting-climate-infrastructure-committee-2026-12-10T13:30:00",
       "sequence": null,
       "agendaNumber": "2026R-505",
@@ -14080,7 +14080,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-3214-1",
+      "id": "lims-minneapolis-fileitem-3087-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026R-505",
@@ -14148,7 +14148,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3215-0",
+      "id": "lims-minneapolis-fileitem-3088-0",
       "meeting_id": "lims-minneapolis-meeting-climate-infrastructure-committee-2026-12-10T13:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0911",
@@ -14163,7 +14163,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-3215-2",
+      "id": "lims-minneapolis-fileitem-3088-2",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0911",
@@ -14231,7 +14231,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3216-0",
+      "id": "lims-minneapolis-fileitem-3089-0",
       "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2026-12-08T13:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0899",
@@ -14246,7 +14246,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-3216-1",
+      "id": "lims-minneapolis-fileitem-3089-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0899",
@@ -14314,7 +14314,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3217-0",
+      "id": "lims-minneapolis-fileitem-3090-0",
       "meeting_id": "lims-minneapolis-meeting-enterprise-labor-relations-committee-2026-12-07T13:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0914",
@@ -14329,7 +14329,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-3217-1",
+      "id": "lims-minneapolis-fileitem-3090-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0914",
@@ -14397,7 +14397,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3218-0",
+      "id": "lims-minneapolis-fileitem-3091-0",
       "meeting_id": "lims-minneapolis-meeting-public-health-safety-equity-2026-12-09T13:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0935",
@@ -14412,7 +14412,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-3218-1",
+      "id": "lims-minneapolis-fileitem-3091-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0935",
@@ -14480,7 +14480,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3219-0",
+      "id": "lims-minneapolis-fileitem-3092-0",
       "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2026-12-08T13:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0901",
@@ -14495,7 +14495,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-3219-1",
+      "id": "lims-minneapolis-fileitem-3092-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0901",
@@ -14563,7 +14563,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3220-1",
+      "id": "lims-minneapolis-fileitem-3093-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": null,
@@ -14631,7 +14631,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3223-0",
+      "id": "lims-minneapolis-fileitem-3096-0",
       "meeting_id": "lims-minneapolis-meeting-public-health-safety-equity-2026-12-09T13:30:00",
       "sequence": null,
       "agendaNumber": null,
@@ -14646,7 +14646,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-3224-0",
+      "id": "lims-minneapolis-fileitem-3097-0",
       "meeting_id": "lims-minneapolis-meeting-public-health-safety-equity-2026-12-09T13:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0936",
@@ -14661,7 +14661,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-3224-1",
+      "id": "lims-minneapolis-fileitem-3097-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0936",
@@ -14729,7 +14729,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3226-0",
+      "id": "lims-minneapolis-fileitem-3099-0",
       "meeting_id": "lims-minneapolis-meeting-budget-committee-2026-12-14T13:30:00",
       "sequence": null,
       "agendaNumber": null,
@@ -14797,7 +14797,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3226-1",
+      "id": "lims-minneapolis-fileitem-3099-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": null,
@@ -14865,7 +14865,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3227-0",
+      "id": "lims-minneapolis-fileitem-3100-0",
       "meeting_id": "lims-minneapolis-meeting-committee-of-the-whole-2026-12-15T13:30:00",
       "sequence": null,
       "agendaNumber": null,
@@ -14880,7 +14880,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-3227-1",
+      "id": "lims-minneapolis-fileitem-3100-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": null,
@@ -14948,7 +14948,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3228-0",
+      "id": "lims-minneapolis-fileitem-3101-0",
       "meeting_id": "lims-minneapolis-meeting-enterprise-labor-relations-committee-2026-12-07T13:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0925",
@@ -14963,7 +14963,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-3228-1",
+      "id": "lims-minneapolis-fileitem-3101-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0925",
@@ -15031,7 +15031,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3229-0",
+      "id": "lims-minneapolis-fileitem-3102-0",
       "meeting_id": "lims-minneapolis-meeting-public-health-safety-equity-2026-12-09T13:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0937",
@@ -15046,7 +15046,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-3229-1",
+      "id": "lims-minneapolis-fileitem-3102-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0937",
@@ -15114,7 +15114,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3230-0",
+      "id": "lims-minneapolis-fileitem-3103-0",
       "meeting_id": "lims-minneapolis-meeting-committee-of-the-whole-2026-12-15T13:30:00",
       "sequence": null,
       "agendaNumber": null,
@@ -15129,7 +15129,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-3230-1",
+      "id": "lims-minneapolis-fileitem-3103-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": null,
@@ -15197,7 +15197,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3231-0",
+      "id": "lims-minneapolis-fileitem-3104-0",
       "meeting_id": "lims-minneapolis-meeting-committee-of-the-whole-2026-12-15T13:30:00",
       "sequence": null,
       "agendaNumber": null,
@@ -15212,7 +15212,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-3231-1",
+      "id": "lims-minneapolis-fileitem-3104-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": null,
@@ -15280,7 +15280,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3232-0",
+      "id": "lims-minneapolis-fileitem-3105-0",
       "meeting_id": "lims-minneapolis-meeting-budget-committee-2026-12-11T10:00:00",
       "sequence": null,
       "agendaNumber": "2026A-0880",
@@ -15348,7 +15348,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3232-1",
+      "id": "lims-minneapolis-fileitem-3105-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-15T18:05:00",
       "sequence": null,
       "agendaNumber": "2026A-0880",
@@ -15416,7 +15416,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3233-0",
+      "id": "lims-minneapolis-fileitem-3106-0",
       "meeting_id": "lims-minneapolis-meeting-budget-committee-2026-12-11T10:00:00",
       "sequence": null,
       "agendaNumber": "2026A-0881",
@@ -15484,7 +15484,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3233-1",
+      "id": "lims-minneapolis-fileitem-3106-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-15T18:05:00",
       "sequence": null,
       "agendaNumber": "2026A-0881",
@@ -15552,7 +15552,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3234-0",
+      "id": "lims-minneapolis-fileitem-3107-0",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-15T18:05:00",
       "sequence": null,
       "agendaNumber": "2026A-0883",
@@ -15620,7 +15620,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3235-0",
+      "id": "lims-minneapolis-fileitem-3108-0",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-15T18:05:00",
       "sequence": null,
       "agendaNumber": "2026A-0882",
@@ -15688,7 +15688,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3236-0",
+      "id": "lims-minneapolis-fileitem-3109-0",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026R-513",
@@ -15756,7 +15756,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3237-0",
+      "id": "lims-minneapolis-fileitem-3110-0",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026R-514",
@@ -15824,7 +15824,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3238-0",
+      "id": "lims-minneapolis-fileitem-3111-0",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-15T18:05:00",
       "sequence": null,
       "agendaNumber": "2026R-496",
@@ -15892,7 +15892,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3239-0",
+      "id": "lims-minneapolis-fileitem-3112-0",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": null,
@@ -15960,7 +15960,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3250-0",
+      "id": "lims-minneapolis-fileitem-3123-0",
       "meeting_id": "lims-minneapolis-meeting-audit-committee-2026-12-14T10:00:00",
       "sequence": null,
       "agendaNumber": null,
@@ -16004,7 +16004,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3290-0",
+      "id": "lims-minneapolis-fileitem-3163-0",
       "meeting_id": "lims-minneapolis-meeting-audit-committee-2026-12-14T10:00:00",
       "sequence": null,
       "agendaNumber": null,
@@ -16019,7 +16019,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-3291-0",
+      "id": "lims-minneapolis-fileitem-3164-0",
       "meeting_id": "lims-minneapolis-meeting-audit-committee-2026-12-14T10:00:00",
       "sequence": null,
       "agendaNumber": null,
@@ -16034,7 +16034,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-3292-0",
+      "id": "lims-minneapolis-fileitem-3165-0",
       "meeting_id": "lims-minneapolis-meeting-audit-committee-2026-12-14T10:00:00",
       "sequence": null,
       "agendaNumber": null,
@@ -16049,7 +16049,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-3293-0",
+      "id": "lims-minneapolis-fileitem-3166-0",
       "meeting_id": "lims-minneapolis-meeting-audit-committee-2026-12-14T10:00:00",
       "sequence": null,
       "agendaNumber": null,
@@ -16064,7 +16064,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-3294-0",
+      "id": "lims-minneapolis-fileitem-3167-0",
       "meeting_id": "lims-minneapolis-meeting-audit-committee-2026-12-14T10:00:00",
       "sequence": null,
       "agendaNumber": null,
@@ -16079,7 +16079,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-3295-0",
+      "id": "lims-minneapolis-fileitem-3168-0",
       "meeting_id": "lims-minneapolis-meeting-audit-committee-2026-12-14T10:00:00",
       "sequence": null,
       "agendaNumber": null,
@@ -16094,7 +16094,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-3296-0",
+      "id": "lims-minneapolis-fileitem-3169-0",
       "meeting_id": "lims-minneapolis-meeting-audit-committee-2026-12-14T10:00:00",
       "sequence": null,
       "agendaNumber": null,
@@ -16138,7 +16138,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3297-0",
+      "id": "lims-minneapolis-fileitem-3170-0",
       "meeting_id": "lims-minneapolis-meeting-audit-committee-2026-12-14T10:00:00",
       "sequence": null,
       "agendaNumber": null,
@@ -16182,7 +16182,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3298-0",
+      "id": "lims-minneapolis-fileitem-3171-0",
       "meeting_id": "lims-minneapolis-meeting-audit-committee-2026-12-14T10:00:00",
       "sequence": null,
       "agendaNumber": null,
@@ -16197,7 +16197,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-3299-0",
+      "id": "lims-minneapolis-fileitem-3172-0",
       "meeting_id": "lims-minneapolis-meeting-audit-committee-2026-12-14T10:00:00",
       "sequence": null,
       "agendaNumber": null,
@@ -16213,16 +16213,24 @@
     }
   ],
   "diff": {
-    "addedIds": [
-      "lims-minneapolis-meeting-climate-infrastructure-committee-2027-03-18T13:30:00"
-    ],
-    "removedIds": [
-      "lims-minneapolis-meeting-city-council-2026-12-03T09:30:00",
-      "lims-minneapolis-meeting-pedestrian-advisory-committee-2026-12-03T16:00:00"
-    ],
-    "changed": []
+    "addedIds": [],
+    "removedIds": [],
+    "changed": [
+      {
+        "id": "lims-minneapolis-meeting-budget-committee-2026-12-15T13:30:00",
+        "field": "minutesUrl",
+        "from": null,
+        "to": "https://lims.minneapolismn.gov/api/v1/downloads/CommitteeReport/5134/2027-Budget-Markup-Summary_Dec-15-2026.pdf"
+      },
+      {
+        "id": "lims-minneapolis-meeting-city-council-2026-12-22T09:30:00",
+        "field": "agendaUrl",
+        "from": "https://lims.minneapolismn.gov/Agenda/Council/",
+        "to": "https://lims.minneapolismn.gov/Agenda/Council/16419"
+      }
+    ]
   },
-  "previousGeneratedAt": "2026-12-17T17:48:43.791Z",
+  "previousGeneratedAt": "2026-12-18T17:31:58.639Z",
   "knownGaps": [
     "Consent-agenda flagging not implemented — LIMS has no field structurally equivalent to Legistar's EventItemConsent; every agenda item ships isConsent: false rather than a guess.",
     "1 same-day, same-body meeting collision(s) in this window — FileItemSearch's LegislativeHistory carries a date but no time, so a second same-day session for the same body can't be disambiguated; the earliest session for each colliding (body, date) pair was used."
