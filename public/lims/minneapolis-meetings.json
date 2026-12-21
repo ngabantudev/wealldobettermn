@@ -2,22 +2,22 @@
   "schemaVersion": 1,
   "client": "minneapolis",
   "jurisdiction": "Minneapolis City Council",
-  "generatedAt": "2026-12-20T17:02:18.560Z",
+  "generatedAt": "2026-12-21T20:56:20.652Z",
   "status": "ingested",
-  "note": "104 meeting(s) and 273 agenda item(s) ingested for 2026-12-06–2027-03-20.",
+  "note": "105 meeting(s) and 275 agenda item(s) ingested for 2026-12-07–2027-03-21.",
   "provenance": {
     "primarySourceUrl": "https://lims.minneapolismn.gov/",
     "sourceAgency": "City of Minneapolis, Office of the City Clerk",
     "documentType": "LIMS API v1 — meetingCalendar/FileItemSearch",
     "documentId": null,
     "issuedDate": null,
-    "fetchedAt": "2026-12-20T17:02:18.560Z",
+    "fetchedAt": "2026-12-21T20:56:20.652Z",
     "licence": "Public records served via the City of Minneapolis LIMS API; no separate machine-reuse licence published as of this writing.",
     "contentHash": null
   },
   "window": {
-    "startIso": "2026-12-06",
-    "endIso": "2027-03-20"
+    "startIso": "2026-12-07",
+    "endIso": "2027-03-21"
   },
   "meetings": [
     {
@@ -1661,6 +1661,92 @@
         {
           "id": 7964,
           "name": "Jamison Whiting",
+          "type": "Council Member"
+        }
+      ]
+    },
+    {
+      "id": "lims-minneapolis-meeting-charter-commission-government-structure-work-group-2027-01-06T15:00:00",
+      "body_id": "lims-minneapolis-body-charter-commission-government-structure-work-group",
+      "bodyName": "Charter Commission Government Structure Work Group",
+      "date": "2027-01-06",
+      "time": "15:00",
+      "location": null,
+      "agendaStatus": null,
+      "agendaUrl": "https://lims.minneapolismn.gov/Agenda/charter-gs/",
+      "minutesUrl": null,
+      "videoStatus": null,
+      "sourceUrl": "https://lims.minneapolismn.gov/Agenda/charter-gs/",
+      "lastModifiedUtc": null,
+      "members": [
+        {
+          "id": 323,
+          "name": "Matt Perry",
+          "type": "Council Member"
+        },
+        {
+          "id": 326,
+          "name": "Barry Clegg",
+          "type": "Co-Chair"
+        },
+        {
+          "id": 347,
+          "name": "Andrea Rubenstein",
+          "type": "Council Member"
+        },
+        {
+          "id": 348,
+          "name": "Andrew Kozak",
+          "type": "Council Member"
+        },
+        {
+          "id": 353,
+          "name": "Jill Garcia",
+          "type": "Co-Chair"
+        },
+        {
+          "id": 4267,
+          "name": "Peter Ginder",
+          "type": "Council Member"
+        },
+        {
+          "id": 4295,
+          "name": "Christopher Smith",
+          "type": "Council Member"
+        },
+        {
+          "id": 5883,
+          "name": "Julie Doherty",
+          "type": "Council Member"
+        },
+        {
+          "id": 5884,
+          "name": "Sherri Boone",
+          "type": "Council Member"
+        },
+        {
+          "id": 6531,
+          "name": "Mariam DeMello",
+          "type": "Council Member"
+        },
+        {
+          "id": 6630,
+          "name": "Joshua Ney",
+          "type": "Council Member"
+        },
+        {
+          "id": 7020,
+          "name": "Ben Cooper",
+          "type": "Council Member"
+        },
+        {
+          "id": 7763,
+          "name": "Samantha Holquist",
+          "type": "Council Member"
+        },
+        {
+          "id": 7846,
+          "name": "Eric Prindle",
           "type": "Council Member"
         }
       ]
@@ -6225,6 +6311,21 @@
           "value": "Nay"
         }
       ]
+    },
+    {
+      "id": "lims-minneapolis-fileitem-2207-6",
+      "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-22T09:30:00",
+      "sequence": null,
+      "agendaNumber": "2026R-490",
+      "title": "Passage of Resolution fixing the maximum amounts to be expended by the various departments for 2027 from the various funds under the jurisdiction of the City Council for which the City Council levies taxes and fees.",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2026-00942",
+      "matterId": null,
+      "matterType": "Resolution",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2026-00942",
+      "votes": []
     },
     {
       "id": "lims-minneapolis-fileitem-2208-0",
@@ -15892,6 +15993,21 @@
       ]
     },
     {
+      "id": "lims-minneapolis-fileitem-3111-2",
+      "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-22T09:30:00",
+      "sequence": null,
+      "agendaNumber": "2026R-496",
+      "title": "Passage of Resolution urging Mayor Frey to prioritize efficient, effective, and responsible spending of the 2027 Minneapolis Police Department budget to improve public safety outcomes.",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2026-01416",
+      "matterId": null,
+      "matterType": "Resolution",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2026-01416",
+      "votes": []
+    },
+    {
       "id": "lims-minneapolis-fileitem-3112-0",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
@@ -16213,11 +16329,13 @@
     }
   ],
   "diff": {
-    "addedIds": [],
+    "addedIds": [
+      "lims-minneapolis-meeting-charter-commission-government-structure-work-group-2027-01-06T15:00:00"
+    ],
     "removedIds": [],
     "changed": []
   },
-  "previousGeneratedAt": "2026-12-19T16:45:19.931Z",
+  "previousGeneratedAt": "2026-12-20T17:02:18.560Z",
   "knownGaps": [
     "Consent-agenda flagging not implemented — LIMS has no field structurally equivalent to Legistar's EventItemConsent; every agenda item ships isConsent: false rather than a guess.",
     "1 same-day, same-body meeting collision(s) in this window — FileItemSearch's LegislativeHistory carries a date but no time, so a second same-day session for the same body can't be disambiguated; the earliest session for each colliding (body, date) pair was used."
