@@ -2,126 +2,24 @@
   "schemaVersion": 1,
   "client": "minneapolis",
   "jurisdiction": "Minneapolis City Council",
-  "generatedAt": "2026-12-21T20:56:20.652Z",
+  "generatedAt": "2026-12-22T18:57:52.842Z",
   "status": "ingested",
-  "note": "105 meeting(s) and 275 agenda item(s) ingested for 2026-12-07–2027-03-21.",
+  "note": "105 meeting(s) and 260 agenda item(s) ingested for 2026-12-08–2027-03-22.",
   "provenance": {
     "primarySourceUrl": "https://lims.minneapolismn.gov/",
     "sourceAgency": "City of Minneapolis, Office of the City Clerk",
     "documentType": "LIMS API v1 — meetingCalendar/FileItemSearch",
     "documentId": null,
     "issuedDate": null,
-    "fetchedAt": "2026-12-21T20:56:20.652Z",
+    "fetchedAt": "2026-12-22T18:57:52.842Z",
     "licence": "Public records served via the City of Minneapolis LIMS API; no separate machine-reuse licence published as of this writing.",
     "contentHash": null
   },
   "window": {
-    "startIso": "2026-12-07",
-    "endIso": "2027-03-21"
+    "startIso": "2026-12-08",
+    "endIso": "2027-03-22"
   },
   "meetings": [
-    {
-      "id": "lims-minneapolis-meeting-enterprise-labor-relations-committee-2026-12-07T13:30:00",
-      "body_id": "lims-minneapolis-body-enterprise-labor-relations-committee",
-      "bodyName": "Enterprise & Labor Relations Committee",
-      "date": "2026-12-07",
-      "time": "13:30",
-      "location": null,
-      "agendaStatus": null,
-      "agendaUrl": "https://lims.minneapolismn.gov/Agenda/ELR/16383",
-      "minutesUrl": "https://lims.minneapolismn.gov/api/v1/downloads/CommitteeReport/5112/ELR_12072026_Committee_Report.pdf",
-      "videoStatus": null,
-      "sourceUrl": "https://lims.minneapolismn.gov/Agenda/ELR/16383",
-      "lastModifiedUtc": null,
-      "members": [
-        {
-          "id": 375,
-          "name": "Linea Palmisano",
-          "type": "Chair"
-        },
-        {
-          "id": 5696,
-          "name": "LaTrisha Vetaw",
-          "type": "Council Member"
-        },
-        {
-          "id": 5697,
-          "name": "Aisha Chughtai",
-          "type": "Council Member"
-        },
-        {
-          "id": 5698,
-          "name": "Jason Chavez",
-          "type": "Council Member"
-        },
-        {
-          "id": 7962,
-          "name": "Soren Stevenson",
-          "type": "Council Member"
-        },
-        {
-          "id": 7963,
-          "name": "Elizabeth Shaffer",
-          "type": "Council Member"
-        },
-        {
-          "id": 7964,
-          "name": "Jamison Whiting",
-          "type": "Vice-Chair"
-        }
-      ]
-    },
-    {
-      "id": "lims-minneapolis-meeting-community-commission-on-police-oversight-2026-12-07T18:00:00",
-      "body_id": "lims-minneapolis-body-community-commission-on-police-oversight",
-      "bodyName": "Community Commission on Police Oversight",
-      "date": "2026-12-07",
-      "time": "18:00",
-      "location": null,
-      "agendaStatus": null,
-      "agendaUrl": "https://lims.minneapolismn.gov/Board/MarkedAgenda/CCPO/16395",
-      "minutesUrl": "https://lims.minneapolismn.gov/api/v1/downloads/CommitteeReport/5132/CCPO_20261207_minutes.pdf",
-      "videoStatus": null,
-      "sourceUrl": "https://lims.minneapolismn.gov/Board/MarkedAgenda/CCPO/16395",
-      "lastModifiedUtc": null,
-      "members": [
-        {
-          "id": 6900,
-          "name": "Melissa Newman",
-          "type": "ABC Member"
-        },
-        {
-          "id": 6901,
-          "name": "Jennifer Clement",
-          "type": "ABC Member"
-        },
-        {
-          "id": 6902,
-          "name": "Bridgette Stewart",
-          "type": "ABC Member"
-        },
-        {
-          "id": 6903,
-          "name": "Nichelle Williams-Johnson",
-          "type": "ABC Member"
-        },
-        {
-          "id": 6904,
-          "name": "Latonya Reeves",
-          "type": "ABC Member"
-        },
-        {
-          "id": 6905,
-          "name": "James Canaday",
-          "type": "ABC Member"
-        },
-        {
-          "id": 6931,
-          "name": "Carolyn Bastick",
-          "type": "ABC Member"
-        }
-      ]
-    },
     {
       "id": "lims-minneapolis-meeting-business-housing-zoning-committee-2026-12-08T13:30:00",
       "body_id": "lims-minneapolis-body-business-housing-zoning-committee",
@@ -508,7 +406,7 @@
       "location": null,
       "agendaStatus": null,
       "agendaUrl": "https://lims.minneapolismn.gov/Board/MarkedAgenda/ZBA/16392",
-      "minutesUrl": "https://lims.minneapolismn.gov/api/v1/downloads/CommitteeReport/5125/ZBOA-Meeting-Minutes-10.22.2026.pdf",
+      "minutesUrl": "https://lims.minneapolismn.gov/api/v1/downloads/CommitteeReport/5125/Zoning-Board-of-Adjustment-Minutes-12.10.26.pdf",
       "videoStatus": null,
       "sourceUrl": "https://lims.minneapolismn.gov/Board/MarkedAgenda/ZBA/16392",
       "lastModifiedUtc": null,
@@ -5593,6 +5491,118 @@
           "type": "Vice-Chair"
         }
       ]
+    },
+    {
+      "id": "lims-minneapolis-meeting-budget-committee-2027-03-22T13:30:00",
+      "body_id": "lims-minneapolis-body-budget-committee",
+      "bodyName": "Budget Committee",
+      "date": "2027-03-22",
+      "time": "13:30",
+      "location": null,
+      "agendaStatus": null,
+      "agendaUrl": "https://lims.minneapolismn.gov/Agenda/Budget/",
+      "minutesUrl": null,
+      "videoStatus": null,
+      "sourceUrl": "https://lims.minneapolismn.gov/Agenda/Budget/",
+      "lastModifiedUtc": null,
+      "members": [
+        {
+          "id": 375,
+          "name": "Linea Palmisano",
+          "type": "Council Member"
+        },
+        {
+          "id": 5269,
+          "name": "Jamal Osman",
+          "type": "Council Member"
+        },
+        {
+          "id": 5692,
+          "name": "Robin Wonsley",
+          "type": "Council Member"
+        },
+        {
+          "id": 5696,
+          "name": "LaTrisha Vetaw",
+          "type": "Council Member"
+        },
+        {
+          "id": 5697,
+          "name": "Aisha Chughtai",
+          "type": "Chair"
+        },
+        {
+          "id": 5698,
+          "name": "Jason Chavez",
+          "type": "Council Member"
+        },
+        {
+          "id": 5700,
+          "name": "Michael Rainville",
+          "type": "Council Member"
+        },
+        {
+          "id": 5701,
+          "name": "Elliott Payne",
+          "type": "Council Member"
+        },
+        {
+          "id": 5776,
+          "name": "Aurin Chowdhury",
+          "type": "Council Member"
+        },
+        {
+          "id": 7961,
+          "name": "Pearll Warren",
+          "type": "Council Member"
+        },
+        {
+          "id": 7962,
+          "name": "Soren Stevenson",
+          "type": "Council Member"
+        },
+        {
+          "id": 7963,
+          "name": "Elizabeth Shaffer",
+          "type": "Vice-Chair"
+        },
+        {
+          "id": 7964,
+          "name": "Jamison Whiting",
+          "type": "Council Member"
+        }
+      ]
+    },
+    {
+      "id": "lims-minneapolis-meeting-planning-commission-2027-03-22T16:30:00",
+      "body_id": "lims-minneapolis-body-planning-commission",
+      "bodyName": "Planning Commission",
+      "date": "2027-03-22",
+      "time": "16:30",
+      "location": null,
+      "agendaStatus": null,
+      "agendaUrl": "https://lims.minneapolismn.gov/Agenda/CPC/",
+      "minutesUrl": null,
+      "videoStatus": null,
+      "sourceUrl": "https://lims.minneapolismn.gov/Agenda/CPC/",
+      "lastModifiedUtc": null,
+      "members": [
+        {
+          "id": 6923,
+          "name": "Alyssa Olson",
+          "type": "ABC Member"
+        },
+        {
+          "id": 6924,
+          "name": "Joseph Campbell",
+          "type": "ABC Member"
+        },
+        {
+          "id": 6996,
+          "name": "Lucie Skjefte",
+          "type": "ABC Member"
+        }
+      ]
     }
   ],
   "agendaItems": [
@@ -5663,21 +5673,6 @@
           "value": "Aye"
         }
       ]
-    },
-    {
-      "id": "lims-minneapolis-fileitem-416-2",
-      "meeting_id": "lims-minneapolis-meeting-enterprise-labor-relations-committee-2026-12-07T13:30:00",
-      "sequence": null,
-      "agendaNumber": null,
-      "title": "Passage of Ordinance amending Title 2, Chapter 12of the Minneapolis Code of Ordinances relating to Administration: City Administration, adding a new section 12.35 to Article I relating to Office of Enterprise Risk Management.",
-      "isConsent": false,
-      "actionName": "Public hearing set for   1/19/2027",
-      "passedFlagName": "Passed",
-      "matterFile": "2026-00183",
-      "matterId": null,
-      "matterType": "Ordinance",
-      "fileUrl": "https://lims.minneapolismn.gov/File/2026-00183",
-      "votes": []
     },
     {
       "id": "lims-minneapolis-fileitem-455-2",
@@ -6319,13 +6314,66 @@
       "agendaNumber": "2026R-490",
       "title": "Passage of Resolution fixing the maximum amounts to be expended by the various departments for 2027 from the various funds under the jurisdiction of the City Council for which the City Council levies taxes and fees.",
       "isConsent": false,
-      "actionName": "Scheduled",
-      "passedFlagName": "Failed",
+      "actionName": "Veto overridden",
+      "passedFlagName": "Passed",
       "matterFile": "2026-00942",
       "matterId": null,
       "matterType": "Resolution",
       "fileUrl": "https://lims.minneapolismn.gov/File/2026-00942",
-      "votes": []
+      "votes": [
+        {
+          "memberName": "Elliott Payne",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Jamal Osman",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Aisha Chughtai",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Robin Wonsley",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Michael Rainville",
+          "value": "Aye"
+        },
+        {
+          "memberName": "LaTrisha Vetaw",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Pearll Warren",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Elizabeth Shaffer",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Soren Stevenson",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Jason Chavez",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Jamison Whiting",
+          "value": "Nay"
+        },
+        {
+          "memberName": "Aurin Chowdhury",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Linea Palmisano",
+          "value": "Nay"
+        }
+      ]
     },
     {
       "id": "lims-minneapolis-fileitem-2208-0",
@@ -7232,21 +7280,6 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-2774-4",
-      "meeting_id": "lims-minneapolis-meeting-enterprise-labor-relations-committee-2026-12-07T13:30:00",
-      "sequence": null,
-      "agendaNumber": "2026-050",
-      "title": "Passage of Ordinanceamending Title 2, Chapter 18 of the Minneapolis Code of Ordinances relating to Administration: Purchasing, amending section 18.170 to ensure accountability for Minneapolis Police Department vehicle purchases.",
-      "isConsent": false,
-      "actionName": "Approved as amended",
-      "passedFlagName": "Passed",
-      "matterFile": "2026-01191",
-      "matterId": null,
-      "matterType": "Ordinance",
-      "fileUrl": "https://lims.minneapolismn.gov/File/2026-01191",
-      "votes": []
-    },
-    {
       "id": "lims-minneapolis-fileitem-2774-5",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
@@ -7443,21 +7476,6 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-3003-0",
-      "meeting_id": "lims-minneapolis-meeting-enterprise-labor-relations-committee-2026-12-07T13:30:00",
-      "sequence": null,
-      "agendaNumber": "2026A-0922",
-      "title": "Approving the workers' compensation claim of Van Love by payment of $175,000 to Van Love and attorney, Law Offices of Ross K. Menk, and authorizing the City Attorney's Office to execute any documents necessary to effectuate the settlement.",
-      "isConsent": false,
-      "actionName": "Approved",
-      "passedFlagName": "Passed",
-      "matterFile": "2026-01335",
-      "matterId": null,
-      "matterType": "Action",
-      "fileUrl": "https://lims.minneapolismn.gov/File/2026-01335",
-      "votes": []
-    },
-    {
       "id": "lims-minneapolis-fileitem-3003-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
@@ -7526,21 +7544,6 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3004-0",
-      "meeting_id": "lims-minneapolis-meeting-enterprise-labor-relations-committee-2026-12-07T13:30:00",
-      "sequence": null,
-      "agendaNumber": "2026A-0923",
-      "title": "Approving the workers' compensation claim of Tony Serrata by payment of $157,500 to Tony Serrata and attorney Meshbesher & Spence, and authorizing the City Attorney's Office to execute any documents necessary to effectuate the settlement.",
-      "isConsent": false,
-      "actionName": "Approved",
-      "passedFlagName": "Passed",
-      "matterFile": "2026-01336",
-      "matterId": null,
-      "matterType": "Action",
-      "fileUrl": "https://lims.minneapolismn.gov/File/2026-01336",
-      "votes": []
-    },
-    {
       "id": "lims-minneapolis-fileitem-3004-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
@@ -7607,21 +7610,6 @@
           "value": "Aye"
         }
       ]
-    },
-    {
-      "id": "lims-minneapolis-fileitem-3005-0",
-      "meeting_id": "lims-minneapolis-meeting-enterprise-labor-relations-committee-2026-12-07T13:30:00",
-      "sequence": null,
-      "agendaNumber": "2026A-0924",
-      "title": "Approving the workers' compensation claim of Kaci Langums by payment of $130,000 to Kaci Langums and attorneyMeshbesher & Spence, and authorizing the City Attorney's Office to execute any documents necessary to effectuate the settlement.",
-      "isConsent": false,
-      "actionName": "Approved",
-      "passedFlagName": "Passed",
-      "matterFile": "2026-01337",
-      "matterId": null,
-      "matterType": "Action",
-      "fileUrl": "https://lims.minneapolismn.gov/File/2026-01337",
-      "votes": []
     },
     {
       "id": "lims-minneapolis-fileitem-3005-1",
@@ -9020,21 +9008,6 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-3023-0",
-      "meeting_id": "lims-minneapolis-meeting-enterprise-labor-relations-committee-2026-12-07T13:30:00",
-      "sequence": null,
-      "agendaNumber": "2026A-0916",
-      "title": "Authorizing an increase to contract COM0005787with MapLight, in the amount of $100,000, for a total not to exceed amount of $418,000, for the MapLight Campaign Finance Reporting Software.",
-      "isConsent": false,
-      "actionName": "Approved",
-      "passedFlagName": "Passed",
-      "matterFile": "2026-01354",
-      "matterId": null,
-      "matterType": "Action",
-      "fileUrl": "https://lims.minneapolismn.gov/File/2026-01354",
-      "votes": []
-    },
-    {
       "id": "lims-minneapolis-fileitem-3023-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
@@ -9184,21 +9157,6 @@
           "value": "Aye"
         }
       ]
-    },
-    {
-      "id": "lims-minneapolis-fileitem-3025-0",
-      "meeting_id": "lims-minneapolis-meeting-enterprise-labor-relations-committee-2026-12-07T13:30:00",
-      "sequence": null,
-      "agendaNumber": "2026A-0917",
-      "title": "Authorizing an extension tocontract COM0006232 with Keystone Compensation Group LLC,for eleven (11) months through November 30, 2027, for continued classification and compensation consulting services.",
-      "isConsent": false,
-      "actionName": "Approved",
-      "passedFlagName": "Passed",
-      "matterFile": "2026-01356",
-      "matterId": null,
-      "matterType": "Action",
-      "fileUrl": "https://lims.minneapolismn.gov/File/2026-01356",
-      "votes": []
     },
     {
       "id": "lims-minneapolis-fileitem-3025-1",
@@ -10746,21 +10704,6 @@
           "value": "Aye"
         }
       ]
-    },
-    {
-      "id": "lims-minneapolis-fileitem-3044-0",
-      "meeting_id": "lims-minneapolis-meeting-enterprise-labor-relations-committee-2026-12-07T13:30:00",
-      "sequence": null,
-      "agendaNumber": "2026A-0913",
-      "title": "Accepting the low bid from Ebert Inc., in the amount of $3,269,900, for the base bid and Alternate #2, to provide all materials, labor, equipment and incidentals necessary for the Minneapolis Farmer’s Market Sustainable Modernization base project, and authorizing a contract for the project, all in accordance with City specifications.",
-      "isConsent": false,
-      "actionName": "Approved",
-      "passedFlagName": "Passed",
-      "matterFile": "2026-01364",
-      "matterId": null,
-      "matterType": "Action",
-      "fileUrl": "https://lims.minneapolismn.gov/File/2026-01364",
-      "votes": []
     },
     {
       "id": "lims-minneapolis-fileitem-3044-1",
@@ -12491,21 +12434,6 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3065-0",
-      "meeting_id": "lims-minneapolis-meeting-enterprise-labor-relations-committee-2026-12-07T13:30:00",
-      "sequence": null,
-      "agendaNumber": "2026A-0915",
-      "title": "Authorizing a contract with Healthsource Solutions LLC in the amount of $212,133, for a two-year term from March 1, 2027, through February 28, 2029, with three (3) optional one-year extensions with not to exceed amounts of $110,989 for Option Year 1, $114,501 for Option Year 2, and $117,819 for Option Year 3, for fitness center management services.",
-      "isConsent": false,
-      "actionName": "Approved",
-      "passedFlagName": "Passed",
-      "matterFile": "2026-01374",
-      "matterId": null,
-      "matterType": "Action",
-      "fileUrl": "https://lims.minneapolismn.gov/File/2026-01374",
-      "votes": []
-    },
-    {
       "id": "lims-minneapolis-fileitem-3065-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
@@ -12823,21 +12751,6 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3070-0",
-      "meeting_id": "lims-minneapolis-meeting-enterprise-labor-relations-committee-2026-12-07T13:30:00",
-      "sequence": null,
-      "agendaNumber": "2026A-0918",
-      "title": "Authorizing an increase to contract C-37845 with CenturyLink Communications, LLC, d/b/a Lumen Technologies Group, in the amount of $3,300,000 for a total amount not to exceed $15,890,000, and an extension through June 30, 2029, for telecommunication services.",
-      "isConsent": false,
-      "actionName": "Approved",
-      "passedFlagName": "Passed",
-      "matterFile": "2026-01379",
-      "matterId": null,
-      "matterType": "Action",
-      "fileUrl": "https://lims.minneapolismn.gov/File/2026-01379",
-      "votes": []
-    },
-    {
       "id": "lims-minneapolis-fileitem-3070-2",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
@@ -12904,21 +12817,6 @@
           "value": "Aye"
         }
       ]
-    },
-    {
-      "id": "lims-minneapolis-fileitem-3071-0",
-      "meeting_id": "lims-minneapolis-meeting-enterprise-labor-relations-committee-2026-12-07T13:30:00",
-      "sequence": null,
-      "agendaNumber": "2026A-0919",
-      "title": "Authorizing an increase to contract COM0009040 with Jardine, Logan & O’Brien PLLP, in the amount of $250,000 for a total amount not to exceed $600,000, for provision of legal services.",
-      "isConsent": false,
-      "actionName": "Approved",
-      "passedFlagName": "Passed",
-      "matterFile": "2026-01380",
-      "matterId": null,
-      "matterType": "Action",
-      "fileUrl": "https://lims.minneapolismn.gov/File/2026-01380",
-      "votes": []
     },
     {
       "id": "lims-minneapolis-fileitem-3071-1",
@@ -12989,21 +12887,6 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3072-0",
-      "meeting_id": "lims-minneapolis-meeting-enterprise-labor-relations-committee-2026-12-07T13:30:00",
-      "sequence": null,
-      "agendaNumber": "2026A-0920",
-      "title": "Authorizing an increase to contract COM0009495 with LSE Architects, Inc., in the amount of $419,000, for a total amount not to exceed $1,719,500, for construction administration services during the 14-month construction periodfor the Minneapolis Democracy Center project.",
-      "isConsent": false,
-      "actionName": "Approved",
-      "passedFlagName": "Passed",
-      "matterFile": "2026-01381",
-      "matterId": null,
-      "matterType": "Action",
-      "fileUrl": "https://lims.minneapolismn.gov/File/2026-01381",
-      "votes": []
-    },
-    {
       "id": "lims-minneapolis-fileitem-3072-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
@@ -13070,21 +12953,6 @@
           "value": "Aye"
         }
       ]
-    },
-    {
-      "id": "lims-minneapolis-fileitem-3073-0",
-      "meeting_id": "lims-minneapolis-meeting-enterprise-labor-relations-committee-2026-12-07T13:30:00",
-      "sequence": null,
-      "agendaNumber": "2026A-0921",
-      "title": "Authorizing an increase to Contract COM0011507 with Commercial Roofing and Sheet Metal, Inc., in the amount of $86,520.90 for a total amount not to exceed $1,947,620.90, for additional work necessary to complete the Traffic Maintenance Facility Re-Roof Project all in accordance with City specifications.",
-      "isConsent": false,
-      "actionName": "Approved",
-      "passedFlagName": "Passed",
-      "matterFile": "2026-01382",
-      "matterId": null,
-      "matterType": "Action",
-      "fileUrl": "https://lims.minneapolismn.gov/File/2026-01382",
-      "votes": []
     },
     {
       "id": "lims-minneapolis-fileitem-3073-1",
@@ -14415,21 +14283,6 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3090-0",
-      "meeting_id": "lims-minneapolis-meeting-enterprise-labor-relations-committee-2026-12-07T13:30:00",
-      "sequence": null,
-      "agendaNumber": "2026A-0914",
-      "title": "Authorizing a Master Contract with Good Works Consulting LLC, for a total amount not to exceed $1,500,000, with individual work orders not to exceed $200,000, for a three-year term beginning January 11, 2027, through January 10, 2030, for learning and development services related to Belonging, Equity, Inclusivity, and Anti-racism (BEIAR).",
-      "isConsent": false,
-      "actionName": "Approved",
-      "passedFlagName": "Passed",
-      "matterFile": "2026-01393",
-      "matterId": null,
-      "matterType": "Action",
-      "fileUrl": "https://lims.minneapolismn.gov/File/2026-01393",
-      "votes": []
-    },
-    {
       "id": "lims-minneapolis-fileitem-3090-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
@@ -15047,21 +14900,6 @@
           "value": "Aye"
         }
       ]
-    },
-    {
-      "id": "lims-minneapolis-fileitem-3101-0",
-      "meeting_id": "lims-minneapolis-meeting-enterprise-labor-relations-committee-2026-12-07T13:30:00",
-      "sequence": null,
-      "agendaNumber": "2026A-0925",
-      "title": "Approving a legislative directive related to the City's utilization of Paid Family Medical Leave.",
-      "isConsent": false,
-      "actionName": "Approved",
-      "passedFlagName": "Passed",
-      "matterFile": "2026-01406",
-      "matterId": null,
-      "matterType": "Action",
-      "fileUrl": "https://lims.minneapolismn.gov/File/2026-01406",
-      "votes": []
     },
     {
       "id": "lims-minneapolis-fileitem-3101-1",
@@ -15999,13 +15837,66 @@
       "agendaNumber": "2026R-496",
       "title": "Passage of Resolution urging Mayor Frey to prioritize efficient, effective, and responsible spending of the 2027 Minneapolis Police Department budget to improve public safety outcomes.",
       "isConsent": false,
-      "actionName": "Scheduled",
-      "passedFlagName": "Failed",
+      "actionName": "Veto overridden",
+      "passedFlagName": "Passed",
       "matterFile": "2026-01416",
       "matterId": null,
       "matterType": "Resolution",
       "fileUrl": "https://lims.minneapolismn.gov/File/2026-01416",
-      "votes": []
+      "votes": [
+        {
+          "memberName": "Elliott Payne",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Jamal Osman",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Aisha Chughtai",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Robin Wonsley",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Michael Rainville",
+          "value": "Aye"
+        },
+        {
+          "memberName": "LaTrisha Vetaw",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Pearll Warren",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Elizabeth Shaffer",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Soren Stevenson",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Jason Chavez",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Jamison Whiting",
+          "value": "Nay"
+        },
+        {
+          "memberName": "Aurin Chowdhury",
+          "value": "Aye"
+        },
+        {
+          "memberName": "Linea Palmisano",
+          "value": "Nay"
+        }
+      ]
     },
     {
       "id": "lims-minneapolis-fileitem-3112-0",
@@ -16330,12 +16221,23 @@
   ],
   "diff": {
     "addedIds": [
-      "lims-minneapolis-meeting-charter-commission-government-structure-work-group-2027-01-06T15:00:00"
+      "lims-minneapolis-meeting-budget-committee-2027-03-22T13:30:00",
+      "lims-minneapolis-meeting-planning-commission-2027-03-22T16:30:00"
     ],
-    "removedIds": [],
-    "changed": []
+    "removedIds": [
+      "lims-minneapolis-meeting-enterprise-labor-relations-committee-2026-12-07T13:30:00",
+      "lims-minneapolis-meeting-community-commission-on-police-oversight-2026-12-07T18:00:00"
+    ],
+    "changed": [
+      {
+        "id": "lims-minneapolis-meeting-zoning-board-of-adjustment-2026-12-10T16:30:00",
+        "field": "minutesUrl",
+        "from": "https://lims.minneapolismn.gov/api/v1/downloads/CommitteeReport/5125/ZBOA-Meeting-Minutes-10.22.2026.pdf",
+        "to": "https://lims.minneapolismn.gov/api/v1/downloads/CommitteeReport/5125/Zoning-Board-of-Adjustment-Minutes-12.10.26.pdf"
+      }
+    ]
   },
-  "previousGeneratedAt": "2026-12-20T17:02:18.560Z",
+  "previousGeneratedAt": "2026-12-21T20:56:20.652Z",
   "knownGaps": [
     "Consent-agenda flagging not implemented — LIMS has no field structurally equivalent to Legistar's EventItemConsent; every agenda item ships isConsent: false rather than a guess.",
     "1 same-day, same-body meeting collision(s) in this window — FileItemSearch's LegislativeHistory carries a date but no time, so a second same-day session for the same body can't be disambiguated; the earliest session for each colliding (body, date) pair was used."
