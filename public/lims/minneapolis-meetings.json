@@ -2,22 +2,22 @@
   "schemaVersion": 1,
   "client": "minneapolis",
   "jurisdiction": "Minneapolis City Council",
-  "generatedAt": "2026-12-26T17:31:02.305Z",
+  "generatedAt": "2026-12-27T17:54:35.940Z",
   "status": "ingested",
-  "note": "102 meeting(s) and 153 agenda item(s) ingested for 2026-12-12–2027-03-26.",
+  "note": "102 meeting(s) and 153 agenda item(s) ingested for 2026-12-13–2027-03-27.",
   "provenance": {
     "primarySourceUrl": "https://lims.minneapolismn.gov/",
     "sourceAgency": "City of Minneapolis, Office of the City Clerk",
     "documentType": "LIMS API v1 — meetingCalendar/FileItemSearch",
     "documentId": null,
     "issuedDate": null,
-    "fetchedAt": "2026-12-26T17:31:02.305Z",
+    "fetchedAt": "2026-12-27T17:54:35.940Z",
     "licence": "Public records served via the City of Minneapolis LIMS API; no separate machine-reuse licence published as of this writing.",
     "contentHash": null
   },
   "window": {
-    "startIso": "2026-12-12",
-    "endIso": "2027-03-26"
+    "startIso": "2026-12-13",
+    "endIso": "2027-03-27"
   },
   "meetings": [
     {
@@ -14307,12 +14307,10 @@
   ],
   "diff": {
     "addedIds": [],
-    "removedIds": [
-      "lims-minneapolis-meeting-budget-committee-2026-12-11T10:00:00"
-    ],
+    "removedIds": [],
     "changed": []
   },
-  "previousGeneratedAt": "2026-12-25T18:31:01.988Z",
+  "previousGeneratedAt": "2026-12-26T17:31:02.305Z",
   "knownGaps": [
     "Consent-agenda flagging not implemented — LIMS has no field structurally equivalent to Legistar's EventItemConsent; every agenda item ships isConsent: false rather than a guess.",
     "1 same-day, same-body meeting collision(s) in this window — FileItemSearch's LegislativeHistory carries a date but no time, so a second same-day session for the same body can't be disambiguated; the earliest session for each colliding (body, date) pair was used."
