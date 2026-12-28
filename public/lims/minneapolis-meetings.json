@@ -2,22 +2,22 @@
   "schemaVersion": 1,
   "client": "minneapolis",
   "jurisdiction": "Minneapolis City Council",
-  "generatedAt": "2026-12-27T17:54:35.940Z",
+  "generatedAt": "2026-12-28T22:10:17.167Z",
   "status": "ingested",
-  "note": "102 meeting(s) and 153 agenda item(s) ingested for 2026-12-13–2027-03-27.",
+  "note": "104 meeting(s) and 153 agenda item(s) ingested for 2026-12-14–2027-03-28.",
   "provenance": {
     "primarySourceUrl": "https://lims.minneapolismn.gov/",
     "sourceAgency": "City of Minneapolis, Office of the City Clerk",
     "documentType": "LIMS API v1 — meetingCalendar/FileItemSearch",
     "documentId": null,
     "issuedDate": null,
-    "fetchedAt": "2026-12-27T17:54:35.940Z",
+    "fetchedAt": "2026-12-28T22:10:17.167Z",
     "licence": "Public records served via the City of Minneapolis LIMS API; no separate machine-reuse licence published as of this writing.",
     "contentHash": null
   },
   "window": {
-    "startIso": "2026-12-13",
-    "endIso": "2027-03-27"
+    "startIso": "2026-12-14",
+    "endIso": "2027-03-28"
   },
   "meetings": [
     {
@@ -990,10 +990,10 @@
       "time": "16:30",
       "location": null,
       "agendaStatus": null,
-      "agendaUrl": "https://lims.minneapolismn.gov/Agenda/HPC/",
+      "agendaUrl": "https://lims.minneapolismn.gov/Agenda/HPC/16424",
       "minutesUrl": null,
       "videoStatus": null,
-      "sourceUrl": "https://lims.minneapolismn.gov/Agenda/HPC/",
+      "sourceUrl": "https://lims.minneapolismn.gov/Agenda/HPC/16424",
       "lastModifiedUtc": null,
       "members": [
         {
@@ -1776,6 +1776,67 @@
         {
           "id": 6994,
           "name": "Michael Giovanis",
+          "type": "ABC Member"
+        }
+      ]
+    },
+    {
+      "id": "lims-minneapolis-meeting-minneapolis-workforce-development-board-2027-01-19T08:00:00",
+      "body_id": "lims-minneapolis-body-minneapolis-workforce-development-board",
+      "bodyName": "Minneapolis Workforce Development Board",
+      "date": "2027-01-19",
+      "time": "08:00",
+      "location": null,
+      "agendaStatus": null,
+      "agendaUrl": "https://lims.minneapolismn.gov/Agenda/MWDB/",
+      "minutesUrl": null,
+      "videoStatus": null,
+      "sourceUrl": "https://lims.minneapolismn.gov/Agenda/MWDB/",
+      "lastModifiedUtc": null,
+      "members": [
+        {
+          "id": 6872,
+          "name": "Rosemary Ugboajah",
+          "type": "ABC Member"
+        },
+        {
+          "id": 6873,
+          "name": "Ryan Berreth",
+          "type": "ABC Member"
+        },
+        {
+          "id": 6874,
+          "name": "Rich Melzer",
+          "type": "ABC Member"
+        },
+        {
+          "id": 6875,
+          "name": "Jonathan Jankowski",
+          "type": "ABC Member"
+        },
+        {
+          "id": 6882,
+          "name": "Douglas Flateau",
+          "type": "ABC Member"
+        },
+        {
+          "id": 6883,
+          "name": "Hilary Marden-Resnik",
+          "type": "ABC Member"
+        },
+        {
+          "id": 6884,
+          "name": "Ken McCraley",
+          "type": "ABC Member"
+        },
+        {
+          "id": 6914,
+          "name": "Clarence Hightower",
+          "type": "ABC Member"
+        },
+        {
+          "id": 6915,
+          "name": "Leona Martin",
           "type": "ABC Member"
         }
       ]
@@ -4784,6 +4845,67 @@
         {
           "id": 7015,
           "name": "Rebecca Waggoner",
+          "type": "ABC Member"
+        }
+      ]
+    },
+    {
+      "id": "lims-minneapolis-meeting-minneapolis-workforce-development-board-2027-03-16T08:00:00",
+      "body_id": "lims-minneapolis-body-minneapolis-workforce-development-board",
+      "bodyName": "Minneapolis Workforce Development Board",
+      "date": "2027-03-16",
+      "time": "08:00",
+      "location": null,
+      "agendaStatus": null,
+      "agendaUrl": "https://lims.minneapolismn.gov/Agenda/MWDB/",
+      "minutesUrl": null,
+      "videoStatus": null,
+      "sourceUrl": "https://lims.minneapolismn.gov/Agenda/MWDB/",
+      "lastModifiedUtc": null,
+      "members": [
+        {
+          "id": 6872,
+          "name": "Rosemary Ugboajah",
+          "type": "ABC Member"
+        },
+        {
+          "id": 6873,
+          "name": "Ryan Berreth",
+          "type": "ABC Member"
+        },
+        {
+          "id": 6874,
+          "name": "Rich Melzer",
+          "type": "ABC Member"
+        },
+        {
+          "id": 6875,
+          "name": "Jonathan Jankowski",
+          "type": "ABC Member"
+        },
+        {
+          "id": 6882,
+          "name": "Douglas Flateau",
+          "type": "ABC Member"
+        },
+        {
+          "id": 6883,
+          "name": "Hilary Marden-Resnik",
+          "type": "ABC Member"
+        },
+        {
+          "id": 6884,
+          "name": "Ken McCraley",
+          "type": "ABC Member"
+        },
+        {
+          "id": 6914,
+          "name": "Clarence Hightower",
+          "type": "ABC Member"
+        },
+        {
+          "id": 6915,
+          "name": "Leona Martin",
           "type": "ABC Member"
         }
       ]
@@ -14306,11 +14428,21 @@
     }
   ],
   "diff": {
-    "addedIds": [],
+    "addedIds": [
+      "lims-minneapolis-meeting-minneapolis-workforce-development-board-2027-01-19T08:00:00",
+      "lims-minneapolis-meeting-minneapolis-workforce-development-board-2027-03-16T08:00:00"
+    ],
     "removedIds": [],
-    "changed": []
+    "changed": [
+      {
+        "id": "lims-minneapolis-meeting-heritage-preservation-commission-2027-01-05T16:30:00",
+        "field": "agendaUrl",
+        "from": "https://lims.minneapolismn.gov/Agenda/HPC/",
+        "to": "https://lims.minneapolismn.gov/Agenda/HPC/16424"
+      }
+    ]
   },
-  "previousGeneratedAt": "2026-12-26T17:31:02.305Z",
+  "previousGeneratedAt": "2026-12-27T17:54:35.940Z",
   "knownGaps": [
     "Consent-agenda flagging not implemented — LIMS has no field structurally equivalent to Legistar's EventItemConsent; every agenda item ships isConsent: false rather than a guess.",
     "1 same-day, same-body meeting collision(s) in this window — FileItemSearch's LegislativeHistory carries a date but no time, so a second same-day session for the same body can't be disambiguated; the earliest session for each colliding (body, date) pair was used."

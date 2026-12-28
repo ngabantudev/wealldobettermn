@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T17:54:35.943Z",
+  "generatedAt": "2026-12-28T22:10:17.170Z",
   "meetingsThisWeek": [
     {
       "client": "minneapolis",
@@ -137,8 +137,8 @@
       "date": "2027-01-05",
       "time": "16:30",
       "location": null,
-      "sourceUrl": "https://lims.minneapolismn.gov/Agenda/HPC/",
-      "agendaUrl": "https://lims.minneapolismn.gov/Agenda/HPC/",
+      "sourceUrl": "https://lims.minneapolismn.gov/Agenda/HPC/16424",
+      "agendaUrl": "https://lims.minneapolismn.gov/Agenda/HPC/16424",
       "isCancelled": false,
       "members": [
         {
@@ -892,6 +892,64 @@
     {
       "client": "minneapolis",
       "jurisdiction": "Minneapolis City Council",
+      "bodyName": "Minneapolis Workforce Development Board",
+      "date": "2027-01-19",
+      "time": "08:00",
+      "location": null,
+      "sourceUrl": "https://lims.minneapolismn.gov/Agenda/MWDB/",
+      "agendaUrl": "https://lims.minneapolismn.gov/Agenda/MWDB/",
+      "isCancelled": false,
+      "members": [
+        {
+          "id": 6872,
+          "name": "Rosemary Ugboajah",
+          "type": "ABC Member"
+        },
+        {
+          "id": 6873,
+          "name": "Ryan Berreth",
+          "type": "ABC Member"
+        },
+        {
+          "id": 6874,
+          "name": "Rich Melzer",
+          "type": "ABC Member"
+        },
+        {
+          "id": 6875,
+          "name": "Jonathan Jankowski",
+          "type": "ABC Member"
+        },
+        {
+          "id": 6882,
+          "name": "Douglas Flateau",
+          "type": "ABC Member"
+        },
+        {
+          "id": 6883,
+          "name": "Hilary Marden-Resnik",
+          "type": "ABC Member"
+        },
+        {
+          "id": 6884,
+          "name": "Ken McCraley",
+          "type": "ABC Member"
+        },
+        {
+          "id": 6914,
+          "name": "Clarence Hightower",
+          "type": "ABC Member"
+        },
+        {
+          "id": 6915,
+          "name": "Leona Martin",
+          "type": "ABC Member"
+        }
+      ]
+    },
+    {
+      "client": "minneapolis",
+      "jurisdiction": "Minneapolis City Council",
       "bodyName": "Enterprise & Labor Relations Committee",
       "date": "2027-01-19",
       "time": "10:00",
@@ -1315,6 +1373,150 @@
         {
           "id": 7015,
           "name": "Rebecca Waggoner",
+          "type": "ABC Member"
+        }
+      ]
+    },
+    {
+      "client": "minneapolis",
+      "jurisdiction": "Minneapolis City Council",
+      "bodyName": "Committee of the Whole",
+      "date": "2027-01-26",
+      "time": "13:30",
+      "location": null,
+      "sourceUrl": "https://lims.minneapolismn.gov/Agenda/COW/",
+      "agendaUrl": "https://lims.minneapolismn.gov/Agenda/COW/",
+      "isCancelled": false,
+      "members": [
+        {
+          "id": 375,
+          "name": "Linea Palmisano",
+          "type": "Council Member"
+        },
+        {
+          "id": 5269,
+          "name": "Jamal Osman",
+          "type": "Council Member"
+        },
+        {
+          "id": 5692,
+          "name": "Robin Wonsley",
+          "type": "Council Member"
+        },
+        {
+          "id": 5696,
+          "name": "LaTrisha Vetaw",
+          "type": "Council Member"
+        },
+        {
+          "id": 5697,
+          "name": "Aisha Chughtai",
+          "type": "Vice-Chair"
+        },
+        {
+          "id": 5698,
+          "name": "Jason Chavez",
+          "type": "Council Member"
+        },
+        {
+          "id": 5700,
+          "name": "Michael Rainville",
+          "type": "Council Member"
+        },
+        {
+          "id": 5701,
+          "name": "Elliott Payne",
+          "type": "Council Member"
+        },
+        {
+          "id": 5776,
+          "name": "Aurin Chowdhury",
+          "type": "Chair"
+        },
+        {
+          "id": 7961,
+          "name": "Pearll Warren",
+          "type": "Council Member"
+        },
+        {
+          "id": 7962,
+          "name": "Soren Stevenson",
+          "type": "Council Member"
+        },
+        {
+          "id": 7963,
+          "name": "Elizabeth Shaffer",
+          "type": "Council Member"
+        },
+        {
+          "id": 7964,
+          "name": "Jamison Whiting",
+          "type": "Council Member"
+        }
+      ]
+    },
+    {
+      "client": "minneapolis",
+      "jurisdiction": "Minneapolis City Council",
+      "bodyName": "Public Health Advisory Committee",
+      "date": "2027-01-26",
+      "time": "17:00",
+      "location": null,
+      "sourceUrl": "https://lims.minneapolismn.gov/Agenda/PHAC/",
+      "agendaUrl": "https://lims.minneapolismn.gov/Agenda/PHAC/",
+      "isCancelled": true,
+      "members": [
+        {
+          "id": 7007,
+          "name": "Hannaan Shire",
+          "type": "ABC Member"
+        },
+        {
+          "id": 7008,
+          "name": "Mariam Warsame",
+          "type": "ABC Member"
+        },
+        {
+          "id": 7009,
+          "name": "Christy Yoon",
+          "type": "ABC Member"
+        },
+        {
+          "id": 7010,
+          "name": "Jasmine Bloomdahl",
+          "type": "ABC Member"
+        }
+      ]
+    },
+    {
+      "client": "minneapolis",
+      "jurisdiction": "Minneapolis City Council",
+      "bodyName": "Public Health Advisory Committee",
+      "date": "2027-01-26",
+      "time": "17:30",
+      "location": null,
+      "sourceUrl": "https://lims.minneapolismn.gov/Agenda/PHAC/",
+      "agendaUrl": "https://lims.minneapolismn.gov/Agenda/PHAC/",
+      "isCancelled": false,
+      "members": [
+        {
+          "id": 7007,
+          "name": "Hannaan Shire",
+          "type": "ABC Member"
+        },
+        {
+          "id": 7008,
+          "name": "Mariam Warsame",
+          "type": "ABC Member"
+        },
+        {
+          "id": 7009,
+          "name": "Christy Yoon",
+          "type": "ABC Member"
+        },
+        {
+          "id": 7010,
+          "name": "Jasmine Bloomdahl",
           "type": "ABC Member"
         }
       ]
