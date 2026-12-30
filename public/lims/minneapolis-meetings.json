@@ -2,339 +2,24 @@
   "schemaVersion": 1,
   "client": "minneapolis",
   "jurisdiction": "Minneapolis City Council",
-  "generatedAt": "2026-12-29T19:46:13.434Z",
+  "generatedAt": "2026-12-30T19:14:14.182Z",
   "status": "ingested",
-  "note": "100 meeting(s) and 134 agenda item(s) ingested for 2026-12-15–2027-03-29.",
+  "note": "97 meeting(s) and 114 agenda item(s) ingested for 2026-12-16–2027-03-30.",
   "provenance": {
     "primarySourceUrl": "https://lims.minneapolismn.gov/",
     "sourceAgency": "City of Minneapolis, Office of the City Clerk",
     "documentType": "LIMS API v1 — meetingCalendar/FileItemSearch",
     "documentId": null,
     "issuedDate": null,
-    "fetchedAt": "2026-12-29T19:46:13.434Z",
+    "fetchedAt": "2026-12-30T19:14:14.182Z",
     "licence": "Public records served via the City of Minneapolis LIMS API; no separate machine-reuse licence published as of this writing.",
     "contentHash": null
   },
   "window": {
-    "startIso": "2026-12-15",
-    "endIso": "2027-03-29"
+    "startIso": "2026-12-16",
+    "endIso": "2027-03-30"
   },
   "meetings": [
-    {
-      "id": "lims-minneapolis-meeting-committee-of-the-whole-2026-12-15T13:30:00",
-      "body_id": "lims-minneapolis-body-committee-of-the-whole",
-      "bodyName": "Committee of the Whole",
-      "date": "2026-12-15",
-      "time": "13:30",
-      "location": null,
-      "agendaStatus": null,
-      "agendaUrl": "https://lims.minneapolismn.gov/Agenda/COW/16397",
-      "minutesUrl": "https://lims.minneapolismn.gov/api/v1/downloads/CommitteeReport/5129/COW_12152026_Committee_Report.pdf",
-      "videoStatus": null,
-      "sourceUrl": "https://lims.minneapolismn.gov/Agenda/COW/16397",
-      "lastModifiedUtc": null,
-      "members": [
-        {
-          "id": 375,
-          "name": "Linea Palmisano",
-          "type": "Council Member"
-        },
-        {
-          "id": 5269,
-          "name": "Jamal Osman",
-          "type": "Council Member"
-        },
-        {
-          "id": 5692,
-          "name": "Robin Wonsley",
-          "type": "Council Member"
-        },
-        {
-          "id": 5696,
-          "name": "LaTrisha Vetaw",
-          "type": "Council Member"
-        },
-        {
-          "id": 5697,
-          "name": "Aisha Chughtai",
-          "type": "Vice-Chair"
-        },
-        {
-          "id": 5698,
-          "name": "Jason Chavez",
-          "type": "Council Member"
-        },
-        {
-          "id": 5700,
-          "name": "Michael Rainville",
-          "type": "Council Member"
-        },
-        {
-          "id": 5701,
-          "name": "Elliott Payne",
-          "type": "Council Member"
-        },
-        {
-          "id": 5776,
-          "name": "Aurin Chowdhury",
-          "type": "Chair"
-        },
-        {
-          "id": 7961,
-          "name": "Pearll Warren",
-          "type": "Council Member"
-        },
-        {
-          "id": 7962,
-          "name": "Soren Stevenson",
-          "type": "Council Member"
-        },
-        {
-          "id": 7963,
-          "name": "Elizabeth Shaffer",
-          "type": "Council Member"
-        },
-        {
-          "id": 7964,
-          "name": "Jamison Whiting",
-          "type": "Council Member"
-        }
-      ]
-    },
-    {
-      "id": "lims-minneapolis-meeting-budget-committee-2026-12-15T13:30:00",
-      "body_id": "lims-minneapolis-body-budget-committee",
-      "bodyName": "Budget Committee",
-      "date": "2026-12-15",
-      "time": "13:30",
-      "location": null,
-      "agendaStatus": null,
-      "agendaUrl": "https://lims.minneapolismn.gov/Agenda/Budget/16417",
-      "minutesUrl": "https://lims.minneapolismn.gov/api/v1/downloads/CommitteeReport/5134/2027-Budget-Markup-Summary_Dec-15-2026.pdf",
-      "videoStatus": null,
-      "sourceUrl": "https://lims.minneapolismn.gov/Agenda/Budget/16417",
-      "lastModifiedUtc": null,
-      "members": [
-        {
-          "id": 375,
-          "name": "Linea Palmisano",
-          "type": "Council Member"
-        },
-        {
-          "id": 5269,
-          "name": "Jamal Osman",
-          "type": "Council Member"
-        },
-        {
-          "id": 5692,
-          "name": "Robin Wonsley",
-          "type": "Council Member"
-        },
-        {
-          "id": 5696,
-          "name": "LaTrisha Vetaw",
-          "type": "Council Member"
-        },
-        {
-          "id": 5697,
-          "name": "Aisha Chughtai",
-          "type": "Chair"
-        },
-        {
-          "id": 5698,
-          "name": "Jason Chavez",
-          "type": "Council Member"
-        },
-        {
-          "id": 5700,
-          "name": "Michael Rainville",
-          "type": "Council Member"
-        },
-        {
-          "id": 5701,
-          "name": "Elliott Payne",
-          "type": "Council Member"
-        },
-        {
-          "id": 5776,
-          "name": "Aurin Chowdhury",
-          "type": "Council Member"
-        },
-        {
-          "id": 7961,
-          "name": "Pearll Warren",
-          "type": "Council Member"
-        },
-        {
-          "id": 7962,
-          "name": "Soren Stevenson",
-          "type": "Council Member"
-        },
-        {
-          "id": 7963,
-          "name": "Elizabeth Shaffer",
-          "type": "Vice-Chair"
-        },
-        {
-          "id": 7964,
-          "name": "Jamison Whiting",
-          "type": "Council Member"
-        }
-      ]
-    },
-    {
-      "id": "lims-minneapolis-meeting-bicycle-advisory-committee-2026-12-15T16:00:00",
-      "body_id": "lims-minneapolis-body-bicycle-advisory-committee",
-      "bodyName": "Bicycle Advisory Committee",
-      "date": "2026-12-15",
-      "time": "16:00",
-      "location": null,
-      "agendaStatus": "Cancelled",
-      "agendaUrl": "https://lims.minneapolismn.gov/Agenda/BAC/",
-      "minutesUrl": null,
-      "videoStatus": null,
-      "sourceUrl": "https://lims.minneapolismn.gov/Agenda/BAC/",
-      "lastModifiedUtc": null,
-      "members": [
-        {
-          "id": 6824,
-          "name": "Tyler Pederson",
-          "type": "ABC Member"
-        },
-        {
-          "id": 6830,
-          "name": "Tony Hunt",
-          "type": "ABC Member"
-        },
-        {
-          "id": 6843,
-          "name": "Jed Hanson",
-          "type": "ABC Member"
-        },
-        {
-          "id": 6935,
-          "name": "Catherine Windyk",
-          "type": "ABC Member"
-        }
-      ]
-    },
-    {
-      "id": "lims-minneapolis-meeting-public-health-advisory-committee-2026-12-15T17:00:00",
-      "body_id": "lims-minneapolis-body-public-health-advisory-committee",
-      "bodyName": "Public Health Advisory Committee",
-      "date": "2026-12-15",
-      "time": "17:00",
-      "location": null,
-      "agendaStatus": null,
-      "agendaUrl": "https://lims.minneapolismn.gov/Board/MarkedAgenda/PHAC/16404",
-      "minutesUrl": "https://lims.minneapolismn.gov/api/v1/downloads/CommitteeReport/5130/PHAC_20261215_minutes.pdf",
-      "videoStatus": null,
-      "sourceUrl": "https://lims.minneapolismn.gov/Board/MarkedAgenda/PHAC/16404",
-      "lastModifiedUtc": null,
-      "members": [
-        {
-          "id": 7007,
-          "name": "Hannaan Shire",
-          "type": "ABC Member"
-        },
-        {
-          "id": 7008,
-          "name": "Mariam Warsame",
-          "type": "ABC Member"
-        },
-        {
-          "id": 7009,
-          "name": "Christy Yoon",
-          "type": "ABC Member"
-        },
-        {
-          "id": 7010,
-          "name": "Jasmine Bloomdahl",
-          "type": "ABC Member"
-        }
-      ]
-    },
-    {
-      "id": "lims-minneapolis-meeting-city-council-2026-12-15T18:05:00",
-      "body_id": "lims-minneapolis-body-city-council",
-      "bodyName": "City Council",
-      "date": "2026-12-15",
-      "time": "18:05",
-      "location": null,
-      "agendaStatus": null,
-      "agendaUrl": "https://lims.minneapolismn.gov/Agenda/Council/16411",
-      "minutesUrl": "https://lims.minneapolismn.gov/api/v1/downloads/CommitteeReport/5137/Council-Proceedings-Adjourned-1215.pdf",
-      "videoStatus": null,
-      "sourceUrl": "https://lims.minneapolismn.gov/Agenda/Council/16411",
-      "lastModifiedUtc": null,
-      "members": [
-        {
-          "id": 375,
-          "name": "Linea Palmisano",
-          "type": "Council Member"
-        },
-        {
-          "id": 5269,
-          "name": "Jamal Osman",
-          "type": "Vice-President"
-        },
-        {
-          "id": 5692,
-          "name": "Robin Wonsley",
-          "type": "Minority Leader"
-        },
-        {
-          "id": 5696,
-          "name": "LaTrisha Vetaw",
-          "type": "Council Member"
-        },
-        {
-          "id": 5697,
-          "name": "Aisha Chughtai",
-          "type": "Majority Leader"
-        },
-        {
-          "id": 5698,
-          "name": "Jason Chavez",
-          "type": "Council Member"
-        },
-        {
-          "id": 5700,
-          "name": "Michael Rainville",
-          "type": "Council Member"
-        },
-        {
-          "id": 5701,
-          "name": "Elliott Payne",
-          "type": "President"
-        },
-        {
-          "id": 5776,
-          "name": "Aurin Chowdhury",
-          "type": "Council Member"
-        },
-        {
-          "id": 7961,
-          "name": "Pearll Warren",
-          "type": "Council Member"
-        },
-        {
-          "id": 7962,
-          "name": "Soren Stevenson",
-          "type": "Council Member"
-        },
-        {
-          "id": 7963,
-          "name": "Elizabeth Shaffer",
-          "type": "Council Member"
-        },
-        {
-          "id": 7964,
-          "name": "Jamison Whiting",
-          "type": "Council Member"
-        }
-      ]
-    },
     {
       "id": "lims-minneapolis-meeting-minneapolis-arts-commission-2026-12-16T17:30:00",
       "body_id": "lims-minneapolis-body-minneapolis-arts-commission",
@@ -5319,6 +5004,98 @@
           "type": "Vice-Chair"
         }
       ]
+    },
+    {
+      "id": "lims-minneapolis-meeting-business-housing-zoning-committee-2027-03-30T13:30:00",
+      "body_id": "lims-minneapolis-body-business-housing-zoning-committee",
+      "bodyName": "Business, Housing & Zoning Committee",
+      "date": "2027-03-30",
+      "time": "13:30",
+      "location": null,
+      "agendaStatus": null,
+      "agendaUrl": "https://lims.minneapolismn.gov/Agenda/BHZ/",
+      "minutesUrl": null,
+      "videoStatus": null,
+      "sourceUrl": "https://lims.minneapolismn.gov/Agenda/BHZ/",
+      "lastModifiedUtc": null,
+      "members": [
+        {
+          "id": 5269,
+          "name": "Jamal Osman",
+          "type": "Chair"
+        },
+        {
+          "id": 5697,
+          "name": "Aisha Chughtai",
+          "type": "Council Member"
+        },
+        {
+          "id": 5698,
+          "name": "Jason Chavez",
+          "type": "Council Member"
+        },
+        {
+          "id": 5700,
+          "name": "Michael Rainville",
+          "type": "Council Member"
+        },
+        {
+          "id": 5776,
+          "name": "Aurin Chowdhury",
+          "type": "Vice-Chair"
+        },
+        {
+          "id": 7961,
+          "name": "Pearll Warren",
+          "type": "Council Member"
+        },
+        {
+          "id": 7963,
+          "name": "Elizabeth Shaffer",
+          "type": "Council Member"
+        }
+      ]
+    },
+    {
+      "id": "lims-minneapolis-meeting-heritage-preservation-commission-2027-03-30T16:30:00",
+      "body_id": "lims-minneapolis-body-heritage-preservation-commission",
+      "bodyName": "Heritage Preservation Commission",
+      "date": "2027-03-30",
+      "time": "16:30",
+      "location": null,
+      "agendaStatus": null,
+      "agendaUrl": "https://lims.minneapolismn.gov/Agenda/HPC/",
+      "minutesUrl": null,
+      "videoStatus": null,
+      "sourceUrl": "https://lims.minneapolismn.gov/Agenda/HPC/",
+      "lastModifiedUtc": null,
+      "members": [
+        {
+          "id": 6972,
+          "name": "Lindsey Wallace",
+          "type": "ABC Member"
+        },
+        {
+          "id": 6976,
+          "name": "Amy Thomas",
+          "type": "ABC Member"
+        },
+        {
+          "id": 6983,
+          "name": "Namdi Alexander",
+          "type": "ABC Member"
+        },
+        {
+          "id": 7017,
+          "name": "Mariel Rodriguez",
+          "type": "ABC Member"
+        },
+        {
+          "id": 7018,
+          "name": "Paul Mellblom",
+          "type": "ABC Member"
+        }
+      ]
     }
   ],
   "agendaItems": [
@@ -5391,11 +5168,11 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-1160-1",
+      "id": "lims-minneapolis-fileitem-1161-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0897",
-      "title": "Authorizing an amendment to a short-term lease with Port of Minneapolis, LLC, for construction staging on 3451 West River Rd N.",
+      "title": "Authorizing anagreement grantingautility easement to Comcast Cable Communications Management, LLCfor portions ofCity-ownedproperty at3351 West River Rd N, and3451 West River Rd N.",
       "isConsent": false,
       "actionName": "Adopted",
       "passedFlagName": "Passed",
@@ -5463,7 +5240,7 @@
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0897",
-      "title": "Authorizing anagreement grantingautility easement to Comcast Cable Communications Management, LLCfor portions ofCity-ownedproperty at3351 West River Rd N, and3451 West River Rd N.",
+      "title": "Authorizing an amendment to a short-term lease with Port of Minneapolis, LLC, for construction staging on 3451 West River Rd N.",
       "isConsent": false,
       "actionName": "Adopted",
       "passedFlagName": "Passed",
@@ -5663,172 +5440,6 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-2206-3",
-      "meeting_id": "lims-minneapolis-meeting-budget-committee-2026-12-15T13:30:00",
-      "sequence": null,
-      "agendaNumber": "2026R-489",
-      "title": "Passage of Resolution approving the 2026 property tax levies, payable in 2027, for the various funds of the City of Minneapolis for which the City Council levies taxes.",
-      "isConsent": false,
-      "actionName": "Approved as amended",
-      "passedFlagName": "Passed",
-      "matterFile": "2026-00942",
-      "matterId": null,
-      "matterType": "Resolution",
-      "fileUrl": "https://lims.minneapolismn.gov/File/2026-00942",
-      "votes": []
-    },
-    {
-      "id": "lims-minneapolis-fileitem-2206-4",
-      "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-15T18:05:00",
-      "sequence": null,
-      "agendaNumber": "2026R-489",
-      "title": "Passage of Resolution approving the 2026 property tax levies, payable in 2027, for the various funds of the City of Minneapolis for which the City Council levies taxes.",
-      "isConsent": false,
-      "actionName": "Adopted",
-      "passedFlagName": "Passed",
-      "matterFile": "2026-00942",
-      "matterId": null,
-      "matterType": "Resolution",
-      "fileUrl": "https://lims.minneapolismn.gov/File/2026-00942",
-      "votes": [
-        {
-          "memberName": "Elliott Payne",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Jamal Osman",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Aisha Chughtai",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Robin Wonsley",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Michael Rainville",
-          "value": "Aye"
-        },
-        {
-          "memberName": "LaTrisha Vetaw",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Pearll Warren",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Elizabeth Shaffer",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Soren Stevenson",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Jason Chavez",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Jamison Whiting",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Aurin Chowdhury",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Linea Palmisano",
-          "value": "Aye"
-        }
-      ]
-    },
-    {
-      "id": "lims-minneapolis-fileitem-2207-3",
-      "meeting_id": "lims-minneapolis-meeting-budget-committee-2026-12-15T13:30:00",
-      "sequence": null,
-      "agendaNumber": "2026R-490",
-      "title": "Passage of Resolution fixing the maximum amounts to be expended by the various departments for 2027 from the various funds under the jurisdiction of the City Council for which the City Council levies taxes and fees.",
-      "isConsent": false,
-      "actionName": "Approved as amended",
-      "passedFlagName": "Passed",
-      "matterFile": "2026-00942",
-      "matterId": null,
-      "matterType": "Resolution",
-      "fileUrl": "https://lims.minneapolismn.gov/File/2026-00942",
-      "votes": []
-    },
-    {
-      "id": "lims-minneapolis-fileitem-2207-4",
-      "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-15T18:05:00",
-      "sequence": null,
-      "agendaNumber": "2026R-490",
-      "title": "Passage of Resolution fixing the maximum amounts to be expended by the various departments for 2027 from the various funds under the jurisdiction of the City Council for which the City Council levies taxes and fees.",
-      "isConsent": false,
-      "actionName": "Adopted as amended",
-      "passedFlagName": "Passed",
-      "matterFile": "2026-00942",
-      "matterId": null,
-      "matterType": "Resolution",
-      "fileUrl": "https://lims.minneapolismn.gov/File/2026-00942",
-      "votes": [
-        {
-          "memberName": "Elliott Payne",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Jamal Osman",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Aisha Chughtai",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Robin Wonsley",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Michael Rainville",
-          "value": "Aye"
-        },
-        {
-          "memberName": "LaTrisha Vetaw",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Pearll Warren",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Elizabeth Shaffer",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Soren Stevenson",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Jason Chavez",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Jamison Whiting",
-          "value": "Nay"
-        },
-        {
-          "memberName": "Aurin Chowdhury",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Linea Palmisano",
-          "value": "Nay"
-        }
-      ]
-    },
-    {
       "id": "lims-minneapolis-fileitem-2207-6",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-22T09:30:00",
       "sequence": null,
@@ -5895,436 +5506,6 @@
           "value": "Nay"
         }
       ]
-    },
-    {
-      "id": "lims-minneapolis-fileitem-2208-3",
-      "meeting_id": "lims-minneapolis-meeting-budget-committee-2026-12-15T13:30:00",
-      "sequence": null,
-      "agendaNumber": "2026R-491",
-      "title": "Passage of Resolution adopting the 2027-2032 Six-Year Capital Program and fixing the maximum amounts for 2027 to be expended by the various funds under the jurisdiction of the City Council.",
-      "isConsent": false,
-      "actionName": "Approved",
-      "passedFlagName": "Passed",
-      "matterFile": "2026-00942",
-      "matterId": null,
-      "matterType": "Resolution",
-      "fileUrl": "https://lims.minneapolismn.gov/File/2026-00942",
-      "votes": []
-    },
-    {
-      "id": "lims-minneapolis-fileitem-2208-4",
-      "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-15T18:05:00",
-      "sequence": null,
-      "agendaNumber": "2026R-491",
-      "title": "Passage of Resolution adopting the 2027-2032 Six-Year Capital Program and fixing the maximum amounts for 2027 to be expended by the various funds under the jurisdiction of the City Council.",
-      "isConsent": false,
-      "actionName": "Adopted as amended",
-      "passedFlagName": "Passed",
-      "matterFile": "2026-00942",
-      "matterId": null,
-      "matterType": "Resolution",
-      "fileUrl": "https://lims.minneapolismn.gov/File/2026-00942",
-      "votes": [
-        {
-          "memberName": "Elliott Payne",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Jamal Osman",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Aisha Chughtai",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Robin Wonsley",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Michael Rainville",
-          "value": "Aye"
-        },
-        {
-          "memberName": "LaTrisha Vetaw",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Pearll Warren",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Elizabeth Shaffer",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Soren Stevenson",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Jason Chavez",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Jamison Whiting",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Aurin Chowdhury",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Linea Palmisano",
-          "value": "Aye"
-        }
-      ]
-    },
-    {
-      "id": "lims-minneapolis-fileitem-2209-3",
-      "meeting_id": "lims-minneapolis-meeting-budget-committee-2026-12-15T13:30:00",
-      "sequence": null,
-      "agendaNumber": "2026R-492",
-      "title": "Passage of Resolution requesting that the Board of Estimate and Taxation authorize the City to incur indebtedness and issue and sell City of Minneapolis assessments funded bonds in the amount of $15,145,000 for certain purposes other than the purchase of public utilities.",
-      "isConsent": false,
-      "actionName": "Approved",
-      "passedFlagName": "Passed",
-      "matterFile": "2026-00942",
-      "matterId": null,
-      "matterType": "Resolution",
-      "fileUrl": "https://lims.minneapolismn.gov/File/2026-00942",
-      "votes": []
-    },
-    {
-      "id": "lims-minneapolis-fileitem-2209-4",
-      "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-15T18:05:00",
-      "sequence": null,
-      "agendaNumber": "2026R-492",
-      "title": "Passage of Resolution requesting that the Board of Estimate and Taxation authorize the City to incur indebtedness and issue and sell City of Minneapolis assessments funded bonds in the amount of $15,145,000 for certain purposes other than the purchase of public utilities.",
-      "isConsent": false,
-      "actionName": "Adopted",
-      "passedFlagName": "Passed",
-      "matterFile": "2026-00942",
-      "matterId": null,
-      "matterType": "Resolution",
-      "fileUrl": "https://lims.minneapolismn.gov/File/2026-00942",
-      "votes": [
-        {
-          "memberName": "Elliott Payne",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Jamal Osman",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Aisha Chughtai",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Robin Wonsley",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Michael Rainville",
-          "value": "Aye"
-        },
-        {
-          "memberName": "LaTrisha Vetaw",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Pearll Warren",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Elizabeth Shaffer",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Soren Stevenson",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Jason Chavez",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Jamison Whiting",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Aurin Chowdhury",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Linea Palmisano",
-          "value": "Aye"
-        }
-      ]
-    },
-    {
-      "id": "lims-minneapolis-fileitem-2210-3",
-      "meeting_id": "lims-minneapolis-meeting-budget-committee-2026-12-15T13:30:00",
-      "sequence": null,
-      "agendaNumber": "2026R-493",
-      "title": "Passage of Resolution requesting that the Board of Estimate and Taxation authorize the City to incur indebtedness and issue and sell City of Minneapolis levy funded bonds in the amount of $114,972,000 for certain purposes other than the purchase of public utilities.",
-      "isConsent": false,
-      "actionName": "Approved",
-      "passedFlagName": "Passed",
-      "matterFile": "2026-00942",
-      "matterId": null,
-      "matterType": "Resolution",
-      "fileUrl": "https://lims.minneapolismn.gov/File/2026-00942",
-      "votes": []
-    },
-    {
-      "id": "lims-minneapolis-fileitem-2210-4",
-      "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-15T18:05:00",
-      "sequence": null,
-      "agendaNumber": "2026R-493",
-      "title": "Passage of Resolution requesting that the Board of Estimate and Taxation authorize the City to incur indebtedness and issue and sell City of Minneapolis levy funded bonds in the amount of $114,972,000 for certain purposes other than the purchase of public utilities.",
-      "isConsent": false,
-      "actionName": "Adopted",
-      "passedFlagName": "Passed",
-      "matterFile": "2026-00942",
-      "matterId": null,
-      "matterType": "Resolution",
-      "fileUrl": "https://lims.minneapolismn.gov/File/2026-00942",
-      "votes": [
-        {
-          "memberName": "Elliott Payne",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Jamal Osman",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Aisha Chughtai",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Robin Wonsley",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Michael Rainville",
-          "value": "Aye"
-        },
-        {
-          "memberName": "LaTrisha Vetaw",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Pearll Warren",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Elizabeth Shaffer",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Soren Stevenson",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Jason Chavez",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Jamison Whiting",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Aurin Chowdhury",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Linea Palmisano",
-          "value": "Aye"
-        }
-      ]
-    },
-    {
-      "id": "lims-minneapolis-fileitem-2211-3",
-      "meeting_id": "lims-minneapolis-meeting-budget-committee-2026-12-15T13:30:00",
-      "sequence": null,
-      "agendaNumber": "2026R-494",
-      "title": "Passage of Resolution requesting that the Board of Estimate and Taxation authorize the City to incur indebtedness and issue and sell City of Minneapolis enterprise funded bonds in the amount of $111,250,000 for certain purposes other than the purchase of public utilities.",
-      "isConsent": false,
-      "actionName": "Approved",
-      "passedFlagName": "Passed",
-      "matterFile": "2026-00942",
-      "matterId": null,
-      "matterType": "Resolution",
-      "fileUrl": "https://lims.minneapolismn.gov/File/2026-00942",
-      "votes": []
-    },
-    {
-      "id": "lims-minneapolis-fileitem-2211-4",
-      "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-15T18:05:00",
-      "sequence": null,
-      "agendaNumber": "2026R-494",
-      "title": "Passage of Resolution requesting that the Board of Estimate and Taxation authorize the City to incur indebtedness and issue and sell City of Minneapolis enterprise funded bonds in the amount of $111,250,000 for certain purposes other than the purchase of public utilities.",
-      "isConsent": false,
-      "actionName": "Adopted",
-      "passedFlagName": "Passed",
-      "matterFile": "2026-00942",
-      "matterId": null,
-      "matterType": "Resolution",
-      "fileUrl": "https://lims.minneapolismn.gov/File/2026-00942",
-      "votes": [
-        {
-          "memberName": "Elliott Payne",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Jamal Osman",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Aisha Chughtai",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Robin Wonsley",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Michael Rainville",
-          "value": "Aye"
-        },
-        {
-          "memberName": "LaTrisha Vetaw",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Pearll Warren",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Elizabeth Shaffer",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Soren Stevenson",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Jason Chavez",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Jamison Whiting",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Aurin Chowdhury",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Linea Palmisano",
-          "value": "Aye"
-        }
-      ]
-    },
-    {
-      "id": "lims-minneapolis-fileitem-2212-3",
-      "meeting_id": "lims-minneapolis-meeting-budget-committee-2026-12-15T13:30:00",
-      "sequence": null,
-      "agendaNumber": "2026R-495",
-      "title": "Passage of Resolution designating the utility rates for water, sewer, stormwater, and solid waste services effective with water meters read on and after January 1, 2027.",
-      "isConsent": false,
-      "actionName": "Approved",
-      "passedFlagName": "Passed",
-      "matterFile": "2026-00942",
-      "matterId": null,
-      "matterType": "Resolution",
-      "fileUrl": "https://lims.minneapolismn.gov/File/2026-00942",
-      "votes": []
-    },
-    {
-      "id": "lims-minneapolis-fileitem-2212-4",
-      "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-15T18:05:00",
-      "sequence": null,
-      "agendaNumber": "2026R-495",
-      "title": "Passage of Resolution designating the utility rates for water, sewer, stormwater, and solid waste services effective with water meters read on and after January 1, 2027.",
-      "isConsent": false,
-      "actionName": "Adopted",
-      "passedFlagName": "Passed",
-      "matterFile": "2026-00942",
-      "matterId": null,
-      "matterType": "Resolution",
-      "fileUrl": "https://lims.minneapolismn.gov/File/2026-00942",
-      "votes": [
-        {
-          "memberName": "Elliott Payne",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Jamal Osman",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Aisha Chughtai",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Robin Wonsley",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Michael Rainville",
-          "value": "Aye"
-        },
-        {
-          "memberName": "LaTrisha Vetaw",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Pearll Warren",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Elizabeth Shaffer",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Soren Stevenson",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Jason Chavez",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Jamison Whiting",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Aurin Chowdhury",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Linea Palmisano",
-          "value": "Aye"
-        }
-      ]
-    },
-    {
-      "id": "lims-minneapolis-fileitem-2214-0",
-      "meeting_id": "lims-minneapolis-meeting-committee-of-the-whole-2026-12-15T13:30:00",
-      "sequence": null,
-      "agendaNumber": "2026R-507",
-      "title": "Passage of Resolution amending 2026R-328 updating the election deadline in theVoluntary Relocation Policy for Heritage Park from October 15, 2026 to January 31, 2027.",
-      "isConsent": false,
-      "actionName": "Approved",
-      "passedFlagName": "Passed",
-      "matterFile": "2026-00943",
-      "matterId": null,
-      "matterType": "Resolution",
-      "fileUrl": "https://lims.minneapolismn.gov/File/2026-00943",
-      "votes": []
     },
     {
       "id": "lims-minneapolis-fileitem-2214-1",
@@ -6461,21 +5642,6 @@
           "value": "Aye"
         }
       ]
-    },
-    {
-      "id": "lims-minneapolis-fileitem-2334-3",
-      "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-15T18:05:00",
-      "sequence": null,
-      "agendaNumber": null,
-      "title": "Receiving and filing public comment on the proposed 2027City Budget and tax levy, the Fiscal Year 2027Consolidated Plan, and the proposed water and sewer rates.",
-      "isConsent": false,
-      "actionName": "Received and filed",
-      "passedFlagName": "Passed",
-      "matterFile": "2026-01018",
-      "matterId": null,
-      "matterType": "Receive & File",
-      "fileUrl": "https://lims.minneapolismn.gov/File/2026-01018",
-      "votes": []
     },
     {
       "id": "lims-minneapolis-fileitem-2662-5",
@@ -12802,21 +11968,6 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3100-0",
-      "meeting_id": "lims-minneapolis-meeting-committee-of-the-whole-2026-12-15T13:30:00",
-      "sequence": null,
-      "agendaNumber": null,
-      "title": "Authorizing a contract with First Response Actors LLC, in the amount of $62,500, for a one-year termstarting January 1, 2027, through December 31, 2027, with four (4), one (1) -year extensions, for consultant role player and actor services.",
-      "isConsent": false,
-      "actionName": "Deleted from the agenda",
-      "passedFlagName": "Passed",
-      "matterFile": "2026-01403",
-      "matterId": null,
-      "matterType": "Action",
-      "fileUrl": "https://lims.minneapolismn.gov/File/2026-01403",
-      "votes": []
-    },
-    {
       "id": "lims-minneapolis-fileitem-3100-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
@@ -13021,21 +12172,6 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3103-0",
-      "meeting_id": "lims-minneapolis-meeting-committee-of-the-whole-2026-12-15T13:30:00",
-      "sequence": null,
-      "agendaNumber": null,
-      "title": "Passage of Resolution accepting donation from the City of Harbin for Council President Elliott Payne to attend a City delegation visit to Harbin, China, for the 35th anniversary of the sister city relationship from January 4-7, 2027.",
-      "isConsent": false,
-      "actionName": "Deleted from the agenda",
-      "passedFlagName": "Passed",
-      "matterFile": "2026-01408",
-      "matterId": null,
-      "matterType": "Resolution",
-      "fileUrl": "https://lims.minneapolismn.gov/File/2026-01408",
-      "votes": []
-    },
-    {
       "id": "lims-minneapolis-fileitem-3103-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
@@ -13104,21 +12240,6 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3104-0",
-      "meeting_id": "lims-minneapolis-meeting-committee-of-the-whole-2026-12-15T13:30:00",
-      "sequence": null,
-      "agendaNumber": null,
-      "title": "Passage of Resolution accepting donation from Meet Minneapolis for Council President Elliott Payne to attend a City delegation visit to Harbin, China for the 35th anniversary of the sister city relationship from January 4-7, 2027.",
-      "isConsent": false,
-      "actionName": "Deleted from the agenda",
-      "passedFlagName": "Passed",
-      "matterFile": "2026-01408",
-      "matterId": null,
-      "matterType": "Resolution",
-      "fileUrl": "https://lims.minneapolismn.gov/File/2026-01408",
-      "votes": []
-    },
-    {
       "id": "lims-minneapolis-fileitem-3104-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
@@ -13131,278 +12252,6 @@
       "matterId": null,
       "matterType": "Resolution",
       "fileUrl": "https://lims.minneapolismn.gov/File/2026-01408",
-      "votes": [
-        {
-          "memberName": "Elliott Payne",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Jamal Osman",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Aisha Chughtai",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Robin Wonsley",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Michael Rainville",
-          "value": "Aye"
-        },
-        {
-          "memberName": "LaTrisha Vetaw",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Pearll Warren",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Elizabeth Shaffer",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Soren Stevenson",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Jason Chavez",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Jamison Whiting",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Aurin Chowdhury",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Linea Palmisano",
-          "value": "Aye"
-        }
-      ]
-    },
-    {
-      "id": "lims-minneapolis-fileitem-3105-1",
-      "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-15T18:05:00",
-      "sequence": null,
-      "agendaNumber": "2026A-0880",
-      "title": "Approving a legislative directive related to a Police Department (MPD) staffing study.",
-      "isConsent": false,
-      "actionName": "Adopted",
-      "passedFlagName": "Passed",
-      "matterFile": "2026-01409",
-      "matterId": null,
-      "matterType": "Action",
-      "fileUrl": "https://lims.minneapolismn.gov/File/2026-01409",
-      "votes": [
-        {
-          "memberName": "Elliott Payne",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Jamal Osman",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Aisha Chughtai",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Robin Wonsley",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Michael Rainville",
-          "value": "Aye"
-        },
-        {
-          "memberName": "LaTrisha Vetaw",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Pearll Warren",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Elizabeth Shaffer",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Soren Stevenson",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Jason Chavez",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Jamison Whiting",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Aurin Chowdhury",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Linea Palmisano",
-          "value": "Aye"
-        }
-      ]
-    },
-    {
-      "id": "lims-minneapolis-fileitem-3106-1",
-      "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-15T18:05:00",
-      "sequence": null,
-      "agendaNumber": "2026A-0881",
-      "title": "Directing staff to provide a report on thecurrent staffing and operational efficiency of the Police Department, including recommendations on best practices for public safety delivery and personnel resources.",
-      "isConsent": false,
-      "actionName": "Adopted, does not require Mayor's signature",
-      "passedFlagName": "Passed",
-      "matterFile": "2026-01410",
-      "matterId": null,
-      "matterType": "Action",
-      "fileUrl": "https://lims.minneapolismn.gov/File/2026-01410",
-      "votes": [
-        {
-          "memberName": "Elliott Payne",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Jamal Osman",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Aisha Chughtai",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Robin Wonsley",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Michael Rainville",
-          "value": "Aye"
-        },
-        {
-          "memberName": "LaTrisha Vetaw",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Pearll Warren",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Elizabeth Shaffer",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Soren Stevenson",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Jason Chavez",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Jamison Whiting",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Aurin Chowdhury",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Linea Palmisano",
-          "value": "Aye"
-        }
-      ]
-    },
-    {
-      "id": "lims-minneapolis-fileitem-3107-0",
-      "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-15T18:05:00",
-      "sequence": null,
-      "agendaNumber": "2026A-0883",
-      "title": "Directing the City Clerk to report on performance metrics and ward office survey responses.",
-      "isConsent": false,
-      "actionName": "Adopted, does not require Mayor's signature",
-      "passedFlagName": "Passed",
-      "matterFile": "2026-01411",
-      "matterId": null,
-      "matterType": "Action",
-      "fileUrl": "https://lims.minneapolismn.gov/File/2026-01411",
-      "votes": [
-        {
-          "memberName": "Elliott Payne",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Jamal Osman",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Aisha Chughtai",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Robin Wonsley",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Michael Rainville",
-          "value": "Aye"
-        },
-        {
-          "memberName": "LaTrisha Vetaw",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Pearll Warren",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Elizabeth Shaffer",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Soren Stevenson",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Jason Chavez",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Jamison Whiting",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Aurin Chowdhury",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Linea Palmisano",
-          "value": "Aye"
-        }
-      ]
-    },
-    {
-      "id": "lims-minneapolis-fileitem-3108-0",
-      "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-15T18:05:00",
-      "sequence": null,
-      "agendaNumber": "2026A-0882",
-      "title": "Directing theCity Clerk to evaluate and report on the enterprise-wide costs and resource requirements of establishing, administering, and maintaining the City’s Appointed Boards and Commissions (ABCs).",
-      "isConsent": false,
-      "actionName": "Adopted, does not require Mayor's signature",
-      "passedFlagName": "Passed",
-      "matterFile": "2026-01413",
-      "matterId": null,
-      "matterType": "Action",
-      "fileUrl": "https://lims.minneapolismn.gov/File/2026-01413",
       "votes": [
         {
           "memberName": "Elliott Payne",
@@ -13595,74 +12444,6 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3111-0",
-      "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-15T18:05:00",
-      "sequence": null,
-      "agendaNumber": "2026R-496",
-      "title": "Passage of Resolution urging Mayor Frey to prioritize efficient, effective, and responsible spending of the 2027 Minneapolis Police Department budget to improve public safety outcomes.",
-      "isConsent": false,
-      "actionName": "Adopted",
-      "passedFlagName": "Passed",
-      "matterFile": "2026-01416",
-      "matterId": null,
-      "matterType": "Resolution",
-      "fileUrl": "https://lims.minneapolismn.gov/File/2026-01416",
-      "votes": [
-        {
-          "memberName": "Elliott Payne",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Jamal Osman",
-          "value": "Nay"
-        },
-        {
-          "memberName": "Aisha Chughtai",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Robin Wonsley",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Michael Rainville",
-          "value": "Aye"
-        },
-        {
-          "memberName": "LaTrisha Vetaw",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Pearll Warren",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Elizabeth Shaffer",
-          "value": "Nay"
-        },
-        {
-          "memberName": "Soren Stevenson",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Jason Chavez",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Jamison Whiting",
-          "value": "Nay"
-        },
-        {
-          "memberName": "Aurin Chowdhury",
-          "value": "Aye"
-        },
-        {
-          "memberName": "Linea Palmisano",
-          "value": "Nay"
-        }
-      ]
-    },
-    {
       "id": "lims-minneapolis-fileitem-3111-2",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-22T09:30:00",
       "sequence": null,
@@ -13797,41 +12578,83 @@
           "value": "Nay"
         }
       ]
+    },
+    {
+      "id": "lims-minneapolis-fileitem-3189-0",
+      "meeting_id": "lims-minneapolis-meeting-enterprise-labor-relations-committee-2027-01-04T13:30:00",
+      "sequence": null,
+      "agendaNumber": null,
+      "title": "Approving the workers' compensation claim of Renan Benitez by payment of $135,000 to Renan Benitez and attorney Meuser Law Firm, and authorizing the City Attorney's Office to execute any documents necessary to effectuate the settlement.",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2027-00010",
+      "matterId": null,
+      "matterType": "Action",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2027-00010",
+      "votes": []
+    },
+    {
+      "id": "lims-minneapolis-fileitem-3190-0",
+      "meeting_id": "lims-minneapolis-meeting-enterprise-labor-relations-committee-2027-01-04T13:30:00",
+      "sequence": null,
+      "agendaNumber": null,
+      "title": "Authorizing an increase to contract COM0002483 withInnovo Benefits Administration & Marketing, with an annual increase of $50,000 for a total increase of $200,000 over the next four (4) years anda total contract amountnot to exceed $426,000, for retiree benefit program administration services.",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2027-00043",
+      "matterId": null,
+      "matterType": "Action",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2027-00043",
+      "votes": []
+    },
+    {
+      "id": "lims-minneapolis-fileitem-3191-0",
+      "meeting_id": "lims-minneapolis-meeting-enterprise-labor-relations-committee-2027-01-04T13:30:00",
+      "sequence": null,
+      "agendaNumber": null,
+      "title": "Authorizing an increase to the revenue contract C-44309 with University of Minnesota, in the amount of $2,804 for a total amount not to exceed $460,721.86, for use of the City’s Computer-Aided Dispatch system for 911 support and IT related support services.",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2027-00045",
+      "matterId": null,
+      "matterType": "Action",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2027-00045",
+      "votes": []
+    },
+    {
+      "id": "lims-minneapolis-fileitem-3192-0",
+      "meeting_id": "lims-minneapolis-meeting-enterprise-labor-relations-committee-2027-01-04T13:30:00",
+      "sequence": null,
+      "agendaNumber": null,
+      "title": "Passage of Resolution accepting a donation from the International Performance Management Institute (IPMI) forNikki Odom, Chief Human Resources Officer, to attend and speak at the HR Management Institute in Orlando, FL, from Feb 21–23, 2027.",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2027-00049",
+      "matterId": null,
+      "matterType": "Resolution",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2027-00049",
+      "votes": []
     }
   ],
   "diff": {
     "addedIds": [
-      "lims-minneapolis-meeting-enterprise-labor-relations-committee-2027-03-29T13:30:00"
+      "lims-minneapolis-meeting-business-housing-zoning-committee-2027-03-30T13:30:00",
+      "lims-minneapolis-meeting-heritage-preservation-commission-2027-03-30T16:30:00"
     ],
     "removedIds": [
-      "lims-minneapolis-meeting-audit-committee-2026-12-14T10:00:00",
-      "lims-minneapolis-meeting-budget-committee-2026-12-14T13:30:00",
-      "lims-minneapolis-meeting-planning-commission-2026-12-14T16:30:00",
-      "lims-minneapolis-meeting-civil-rights-commission-engagement-research-subcommittee-dissolved-2026-12-14T17:00:00",
-      "lims-minneapolis-meeting-civil-rights-commission-2026-12-14T19:00:00"
+      "lims-minneapolis-meeting-committee-of-the-whole-2026-12-15T13:30:00",
+      "lims-minneapolis-meeting-budget-committee-2026-12-15T13:30:00",
+      "lims-minneapolis-meeting-bicycle-advisory-committee-2026-12-15T16:00:00",
+      "lims-minneapolis-meeting-public-health-advisory-committee-2026-12-15T17:00:00",
+      "lims-minneapolis-meeting-city-council-2026-12-15T18:05:00"
     ],
-    "changed": [
-      {
-        "id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
-        "field": "minutesUrl",
-        "from": null,
-        "to": "https://lims.minneapolismn.gov/api/v1/downloads/CommitteeReport/5139/Council-Proceedings-1217.pdf"
-      },
-      {
-        "id": "lims-minneapolis-meeting-city-council-2026-12-22T09:30:00",
-        "field": "minutesUrl",
-        "from": null,
-        "to": "https://lims.minneapolismn.gov/api/v1/downloads/CommitteeReport/5138/Council-Proceedings-12-22.pdf"
-      },
-      {
-        "id": "lims-minneapolis-meeting-charter-commission-2027-01-06T16:00:00",
-        "field": "agendaUrl",
-        "from": "https://lims.minneapolismn.gov/Agenda/Charter/",
-        "to": "https://lims.minneapolismn.gov/Agenda/Charter/16425"
-      }
-    ]
+    "changed": []
   },
-  "previousGeneratedAt": "2026-12-28T22:10:17.167Z",
+  "previousGeneratedAt": "2026-12-29T19:46:13.434Z",
   "knownGaps": [
     "Consent-agenda flagging not implemented — LIMS has no field structurally equivalent to Legistar's EventItemConsent; every agenda item ships isConsent: false rather than a guess.",
     "1 same-day, same-body meeting collision(s) in this window — FileItemSearch's LegislativeHistory carries a date but no time, so a second same-day session for the same body can't be disambiguated; the earliest session for each colliding (body, date) pair was used."
