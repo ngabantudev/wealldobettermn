@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T19:14:14.186Z",
+  "generatedAt": "2026-12-31T19:40:46.882Z",
   "meetingsThisWeek": [
     {
       "client": "minneapolis",
@@ -46,6 +46,54 @@
           "id": 7964,
           "name": "Jamison Whiting",
           "type": "Vice-Chair"
+        }
+      ]
+    },
+    {
+      "client": "minneapolis",
+      "jurisdiction": "Minneapolis City Council",
+      "bodyName": "Community Commission on Police Oversight",
+      "date": "2027-01-04",
+      "time": "18:00",
+      "location": null,
+      "sourceUrl": "https://lims.minneapolismn.gov/Agenda/CCPO/",
+      "agendaUrl": "https://lims.minneapolismn.gov/Agenda/CCPO/",
+      "isCancelled": false,
+      "members": [
+        {
+          "id": 6900,
+          "name": "Melissa Newman",
+          "type": "ABC Member"
+        },
+        {
+          "id": 6901,
+          "name": "Jennifer Clement",
+          "type": "ABC Member"
+        },
+        {
+          "id": 6902,
+          "name": "Bridgette Stewart",
+          "type": "ABC Member"
+        },
+        {
+          "id": 6903,
+          "name": "Nichelle Williams-Johnson",
+          "type": "ABC Member"
+        },
+        {
+          "id": 6904,
+          "name": "Latonya Reeves",
+          "type": "ABC Member"
+        },
+        {
+          "id": 6905,
+          "name": "James Canaday",
+          "type": "ABC Member"
+        },
+        {
+          "id": 6931,
+          "name": "Carolyn Bastick",
+          "type": "ABC Member"
         }
       ]
     },
@@ -104,8 +152,8 @@
       "date": "2027-01-05",
       "time": "16:00",
       "location": null,
-      "sourceUrl": "https://lims.minneapolismn.gov/Agenda/BAC/",
-      "agendaUrl": "https://lims.minneapolismn.gov/Agenda/BAC/",
+      "sourceUrl": "https://lims.minneapolismn.gov/Agenda/BAC/16429",
+      "agendaUrl": "https://lims.minneapolismn.gov/Agenda/BAC/16429",
       "isCancelled": false,
       "members": [
         {
@@ -223,8 +271,8 @@
       "date": "2027-01-06",
       "time": "15:00",
       "location": null,
-      "sourceUrl": "https://lims.minneapolismn.gov/Agenda/charter-gs/",
-      "agendaUrl": "https://lims.minneapolismn.gov/Agenda/charter-gs/",
+      "sourceUrl": "https://lims.minneapolismn.gov/Agenda/charter-gs/16428",
+      "agendaUrl": "https://lims.minneapolismn.gov/Agenda/charter-gs/16428",
       "isCancelled": false,
       "members": [
         {
@@ -571,8 +619,8 @@
       "date": "2027-01-12",
       "time": "13:30",
       "location": null,
-      "sourceUrl": "https://lims.minneapolismn.gov/Agenda/COW/",
-      "agendaUrl": "https://lims.minneapolismn.gov/Agenda/COW/",
+      "sourceUrl": "https://lims.minneapolismn.gov/Agenda/COW/16427",
+      "agendaUrl": "https://lims.minneapolismn.gov/Agenda/COW/16427",
       "isCancelled": false,
       "members": [
         {

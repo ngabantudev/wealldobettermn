@@ -2,65 +2,24 @@
   "schemaVersion": 1,
   "client": "minneapolis",
   "jurisdiction": "Minneapolis City Council",
-  "generatedAt": "2026-12-30T19:14:14.182Z",
+  "generatedAt": "2026-12-31T19:40:46.879Z",
   "status": "ingested",
-  "note": "97 meeting(s) and 114 agenda item(s) ingested for 2026-12-16–2027-03-30.",
+  "note": "98 meeting(s) and 242 agenda item(s) ingested for 2026-12-17–2027-03-31.",
   "provenance": {
     "primarySourceUrl": "https://lims.minneapolismn.gov/",
     "sourceAgency": "City of Minneapolis, Office of the City Clerk",
     "documentType": "LIMS API v1 — meetingCalendar/FileItemSearch",
     "documentId": null,
     "issuedDate": null,
-    "fetchedAt": "2026-12-30T19:14:14.182Z",
+    "fetchedAt": "2026-12-31T19:40:46.879Z",
     "licence": "Public records served via the City of Minneapolis LIMS API; no separate machine-reuse licence published as of this writing.",
     "contentHash": null
   },
   "window": {
-    "startIso": "2026-12-16",
-    "endIso": "2027-03-30"
+    "startIso": "2026-12-17",
+    "endIso": "2027-03-31"
   },
   "meetings": [
-    {
-      "id": "lims-minneapolis-meeting-minneapolis-arts-commission-2026-12-16T17:30:00",
-      "body_id": "lims-minneapolis-body-minneapolis-arts-commission",
-      "bodyName": "Minneapolis Arts Commission",
-      "date": "2026-12-16",
-      "time": "17:30",
-      "location": null,
-      "agendaStatus": "Cancelled",
-      "agendaUrl": "https://lims.minneapolismn.gov/Agenda/ARTS/",
-      "minutesUrl": null,
-      "videoStatus": null,
-      "sourceUrl": "https://lims.minneapolismn.gov/Agenda/ARTS/",
-      "lastModifiedUtc": null,
-      "members": [
-        {
-          "id": 6710,
-          "name": "Lucy Thompson",
-          "type": "ABC Member"
-        },
-        {
-          "id": 6711,
-          "name": "Anna Wienke",
-          "type": "ABC Member"
-        },
-        {
-          "id": 6726,
-          "name": "Boo McCaleb",
-          "type": "ABC Member"
-        },
-        {
-          "id": 6871,
-          "name": "Kaytie Kamphoff",
-          "type": "ABC Member"
-        },
-        {
-          "id": 6917,
-          "name": "Juan PEREZ LA CRUZ",
-          "type": "ABC Member"
-        }
-      ]
-    },
     {
       "id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "body_id": "lims-minneapolis-body-city-council",
@@ -327,6 +286,57 @@
       ]
     },
     {
+      "id": "lims-minneapolis-meeting-community-commission-on-police-oversight-2027-01-04T18:00:00",
+      "body_id": "lims-minneapolis-body-community-commission-on-police-oversight",
+      "bodyName": "Community Commission on Police Oversight",
+      "date": "2027-01-04",
+      "time": "18:00",
+      "location": null,
+      "agendaStatus": null,
+      "agendaUrl": "https://lims.minneapolismn.gov/Agenda/CCPO/",
+      "minutesUrl": null,
+      "videoStatus": null,
+      "sourceUrl": "https://lims.minneapolismn.gov/Agenda/CCPO/",
+      "lastModifiedUtc": null,
+      "members": [
+        {
+          "id": 6900,
+          "name": "Melissa Newman",
+          "type": "ABC Member"
+        },
+        {
+          "id": 6901,
+          "name": "Jennifer Clement",
+          "type": "ABC Member"
+        },
+        {
+          "id": 6902,
+          "name": "Bridgette Stewart",
+          "type": "ABC Member"
+        },
+        {
+          "id": 6903,
+          "name": "Nichelle Williams-Johnson",
+          "type": "ABC Member"
+        },
+        {
+          "id": 6904,
+          "name": "Latonya Reeves",
+          "type": "ABC Member"
+        },
+        {
+          "id": 6905,
+          "name": "James Canaday",
+          "type": "ABC Member"
+        },
+        {
+          "id": 6931,
+          "name": "Carolyn Bastick",
+          "type": "ABC Member"
+        }
+      ]
+    },
+    {
       "id": "lims-minneapolis-meeting-business-housing-zoning-committee-2027-01-05T13:30:00",
       "body_id": "lims-minneapolis-body-business-housing-zoning-committee",
       "bodyName": "Business, Housing & Zoning Committee",
@@ -385,10 +395,10 @@
       "time": "16:00",
       "location": null,
       "agendaStatus": null,
-      "agendaUrl": "https://lims.minneapolismn.gov/Agenda/BAC/",
+      "agendaUrl": "https://lims.minneapolismn.gov/Agenda/BAC/16429",
       "minutesUrl": null,
       "videoStatus": null,
-      "sourceUrl": "https://lims.minneapolismn.gov/Agenda/BAC/",
+      "sourceUrl": "https://lims.minneapolismn.gov/Agenda/BAC/16429",
       "lastModifiedUtc": null,
       "members": [
         {
@@ -513,10 +523,10 @@
       "time": "15:00",
       "location": null,
       "agendaStatus": null,
-      "agendaUrl": "https://lims.minneapolismn.gov/Agenda/charter-gs/",
+      "agendaUrl": "https://lims.minneapolismn.gov/Agenda/charter-gs/16428",
       "minutesUrl": null,
       "videoStatus": null,
-      "sourceUrl": "https://lims.minneapolismn.gov/Agenda/charter-gs/",
+      "sourceUrl": "https://lims.minneapolismn.gov/Agenda/charter-gs/16428",
       "lastModifiedUtc": null,
       "members": [
         {
@@ -879,10 +889,10 @@
       "time": "13:30",
       "location": null,
       "agendaStatus": null,
-      "agendaUrl": "https://lims.minneapolismn.gov/Agenda/COW/",
+      "agendaUrl": "https://lims.minneapolismn.gov/Agenda/COW/16427",
       "minutesUrl": null,
       "videoStatus": null,
-      "sourceUrl": "https://lims.minneapolismn.gov/Agenda/COW/",
+      "sourceUrl": "https://lims.minneapolismn.gov/Agenda/COW/16427",
       "lastModifiedUtc": null,
       "members": [
         {
@@ -5096,11 +5106,77 @@
           "type": "ABC Member"
         }
       ]
+    },
+    {
+      "id": "lims-minneapolis-meeting-public-health-safety-equity-2027-03-31T13:30:00",
+      "body_id": "lims-minneapolis-body-public-health-safety-equity",
+      "bodyName": "Public Health, Safety & Equity",
+      "date": "2027-03-31",
+      "time": "13:30",
+      "location": null,
+      "agendaStatus": null,
+      "agendaUrl": "https://lims.minneapolismn.gov/Agenda/PHSE/",
+      "minutesUrl": null,
+      "videoStatus": null,
+      "sourceUrl": "https://lims.minneapolismn.gov/Agenda/PHSE/",
+      "lastModifiedUtc": null,
+      "members": [
+        {
+          "id": 5692,
+          "name": "Robin Wonsley",
+          "type": "Council Member"
+        },
+        {
+          "id": 5696,
+          "name": "LaTrisha Vetaw",
+          "type": "Council Member"
+        },
+        {
+          "id": 5698,
+          "name": "Jason Chavez",
+          "type": "Chair"
+        },
+        {
+          "id": 5700,
+          "name": "Michael Rainville",
+          "type": "Council Member"
+        },
+        {
+          "id": 5701,
+          "name": "Elliott Payne",
+          "type": "Council Member"
+        },
+        {
+          "id": 7962,
+          "name": "Soren Stevenson",
+          "type": "Vice-Chair"
+        },
+        {
+          "id": 7964,
+          "name": "Jamison Whiting",
+          "type": "Council Member"
+        }
+      ]
     }
   ],
   "agendaItems": [
     {
-      "id": "lims-minneapolis-fileitem-409-0",
+      "id": "lims-minneapolis-fileitem-211-0",
+      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2027-01-05T13:30:00",
+      "sequence": null,
+      "agendaNumber": null,
+      "title": "Authorizing an increase to Contract No. COM0010935 with MeyerContracting, LLC, in the amount of $15,650.27,for a total amount not to exceed $198,650.27, for the demolition of 4140 and4146 Fremont Ave N, all in accordance with City specifications.",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2026-00045",
+      "matterId": null,
+      "matterType": "Action",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2026-00045",
+      "votes": []
+    },
+    {
+      "id": "lims-minneapolis-fileitem-410-0",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026-051",
@@ -5168,7 +5244,22 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-1161-1",
+      "id": "lims-minneapolis-fileitem-456-3",
+      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2027-01-05T13:30:00",
+      "sequence": null,
+      "agendaNumber": null,
+      "title": "Passage of Ordinance amendingTitle 14, Chapter 360 of the Minneapolis Code of Ordinances relating to Liquor and Beer: In General, adding and amending provisions related to public safety regulation in on sale establishments.",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2026-00205",
+      "matterId": null,
+      "matterType": "Ordinance",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2026-00205",
+      "votes": []
+    },
+    {
+      "id": "lims-minneapolis-fileitem-1162-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0897",
@@ -5236,7 +5327,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-1162-1",
+      "id": "lims-minneapolis-fileitem-1163-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0897",
@@ -5304,7 +5395,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-1953-5",
+      "id": "lims-minneapolis-fileitem-1954-5",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026-048",
@@ -5372,7 +5463,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-2043-1",
+      "id": "lims-minneapolis-fileitem-2044-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0893",
@@ -5440,7 +5531,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-2207-6",
+      "id": "lims-minneapolis-fileitem-2208-6",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-22T09:30:00",
       "sequence": null,
       "agendaNumber": "2026R-490",
@@ -5508,7 +5599,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-2214-1",
+      "id": "lims-minneapolis-fileitem-2215-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026R-507",
@@ -5576,7 +5667,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-2312-0",
+      "id": "lims-minneapolis-fileitem-2313-0",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026-052",
@@ -5644,7 +5735,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-2662-5",
+      "id": "lims-minneapolis-fileitem-2663-5",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026-049",
@@ -5712,7 +5803,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-2774-5",
+      "id": "lims-minneapolis-fileitem-2775-5",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026-050",
@@ -5780,7 +5871,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-2951-3",
+      "id": "lims-minneapolis-fileitem-2952-3",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0853",
@@ -5848,7 +5939,52 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3003-1",
+      "id": "lims-minneapolis-fileitem-2956-0",
+      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2027-01-05T13:30:00",
+      "sequence": null,
+      "agendaNumber": null,
+      "title": "Authorizing land sale and financial agreements with the selected qualified developers or affiliated entities and authorizing the Director of the Department of Community Planning & Economic Development to make modifications.",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2026-01307",
+      "matterId": null,
+      "matterType": "Action",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2026-01307",
+      "votes": []
+    },
+    {
+      "id": "lims-minneapolis-fileitem-2957-0",
+      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2027-01-05T13:30:00",
+      "sequence": null,
+      "agendaNumber": null,
+      "title": "Authorizing a $150,000 increase in project gap financing to Marathon Construction, LLC for a new total of up to $925,000 to be available for project costs in support of the 822 Elwood Ave N development project.",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2026-01307",
+      "matterId": null,
+      "matterType": "Action",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2026-01307",
+      "votes": []
+    },
+    {
+      "id": "lims-minneapolis-fileitem-2958-0",
+      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2027-01-05T13:30:00",
+      "sequence": null,
+      "agendaNumber": null,
+      "title": "Passage of Resolution authorizing the sale of the property at 822 Elwood Ave N (Disposition Parcel No. RE2024-440) $10,000, a write down of $200,000 from the fair reuse value of $210,000, subject to the terms of the Minneapolis Homes Financing program, to Marathon Construction LLC or affiliated entity.",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2026-01307",
+      "matterId": null,
+      "matterType": "Resolution",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2026-01307",
+      "votes": []
+    },
+    {
+      "id": "lims-minneapolis-fileitem-3007-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0922",
@@ -5916,7 +6052,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3004-1",
+      "id": "lims-minneapolis-fileitem-3008-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0923",
@@ -5984,7 +6120,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3005-1",
+      "id": "lims-minneapolis-fileitem-3009-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0924",
@@ -6052,7 +6188,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3006-1",
+      "id": "lims-minneapolis-fileitem-3010-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0890",
@@ -6120,7 +6256,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3007-1",
+      "id": "lims-minneapolis-fileitem-3011-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0889",
@@ -6188,7 +6324,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3008-1",
+      "id": "lims-minneapolis-fileitem-3012-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0888",
@@ -6256,7 +6392,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3009-1",
+      "id": "lims-minneapolis-fileitem-3013-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0929",
@@ -6324,7 +6460,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3010-1",
+      "id": "lims-minneapolis-fileitem-3014-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026R-511",
@@ -6392,7 +6528,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3011-1",
+      "id": "lims-minneapolis-fileitem-3015-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026-053",
@@ -6460,7 +6596,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3012-1",
+      "id": "lims-minneapolis-fileitem-3016-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0933",
@@ -6528,7 +6664,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3013-1",
+      "id": "lims-minneapolis-fileitem-3017-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0934",
@@ -6596,7 +6732,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3014-1",
+      "id": "lims-minneapolis-fileitem-3018-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0928",
@@ -6664,7 +6800,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3015-1",
+      "id": "lims-minneapolis-fileitem-3019-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0928",
@@ -6732,7 +6868,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3016-2",
+      "id": "lims-minneapolis-fileitem-3020-2",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026R-508",
@@ -6800,7 +6936,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3017-1",
+      "id": "lims-minneapolis-fileitem-3021-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0886",
@@ -6868,7 +7004,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3018-1",
+      "id": "lims-minneapolis-fileitem-3022-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0886",
@@ -6936,7 +7072,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3019-1",
+      "id": "lims-minneapolis-fileitem-3023-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0887",
@@ -7004,7 +7140,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3020-1",
+      "id": "lims-minneapolis-fileitem-3024-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0884",
@@ -7072,7 +7208,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3021-1",
+      "id": "lims-minneapolis-fileitem-3025-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0885",
@@ -7140,7 +7276,52 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3023-1",
+      "id": "lims-minneapolis-fileitem-3027-0",
+      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2027-01-05T13:30:00",
+      "sequence": null,
+      "agendaNumber": null,
+      "title": "Approving Taylor Smrikarova for appointment to Seat 1 beginning January 1, 2027, and ending December 31, 2029.",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2026-01353",
+      "matterId": null,
+      "matterType": "Action",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2026-01353",
+      "votes": []
+    },
+    {
+      "id": "lims-minneapolis-fileitem-3028-0",
+      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2027-01-05T13:30:00",
+      "sequence": null,
+      "agendaNumber": null,
+      "title": "Approving Derek Eicholz for appointment to Seat 2 beginning January 1, 2027, and ending December 31, 2029.",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2026-01353",
+      "matterId": null,
+      "matterType": "Action",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2026-01353",
+      "votes": []
+    },
+    {
+      "id": "lims-minneapolis-fileitem-3029-0",
+      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2027-01-05T13:30:00",
+      "sequence": null,
+      "agendaNumber": null,
+      "title": "Approving Matt Perry for appointment to Seat 3 beginning January 1, 2027, and ending December 31, 2029, and waiving the service restriction pursuant to the Code of Ordinances.",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2026-01353",
+      "matterId": null,
+      "matterType": "Action",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2026-01353",
+      "votes": []
+    },
+    {
+      "id": "lims-minneapolis-fileitem-3030-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0916",
@@ -7208,7 +7389,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3024-1",
+      "id": "lims-minneapolis-fileitem-3031-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026R-498",
@@ -7276,7 +7457,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3025-1",
+      "id": "lims-minneapolis-fileitem-3032-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0917",
@@ -7344,7 +7525,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3026-1",
+      "id": "lims-minneapolis-fileitem-3033-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0894",
@@ -7412,7 +7593,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3027-1",
+      "id": "lims-minneapolis-fileitem-3034-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0894",
@@ -7480,7 +7661,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3028-1",
+      "id": "lims-minneapolis-fileitem-3035-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0894",
@@ -7548,7 +7729,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3029-1",
+      "id": "lims-minneapolis-fileitem-3036-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0894",
@@ -7616,7 +7797,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3030-1",
+      "id": "lims-minneapolis-fileitem-3037-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0894",
@@ -7684,7 +7865,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3031-1",
+      "id": "lims-minneapolis-fileitem-3038-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0894",
@@ -7752,7 +7933,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3032-1",
+      "id": "lims-minneapolis-fileitem-3039-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0894",
@@ -7820,7 +8001,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3033-1",
+      "id": "lims-minneapolis-fileitem-3040-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0894",
@@ -7888,7 +8069,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3034-1",
+      "id": "lims-minneapolis-fileitem-3041-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0894",
@@ -7956,7 +8137,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3035-1",
+      "id": "lims-minneapolis-fileitem-3042-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0898",
@@ -8024,7 +8205,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3036-1",
+      "id": "lims-minneapolis-fileitem-3043-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0896",
@@ -8092,7 +8273,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3037-1",
+      "id": "lims-minneapolis-fileitem-3044-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0891",
@@ -8160,7 +8341,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3038-1",
+      "id": "lims-minneapolis-fileitem-3045-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0891",
@@ -8228,7 +8409,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3039-1",
+      "id": "lims-minneapolis-fileitem-3046-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0891",
@@ -8296,7 +8477,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3040-1",
+      "id": "lims-minneapolis-fileitem-3047-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0891",
@@ -8364,7 +8545,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3041-0",
+      "id": "lims-minneapolis-fileitem-3048-0",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026R-512",
@@ -8432,7 +8613,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3042-1",
+      "id": "lims-minneapolis-fileitem-3049-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0892",
@@ -8500,7 +8681,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3043-1",
+      "id": "lims-minneapolis-fileitem-3050-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0900",
@@ -8568,7 +8749,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3044-1",
+      "id": "lims-minneapolis-fileitem-3051-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0913",
@@ -8636,7 +8817,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3045-2",
+      "id": "lims-minneapolis-fileitem-3052-2",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0931",
@@ -8704,7 +8885,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3046-2",
+      "id": "lims-minneapolis-fileitem-3053-2",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0931",
@@ -8772,7 +8953,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3047-2",
+      "id": "lims-minneapolis-fileitem-3054-2",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0931",
@@ -8840,7 +9021,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3048-2",
+      "id": "lims-minneapolis-fileitem-3055-2",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026R-497",
@@ -8908,7 +9089,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3049-2",
+      "id": "lims-minneapolis-fileitem-3056-2",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0895",
@@ -8976,7 +9157,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3050-2",
+      "id": "lims-minneapolis-fileitem-3057-2",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0932",
@@ -9044,7 +9225,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3051-2",
+      "id": "lims-minneapolis-fileitem-3058-2",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0932",
@@ -9112,7 +9293,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3052-2",
+      "id": "lims-minneapolis-fileitem-3059-2",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0932",
@@ -9180,7 +9361,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3053-2",
+      "id": "lims-minneapolis-fileitem-3060-2",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0932",
@@ -9248,7 +9429,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3054-2",
+      "id": "lims-minneapolis-fileitem-3061-2",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0932",
@@ -9316,7 +9497,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3055-2",
+      "id": "lims-minneapolis-fileitem-3062-2",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0932",
@@ -9384,7 +9565,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3056-1",
+      "id": "lims-minneapolis-fileitem-3063-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0930",
@@ -9452,7 +9633,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3057-1",
+      "id": "lims-minneapolis-fileitem-3064-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0930",
@@ -9520,7 +9701,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3058-1",
+      "id": "lims-minneapolis-fileitem-3065-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0930",
@@ -9588,7 +9769,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3059-1",
+      "id": "lims-minneapolis-fileitem-3066-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0926",
@@ -9656,7 +9837,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3060-1",
+      "id": "lims-minneapolis-fileitem-3067-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026R-509",
@@ -9724,7 +9905,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3061-1",
+      "id": "lims-minneapolis-fileitem-3068-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0927",
@@ -9792,7 +9973,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3062-1",
+      "id": "lims-minneapolis-fileitem-3069-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026R-510",
@@ -9860,7 +10041,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3063-1",
+      "id": "lims-minneapolis-fileitem-3070-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0903",
@@ -9928,7 +10109,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3064-1",
+      "id": "lims-minneapolis-fileitem-3071-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0902",
@@ -9996,7 +10177,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3065-1",
+      "id": "lims-minneapolis-fileitem-3072-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0915",
@@ -10064,7 +10245,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3066-1",
+      "id": "lims-minneapolis-fileitem-3073-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0908",
@@ -10132,7 +10313,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3067-1",
+      "id": "lims-minneapolis-fileitem-3074-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0910",
@@ -10200,7 +10381,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3068-1",
+      "id": "lims-minneapolis-fileitem-3075-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0905",
@@ -10268,7 +10449,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3070-2",
+      "id": "lims-minneapolis-fileitem-3077-2",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0918",
@@ -10336,7 +10517,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3071-1",
+      "id": "lims-minneapolis-fileitem-3078-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0919",
@@ -10404,7 +10585,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3072-1",
+      "id": "lims-minneapolis-fileitem-3079-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0920",
@@ -10472,7 +10653,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3073-1",
+      "id": "lims-minneapolis-fileitem-3080-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0921",
@@ -10540,7 +10721,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3074-1",
+      "id": "lims-minneapolis-fileitem-3081-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0907",
@@ -10608,7 +10789,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3075-1",
+      "id": "lims-minneapolis-fileitem-3082-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0909",
@@ -10676,7 +10857,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3076-1",
+      "id": "lims-minneapolis-fileitem-3083-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026R-499",
@@ -10744,7 +10925,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3077-1",
+      "id": "lims-minneapolis-fileitem-3084-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026R-500",
@@ -10812,7 +10993,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3078-1",
+      "id": "lims-minneapolis-fileitem-3085-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026R-501",
@@ -10880,7 +11061,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3079-1",
+      "id": "lims-minneapolis-fileitem-3086-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026R-502",
@@ -10948,7 +11129,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3080-1",
+      "id": "lims-minneapolis-fileitem-3087-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026R-503",
@@ -11016,7 +11197,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3081-1",
+      "id": "lims-minneapolis-fileitem-3088-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026R-504",
@@ -11084,7 +11265,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3082-1",
+      "id": "lims-minneapolis-fileitem-3089-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026R-506",
@@ -11152,7 +11333,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3083-1",
+      "id": "lims-minneapolis-fileitem-3090-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0904",
@@ -11220,7 +11401,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3085-1",
+      "id": "lims-minneapolis-fileitem-3092-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0912",
@@ -11288,7 +11469,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3086-1",
+      "id": "lims-minneapolis-fileitem-3093-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0906",
@@ -11356,7 +11537,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3087-1",
+      "id": "lims-minneapolis-fileitem-3094-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026R-505",
@@ -11424,7 +11605,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3088-2",
+      "id": "lims-minneapolis-fileitem-3095-2",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0911",
@@ -11492,7 +11673,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3089-1",
+      "id": "lims-minneapolis-fileitem-3096-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0899",
@@ -11560,7 +11741,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3090-1",
+      "id": "lims-minneapolis-fileitem-3097-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0914",
@@ -11628,7 +11809,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3091-1",
+      "id": "lims-minneapolis-fileitem-3098-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0935",
@@ -11696,7 +11877,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3092-1",
+      "id": "lims-minneapolis-fileitem-3099-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0901",
@@ -11764,7 +11945,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3093-1",
+      "id": "lims-minneapolis-fileitem-3100-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": null,
@@ -11832,7 +12013,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3097-1",
+      "id": "lims-minneapolis-fileitem-3104-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0936",
@@ -11900,7 +12081,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3099-1",
+      "id": "lims-minneapolis-fileitem-3106-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": null,
@@ -11968,7 +12149,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3100-1",
+      "id": "lims-minneapolis-fileitem-3107-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": null,
@@ -12036,7 +12217,22 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3101-1",
+      "id": "lims-minneapolis-fileitem-3108-0",
+      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2027-01-05T13:30:00",
+      "sequence": null,
+      "agendaNumber": null,
+      "title": "Approving Austin Benson for appointment to Seat 5 beginning July 1, 2026, and ending June 30, 2027.",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2026-01404",
+      "matterId": null,
+      "matterType": "Action",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2026-01404",
+      "votes": []
+    },
+    {
+      "id": "lims-minneapolis-fileitem-3109-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0925",
@@ -12104,7 +12300,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3102-1",
+      "id": "lims-minneapolis-fileitem-3110-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026A-0937",
@@ -12172,7 +12368,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3103-1",
+      "id": "lims-minneapolis-fileitem-3111-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": null,
@@ -12240,7 +12436,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3104-1",
+      "id": "lims-minneapolis-fileitem-3112-1",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": null,
@@ -12308,7 +12504,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3109-0",
+      "id": "lims-minneapolis-fileitem-3117-0",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026R-513",
@@ -12376,7 +12572,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3110-0",
+      "id": "lims-minneapolis-fileitem-3118-0",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": "2026R-514",
@@ -12444,7 +12640,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3111-2",
+      "id": "lims-minneapolis-fileitem-3119-2",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-22T09:30:00",
       "sequence": null,
       "agendaNumber": "2026R-496",
@@ -12512,7 +12708,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3112-0",
+      "id": "lims-minneapolis-fileitem-3120-0",
       "meeting_id": "lims-minneapolis-meeting-city-council-2026-12-17T09:30:00",
       "sequence": null,
       "agendaNumber": null,
@@ -12580,7 +12776,7 @@
       ]
     },
     {
-      "id": "lims-minneapolis-fileitem-3189-0",
+      "id": "lims-minneapolis-fileitem-3197-0",
       "meeting_id": "lims-minneapolis-meeting-enterprise-labor-relations-committee-2027-01-04T13:30:00",
       "sequence": null,
       "agendaNumber": null,
@@ -12595,7 +12791,1792 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-3190-0",
+      "id": "lims-minneapolis-fileitem-3198-0",
+      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2027-01-05T13:30:00",
+      "sequence": null,
+      "agendaNumber": null,
+      "title": "Franklin Nicollet Liquor Store, 2012   NICOLLET AVE   Minneapolis, MN, (Ward 10) submitted by Franklin Liquor LLC, BLLiqOff, LIC435063",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2027-00012",
+      "matterId": null,
+      "matterType": "Action",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2027-00012",
+      "votes": []
+    },
+    {
+      "id": "lims-minneapolis-fileitem-3199-0",
+      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2027-01-05T13:30:00",
+      "sequence": null,
+      "agendaNumber": null,
+      "title": "American Swedish Institute, 2600   PARK AVE   Minneapolis, MN, (Ward 6) submitted by Culinaire International LLC, BLAmend, LIC436013",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2027-00012",
+      "matterId": null,
+      "matterType": "Action",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2027-00012",
+      "votes": []
+    },
+    {
+      "id": "lims-minneapolis-fileitem-3200-0",
+      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2027-01-05T13:30:00",
+      "sequence": null,
+      "agendaNumber": null,
+      "title": "Cafe Target, 1000   NICOLLET MALL     Minneapolis, MN, (Ward 7) submitted by Bon Appetit Management Co, BLAmend, LIC435962",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2027-00012",
+      "matterId": null,
+      "matterType": "Action",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2027-00012",
+      "votes": []
+    },
+    {
+      "id": "lims-minneapolis-fileitem-3201-0",
+      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2027-01-05T13:30:00",
+      "sequence": null,
+      "agendaNumber": null,
+      "title": "Haskell's, 81   9TH ST S Minneapolis, MN, (Ward 7) submitted by Haskells Inc, BLAmend, LIC436054",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2027-00012",
+      "matterId": null,
+      "matterType": "Action",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2027-00012",
+      "votes": []
+    },
+    {
+      "id": "lims-minneapolis-fileitem-3202-0",
+      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2027-01-05T13:30:00",
+      "sequence": null,
+      "agendaNumber": null,
+      "title": "West Broadway Liquor, 700   WEST BROADWAY     Minneapolis, MN, (Ward 5) submitted by Minneapolis Beverage Inc, BLLiqOff, LIC435809",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2027-00012",
+      "matterId": null,
+      "matterType": "Action",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2027-00012",
+      "votes": []
+    },
+    {
+      "id": "lims-minneapolis-fileitem-3203-0",
+      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2027-01-05T13:30:00",
+      "sequence": null,
+      "agendaNumber": null,
+      "title": "1010 Washington Wine & Spirits, 1010   WASHINGTON AVE S Minneapolis, MN, (Ward 3) submitted by QWS Enterprises Inc, BLLiqOff, LIC54117",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2027-00013",
+      "matterId": null,
+      "matterType": "Action",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2027-00013",
+      "votes": []
+    },
+    {
+      "id": "lims-minneapolis-fileitem-3204-0",
+      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2027-01-05T13:30:00",
+      "sequence": null,
+      "agendaNumber": null,
+      "title": "Aster, 125   MAIN ST SE Minneapolis, MN, (Ward 3) submitted by Aster Pictures Corporation, BLLiquor, LIC77315",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2027-00013",
+      "matterId": null,
+      "matterType": "Action",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2027-00013",
+      "votes": []
+    },
+    {
+      "id": "lims-minneapolis-fileitem-3205-0",
+      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2027-01-05T13:30:00",
+      "sequence": null,
+      "agendaNumber": null,
+      "title": "Fuzzy's Taco Shop, 701   WASHINGTON AVE N Minneapolis, MN,  submitted by JMJR LLC, BLLiquor, LIC391746",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2027-00013",
+      "matterId": null,
+      "matterType": "Action",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2027-00013",
+      "votes": []
+    },
+    {
+      "id": "lims-minneapolis-fileitem-3206-0",
+      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2027-01-05T13:30:00",
+      "sequence": null,
+      "agendaNumber": null,
+      "title": "Hen House Eatery, 114   8TH ST S Minneapolis, MN, (Ward 7) submitted by Sol Sisters Inc, BLLiquor, LIC78296",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2027-00013",
+      "matterId": null,
+      "matterType": "Action",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2027-00013",
+      "votes": []
+    },
+    {
+      "id": "lims-minneapolis-fileitem-3207-0",
+      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2027-01-05T13:30:00",
+      "sequence": null,
+      "agendaNumber": null,
+      "title": "Jefe Urban Hacienda, 219   MAIN ST SE Minneapolis, MN, (Ward 3) submitted by Mayfair Holdings LLC, BLLiquor, LIC77596",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2027-00013",
+      "matterId": null,
+      "matterType": "Action",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2027-00013",
+      "votes": []
+    },
+    {
+      "id": "lims-minneapolis-fileitem-3208-0",
+      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2027-01-05T13:30:00",
+      "sequence": null,
+      "agendaNumber": null,
+      "title": "Red Cow, 208   1ST AVE N Minneapolis, MN, (Ward 3) submitted by Double Black Diamond Inc, BLLiquor, LIC80604",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2027-00013",
+      "matterId": null,
+      "matterType": "Action",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2027-00013",
+      "votes": []
+    },
+    {
+      "id": "lims-minneapolis-fileitem-3209-0",
+      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2027-01-05T13:30:00",
+      "sequence": null,
+      "agendaNumber": null,
+      "title": "Tea House Chinese Restaurant, 2425   UNIVERSITY AVE SE Minneapolis, MN, (Ward 2) submitted by Asian Mill Inc, BLLiquor, LIC79903",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2027-00013",
+      "matterId": null,
+      "matterType": "Action",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2027-00013",
+      "votes": []
+    },
+    {
+      "id": "lims-minneapolis-fileitem-3210-0",
+      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2027-01-05T13:30:00",
+      "sequence": null,
+      "agendaNumber": null,
+      "title": "The Howe Daily Kitchen & Bar, 3675   MINNEHAHA AVE   Minneapolis, MN, (Ward 12) submitted by 3675 Minnehaha Inc, BLLiquor, LIC79187",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2027-00013",
+      "matterId": null,
+      "matterType": "Action",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2027-00013",
+      "votes": []
+    },
+    {
+      "id": "lims-minneapolis-fileitem-3211-0",
+      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2027-01-05T13:30:00",
+      "sequence": null,
+      "agendaNumber": null,
+      "title": "The Kenwood, 2115   21ST ST W Minneapolis, MN, (Ward 7) submitted by JD Restaurants LLC, BLLiquor, LIC412247",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2027-00013",
+      "matterId": null,
+      "matterType": "Action",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2027-00013",
+      "votes": []
+    },
+    {
+      "id": "lims-minneapolis-fileitem-3212-0",
+      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2027-01-05T13:30:00",
+      "sequence": null,
+      "agendaNumber": null,
+      "title": "The Rabbit Hole, 411   WASHINGTON AVE N Minneapolis, MN, (Ward 3) submitted by 411 North Loop LLC, BLLiquor, LIC418229",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2027-00013",
+      "matterId": null,
+      "matterType": "Action",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2027-00013",
+      "votes": []
+    },
+    {
+      "id": "lims-minneapolis-fileitem-3213-0",
+      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2027-01-05T13:30:00",
+      "sequence": null,
+      "agendaNumber": null,
+      "title": "331 Club, 331   13TH AVE NE Minneapolis, MN, (Ward 3) submitted by 331 Club, Inc., BLLiquor, LIC77826",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2027-00013",
+      "matterId": null,
+      "matterType": "Action",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2027-00013",
+      "votes": []
+    },
+    {
+      "id": "lims-minneapolis-fileitem-3214-0",
+      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2027-01-05T13:30:00",
+      "sequence": null,
+      "agendaNumber": null,
+      "title": "8th Street Grill & Tavern, 800   MARQUETTE AVE   Minneapolis, MN, (Ward 7) submitted by 8th Street Garage Inc, BLLiquor, LIC78007",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2027-00013",
+      "matterId": null,
+      "matterType": "Action",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2027-00013",
+      "votes": []
+    },
+    {
+      "id": "lims-minneapolis-fileitem-3215-0",
+      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2027-01-05T13:30:00",
+      "sequence": null,
+      "agendaNumber": null,
+      "title": "A Bar of Their Own, 2207   FRANKLIN AVE E Minneapolis, MN, (Ward 6) submitted by A Bar of Their Own LLC, BLLiquor, LIC412492",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2027-00013",
+      "matterId": null,
+      "matterType": "Action",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2027-00013",
+      "votes": []
+    },
+    {
+      "id": "lims-minneapolis-fileitem-3216-0",
+      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2027-01-05T13:30:00",
+      "sequence": null,
+      "agendaNumber": null,
+      "title": "Amazing Thailand, 3024   HENNEPIN AVE   Minneapolis, MN, (Ward 10) submitted by Amazing Thailand LLC, BLLiquor, LIC78798",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2027-00013",
+      "matterId": null,
+      "matterType": "Action",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2027-00013",
+      "votes": []
+    },
+    {
+      "id": "lims-minneapolis-fileitem-3217-0",
+      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2027-01-05T13:30:00",
+      "sequence": null,
+      "agendaNumber": null,
+      "title": "American Swedish Institute, 2600   PARK AVE   Minneapolis, MN, (Ward 6) submitted by Culinaire International LLC, BLLiquor, LIC78174",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2027-00013",
+      "matterId": null,
+      "matterType": "Action",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2027-00013",
+      "votes": []
+    },
+    {
+      "id": "lims-minneapolis-fileitem-3218-0",
+      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2027-01-05T13:30:00",
+      "sequence": null,
+      "agendaNumber": null,
+      "title": "Boludo, 1519   COMO AVE SE Minneapolis, MN, (Ward 1) submitted by BOLUDO-COMO, LLC, BLLiquor, LIC402752",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2027-00013",
+      "matterId": null,
+      "matterType": "Action",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2027-00013",
+      "votes": []
+    },
+    {
+      "id": "lims-minneapolis-fileitem-3219-0",
+      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2027-01-05T13:30:00",
+      "sequence": null,
+      "agendaNumber": null,
+      "title": "Boludo, 530   4TH ST S Minneapolis, MN, (Ward 3) submitted by Porteno 530 LLC, BLLiquor, LIC405444",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2027-00013",
+      "matterId": null,
+      "matterType": "Action",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2027-00013",
+      "votes": []
+    },
+    {
+      "id": "lims-minneapolis-fileitem-3220-0",
+      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2027-01-05T13:30:00",
+      "sequence": null,
+      "agendaNumber": null,
+      "title": "Dario, 323   WASHINGTON AVE N Minneapolis, MN, (Ward 3) submitted by Underdog Service Group LLC, BLLiquor, LIC411205",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2027-00013",
+      "matterId": null,
+      "matterType": "Action",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2027-00013",
+      "votes": []
+    },
+    {
+      "id": "lims-minneapolis-fileitem-3221-0",
+      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2027-01-05T13:30:00",
+      "sequence": null,
+      "agendaNumber": null,
+      "title": "Demi 212;Demi, 212   2ND ST N Minneapolis, MN, (Ward 3) submitted by Demi 212 LLC, BLLiquor, LIC370040",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2027-00013",
+      "matterId": null,
+      "matterType": "Action",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2027-00013",
+      "votes": []
+    },
+    {
+      "id": "lims-minneapolis-fileitem-3222-0",
+      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2027-01-05T13:30:00",
+      "sequence": null,
+      "agendaNumber": null,
+      "title": "Diane's Place, 117   14TH AVE NE Minneapolis, MN, (Ward 3) submitted by Moua Sugar LLC, BLLiquor, LIC412389",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2027-00013",
+      "matterId": null,
+      "matterType": "Action",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2027-00013",
+      "votes": []
+    },
+    {
+      "id": "lims-minneapolis-fileitem-3223-0",
+      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2027-01-05T13:30:00",
+      "sequence": null,
+      "agendaNumber": null,
+      "title": "eagleBOLTbar, 515   WASHINGTON AVE S Minneapolis, MN, (Ward 3) submitted by Spirited Hospitality LLC, BLLiquor, LIC405190",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2027-00013",
+      "matterId": null,
+      "matterType": "Action",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2027-00013",
+      "votes": []
+    },
+    {
+      "id": "lims-minneapolis-fileitem-3224-0",
+      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2027-01-05T13:30:00",
+      "sequence": null,
+      "agendaNumber": null,
+      "title": "Fine Line Music Cafe, 318   1ST AVE N Minneapolis, MN, (Ward 3) submitted by First and Third Productions LLC, BLLiquor, LIC370888",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2027-00013",
+      "matterId": null,
+      "matterType": "Action",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2027-00013",
+      "votes": []
+    },
+    {
+      "id": "lims-minneapolis-fileitem-3225-0",
+      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2027-01-05T13:30:00",
+      "sequence": null,
+      "agendaNumber": null,
+      "title": "First Avenue & 7th St Entry, 701   1ST AVE N Minneapolis, MN, (Ward 7) submitted by First Avenue Productions LLC, BLLiquor, LIC80007",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2027-00013",
+      "matterId": null,
+      "matterType": "Action",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2027-00013",
+      "votes": []
+    },
+    {
+      "id": "lims-minneapolis-fileitem-3226-0",
+      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2027-01-05T13:30:00",
+      "sequence": null,
+      "agendaNumber": null,
+      "title": "Fogo de Chao, 645   HENNEPIN AVE   Minneapolis, MN, (Ward 3) submitted by Fogo de Chao Churrascaria (Minneapolis) LLC, BLLiquor, LIC75353",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2027-00013",
+      "matterId": null,
+      "matterType": "Action",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2027-00013",
+      "votes": []
+    },
+    {
+      "id": "lims-minneapolis-fileitem-3227-0",
+      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2027-01-05T13:30:00",
+      "sequence": null,
+      "agendaNumber": null,
+      "title": "Fulton Brewing Company, 414   6TH AVE N Minneapolis, MN, (Ward 5) submitted by Fulton LLC, BLBrewery, LIC107867",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2027-00013",
+      "matterId": null,
+      "matterType": "Action",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2027-00013",
+      "votes": []
+    },
+    {
+      "id": "lims-minneapolis-fileitem-3228-0",
+      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2027-01-05T13:30:00",
+      "sequence": null,
+      "agendaNumber": null,
+      "title": "Haskell's, 81   9TH ST S Minneapolis, MN, (Ward 7) submitted by Haskells Inc, BLLiqOff, LIC54024",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2027-00013",
+      "matterId": null,
+      "matterType": "Action",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2027-00013",
+      "votes": []
+    },
+    {
+      "id": "lims-minneapolis-fileitem-3229-0",
+      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2027-01-05T13:30:00",
+      "sequence": null,
+      "agendaNumber": null,
+      "title": "La Mesa, 230   CEDAR LAKE RD S Minneapolis, MN, (Ward 7) submitted by La Mesa LLC, BLLiquor, LIC375498",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2027-00013",
+      "matterId": null,
+      "matterType": "Action",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2027-00013",
+      "votes": []
+    },
+    {
+      "id": "lims-minneapolis-fileitem-3230-0",
+      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2027-01-05T13:30:00",
+      "sequence": null,
+      "agendaNumber": null,
+      "title": "Longfellow Grill, 2990   WEST RIVER PKWY   Minneapolis, MN, (Ward 2) submitted by Blue Plate Restaurant Company Inc., BLLiquor, LIC79199",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2027-00013",
+      "matterId": null,
+      "matterType": "Action",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2027-00013",
+      "votes": []
+    },
+    {
+      "id": "lims-minneapolis-fileitem-3231-0",
+      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2027-01-05T13:30:00",
+      "sequence": null,
+      "agendaNumber": null,
+      "title": "Lyon's Pub, 16   6TH ST S Minneapolis, MN, (Ward 3) submitted by Lymar Inc, BLLiquor, LIC75575",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2027-00013",
+      "matterId": null,
+      "matterType": "Action",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2027-00013",
+      "votes": []
+    },
+    {
+      "id": "lims-minneapolis-fileitem-3232-0",
+      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2027-01-05T13:30:00",
+      "sequence": null,
+      "agendaNumber": null,
+      "title": "Mi Lindo Guanajuato Mexican Restaurant and Bar, 205   LAKE ST E Minneapolis, MN, (Ward 8) submitted by Mi Lindo Guanajuato LLC, BLLiquor, LIC420674",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2027-00013",
+      "matterId": null,
+      "matterType": "Action",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2027-00013",
+      "votes": []
+    },
+    {
+      "id": "lims-minneapolis-fileitem-3233-0",
+      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2027-01-05T13:30:00",
+      "sequence": null,
+      "agendaNumber": null,
+      "title": "Murray's, 24   6TH ST S Minneapolis, MN, (Ward 3) submitted by Murray's Inc, BLLiquor, LIC78495",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2027-00013",
+      "matterId": null,
+      "matterType": "Action",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2027-00013",
+      "votes": []
+    },
+    {
+      "id": "lims-minneapolis-fileitem-3234-0",
+      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2027-01-05T13:30:00",
+      "sequence": null,
+      "agendaNumber": null,
+      "title": "Orpheum Theatre, 910   HENNEPIN AVE   Minneapolis, MN, (Ward 7) submitted by Historic Theatre Group LLC, BLLiquor, LIC80247",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2027-00013",
+      "matterId": null,
+      "matterType": "Action",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2027-00013",
+      "votes": []
+    },
+    {
+      "id": "lims-minneapolis-fileitem-3235-0",
+      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2027-01-05T13:30:00",
+      "sequence": null,
+      "agendaNumber": null,
+      "title": "Pantages Theatre, 710   HENNEPIN AVE   Minneapolis, MN, (Ward 7) submitted by Historic Theatre Group LLC, BLLiquor, LIC76294",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2027-00013",
+      "matterId": null,
+      "matterType": "Action",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2027-00013",
+      "votes": []
+    },
+    {
+      "id": "lims-minneapolis-fileitem-3236-0",
+      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2027-01-05T13:30:00",
+      "sequence": null,
+      "agendaNumber": null,
+      "title": "Red Sea Bar & Restaurant, 320   CEDAR AVE S Minneapolis, MN, (Ward 6) submitted by HRS Enterprises Inc, BLLiquor, LIC76246",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2027-00013",
+      "matterId": null,
+      "matterType": "Action",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2027-00013",
+      "votes": []
+    },
+    {
+      "id": "lims-minneapolis-fileitem-3237-0",
+      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2027-01-05T13:30:00",
+      "sequence": null,
+      "agendaNumber": null,
+      "title": "Rick's Cabaret, 300   3RD ST S Minneapolis, MN, (Ward 3) submitted by RCI Entertainment (Minnesota) Inc, BLLiquor, LIC80065",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2027-00013",
+      "matterId": null,
+      "matterType": "Action",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2027-00013",
+      "votes": []
+    },
+    {
+      "id": "lims-minneapolis-fileitem-3238-0",
+      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2027-01-05T13:30:00",
+      "sequence": null,
+      "agendaNumber": null,
+      "title": "Spice & Tonic, 903   WASHINGTON AVE S Minneapolis, MN, (Ward 3) submitted by India Kitchen LLC, BLLiquor, LIC396852",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2027-00013",
+      "matterId": null,
+      "matterType": "Action",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2027-00013",
+      "votes": []
+    },
+    {
+      "id": "lims-minneapolis-fileitem-3239-0",
+      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2027-01-05T13:30:00",
+      "sequence": null,
+      "agendaNumber": null,
+      "title": "State Theatre, 805   HENNEPIN AVE   Minneapolis, MN, (Ward 7) submitted by Historic Theatre Group LLC, BLLiquor, LIC79883",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2027-00013",
+      "matterId": null,
+      "matterType": "Action",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2027-00013",
+      "votes": []
+    },
+    {
+      "id": "lims-minneapolis-fileitem-3240-0",
+      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2027-01-05T13:30:00",
+      "sequence": null,
+      "agendaNumber": null,
+      "title": "Surdyk's Liquor, 303   HENNEPIN AVE E Minneapolis, MN, (Ward 3) submitted by Surdyk's Liquor Inc, BLLiqOff, LIC53900",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2027-00013",
+      "matterId": null,
+      "matterType": "Action",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2027-00013",
+      "votes": []
+    },
+    {
+      "id": "lims-minneapolis-fileitem-3241-0",
+      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2027-01-05T13:30:00",
+      "sequence": null,
+      "agendaNumber": null,
+      "title": "The Fillmore, 525   5TH ST N Minneapolis, MN, (Ward 5) submitted by Fillmore Minneapolis Corporation, BLLiquor, LIC359952",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2027-00013",
+      "matterId": null,
+      "matterType": "Action",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2027-00013",
+      "votes": []
+    },
+    {
+      "id": "lims-minneapolis-fileitem-3242-0",
+      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2027-01-05T13:30:00",
+      "sequence": null,
+      "agendaNumber": null,
+      "title": "The Local - An Epicurean Cafe and Pub, 931   NICOLLET MALL     Minneapolis, MN, (Ward 7) submitted by The Local - An Epicurean Cafe and Pub LLC, BLLiquor, LIC78888",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2027-00013",
+      "matterId": null,
+      "matterType": "Action",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2027-00013",
+      "votes": []
+    },
+    {
+      "id": "lims-minneapolis-fileitem-3243-0",
+      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2027-01-05T13:30:00",
+      "sequence": null,
+      "agendaNumber": null,
+      "title": "The Saloon, 830   HENNEPIN AVE   Minneapolis, MN, (Ward 7) submitted by Ampa Inc, BLLiquor, LIC76559",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2027-00013",
+      "matterId": null,
+      "matterType": "Action",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2027-00013",
+      "votes": []
+    },
+    {
+      "id": "lims-minneapolis-fileitem-3244-0",
+      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2027-01-05T13:30:00",
+      "sequence": null,
+      "agendaNumber": null,
+      "title": "Trader Joe's, 721   WASHINGTON AVE S Minneapolis, MN, (Ward 3) submitted by Trader Joe's East Inc., BLLiqOff, LIC54114",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2027-00013",
+      "matterId": null,
+      "matterType": "Action",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2027-00013",
+      "votes": []
+    },
+    {
+      "id": "lims-minneapolis-fileitem-3245-0",
+      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2027-01-05T13:30:00",
+      "sequence": null,
+      "agendaNumber": null,
+      "title": "UTEPILS BREWING, 225   THOMAS AVE N  ,, (Ward 5) submitted by UTEPILS INVESTMENTS LLC, BLBrewery, LIC344420",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2027-00013",
+      "matterId": null,
+      "matterType": "Action",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2027-00013",
+      "votes": []
+    },
+    {
+      "id": "lims-minneapolis-fileitem-3246-0",
+      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2027-01-05T13:30:00",
+      "sequence": null,
+      "agendaNumber": null,
+      "title": "Utepils Brewing Co, 225   THOMAS AVE N  ,, (Ward 5) submitted by UTEPILS INVESTMENTS LLC, BLBrewery, LIC344403",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2027-00013",
+      "matterId": null,
+      "matterType": "Action",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2027-00013",
+      "votes": []
+    },
+    {
+      "id": "lims-minneapolis-fileitem-3247-0",
+      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2027-01-05T13:30:00",
+      "sequence": null,
+      "agendaNumber": null,
+      "title": "Varsity Theatre, 1308   4TH ST SE Minneapolis, MN, (Ward 3) submitted by HOB Varsity Corp, BLLiquor, LIC360893",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2027-00013",
+      "matterId": null,
+      "matterType": "Action",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2027-00013",
+      "votes": []
+    },
+    {
+      "id": "lims-minneapolis-fileitem-3248-0",
+      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2027-01-05T13:30:00",
+      "sequence": null,
+      "agendaNumber": null,
+      "title": "Waterbury, 3012   EXCELSIOR BLVD   Minneapolis, MN, (Ward 13) submitted by Elevage Management Group LLC, BLLiquor, LIC412853",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2027-00013",
+      "matterId": null,
+      "matterType": "Action",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2027-00013",
+      "votes": []
+    },
+    {
+      "id": "lims-minneapolis-fileitem-3249-0",
+      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2027-01-05T13:30:00",
+      "sequence": null,
+      "agendaNumber": null,
+      "title": "Bina's, 1404   QUINCY ST NE Minneapolis, MN, (Ward 1) submitted by The Quincy NE LLC, BLLiquor, LIC412060",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2027-00013",
+      "matterId": null,
+      "matterType": "Action",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2027-00013",
+      "votes": []
+    },
+    {
+      "id": "lims-minneapolis-fileitem-3250-0",
+      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2027-01-05T13:30:00",
+      "sequence": null,
+      "agendaNumber": null,
+      "title": "Butcher Salt, 208   29TH AVE N Minneapolis, MN, (Ward 5) submitted by Lunch and Lilly Inc, BLLiquor, LIC385967",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2027-00013",
+      "matterId": null,
+      "matterType": "Action",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2027-00013",
+      "votes": []
+    },
+    {
+      "id": "lims-minneapolis-fileitem-3251-0",
+      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2027-01-05T13:30:00",
+      "sequence": null,
+      "agendaNumber": null,
+      "title": "Conga Latin Bistro, 501   HENNEPIN AVE E Minneapolis, MN, (Ward 3) submitted by Conga Corporation, BLLiquor, LIC79516",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2027-00013",
+      "matterId": null,
+      "matterType": "Action",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2027-00013",
+      "votes": []
+    },
+    {
+      "id": "lims-minneapolis-fileitem-3252-0",
+      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2027-01-05T13:30:00",
+      "sequence": null,
+      "agendaNumber": null,
+      "title": "Cork Dork Wine Co, 4703   CEDAR AVE S Minneapolis, MN, (Ward 12) submitted by Cork Dork Wine Co LLC, BLLiqOff, LIC54012",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2027-00013",
+      "matterId": null,
+      "matterType": "Action",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2027-00013",
+      "votes": []
+    },
+    {
+      "id": "lims-minneapolis-fileitem-3253-0",
+      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2027-01-05T13:30:00",
+      "sequence": null,
+      "agendaNumber": null,
+      "title": "Galapagos Bar & Grill, 3508   LAKE ST E Minneapolis, MN, (Ward 2) submitted by Galapagos Bar & Grill LLC, BLLiquor, LIC391744",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2027-00013",
+      "matterId": null,
+      "matterType": "Action",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2027-00013",
+      "votes": []
+    },
+    {
+      "id": "lims-minneapolis-fileitem-3254-0",
+      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2027-01-05T13:30:00",
+      "sequence": null,
+      "agendaNumber": null,
+      "title": "Kieran's Irish Pub First Avenue, 600   HENNEPIN AVE   Minneapolis, MN, (Ward 3) submitted by Kieran's Irish Pub First Avenue LLC, BLLiquor, LIC76376",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2027-00013",
+      "matterId": null,
+      "matterType": "Action",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2027-00013",
+      "votes": []
+    },
+    {
+      "id": "lims-minneapolis-fileitem-3255-0",
+      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2027-01-05T13:30:00",
+      "sequence": null,
+      "agendaNumber": null,
+      "title": "Kowalski's Uptown Market, 2440   HENNEPIN AVE   Minneapolis, MN, (Ward 7) submitted by Kowalski's Uptown Markets, Inc., BLLiqOff, LIC53994",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2027-00013",
+      "matterId": null,
+      "matterType": "Action",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2027-00013",
+      "votes": []
+    },
+    {
+      "id": "lims-minneapolis-fileitem-3256-0",
+      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2027-01-05T13:30:00",
+      "sequence": null,
+      "agendaNumber": null,
+      "title": "Last Call, 26   5TH ST N Minneapolis, MN, (Ward 3) submitted by BW Entertainment LLC, BLLiquor, LIC79051",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2027-00013",
+      "matterId": null,
+      "matterType": "Action",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2027-00013",
+      "votes": []
+    },
+    {
+      "id": "lims-minneapolis-fileitem-3257-0",
+      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2027-01-05T13:30:00",
+      "sequence": null,
+      "agendaNumber": null,
+      "title": "Mintahoe Catering & Events, 711   15TH AVE NE Minneapolis, MN, (Ward 1) submitted by Mintahoe Inc, BLLiquor, LIC402502",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2027-00013",
+      "matterId": null,
+      "matterType": "Action",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2027-00013",
+      "votes": []
+    },
+    {
+      "id": "lims-minneapolis-fileitem-3258-0",
+      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2027-01-05T13:30:00",
+      "sequence": null,
+      "agendaNumber": null,
+      "title": "noa, 77   7TH ST S Minneapolis, MN, (Ward 7) submitted by Infuse IDS LLC, BLLiquor, LIC397026",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2027-00013",
+      "matterId": null,
+      "matterType": "Action",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2027-00013",
+      "votes": []
+    },
+    {
+      "id": "lims-minneapolis-fileitem-3259-0",
+      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2027-01-05T13:30:00",
+      "sequence": null,
+      "agendaNumber": null,
+      "title": "Red Wagon Pizza, 5416   PENN AVE S Minneapolis, MN, (Ward 13) submitted by Red Wagon Pizza Company, BLLiquor, LIC375684",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2027-00013",
+      "matterId": null,
+      "matterType": "Action",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2027-00013",
+      "votes": []
+    },
+    {
+      "id": "lims-minneapolis-fileitem-3260-0",
+      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2027-01-05T13:30:00",
+      "sequence": null,
+      "agendaNumber": null,
+      "title": "Terminal Bar, 409   HENNEPIN AVE E Minneapolis, MN, (Ward 3) submitted by Terminal Bar LLC, BLLiquor, LIC107999",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2027-00013",
+      "matterId": null,
+      "matterType": "Action",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2027-00013",
+      "votes": []
+    },
+    {
+      "id": "lims-minneapolis-fileitem-3261-0",
+      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2027-01-05T13:30:00",
+      "sequence": null,
+      "agendaNumber": null,
+      "title": "The Hi-Lo Diner, 4020   LAKE ST E Minneapolis, MN, (Ward 2) submitted by Cock-a-doodle Moo LLC, BLLiquor, LIC79554",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2027-00013",
+      "matterId": null,
+      "matterType": "Action",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2027-00013",
+      "votes": []
+    },
+    {
+      "id": "lims-minneapolis-fileitem-3262-0",
+      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2027-01-05T13:30:00",
+      "sequence": null,
+      "agendaNumber": null,
+      "title": "Vanquish, 315   1ST AVE N Minneapolis, MN, (Ward 3) submitted by Urban Entertainment LLC, BLLiquor, LIC373784",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2027-00013",
+      "matterId": null,
+      "matterType": "Action",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2027-00013",
+      "votes": []
+    },
+    {
+      "id": "lims-minneapolis-fileitem-3263-0",
+      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2027-01-05T13:30:00",
+      "sequence": null,
+      "agendaNumber": null,
+      "title": "Berlin, 204   1ST ST N Minneapolis, MN, (Ward 3) submitted by Berlin Music Bar LLC, BLLiquor, LIC411811",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2027-00013",
+      "matterId": null,
+      "matterType": "Action",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2027-00013",
+      "votes": []
+    },
+    {
+      "id": "lims-minneapolis-fileitem-3264-0",
+      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2027-01-05T13:30:00",
+      "sequence": null,
+      "agendaNumber": null,
+      "title": "Fulton Brewing Company, 414   6TH AVE N Minneapolis, MN, (Ward 5) submitted by Fulton LLC, BLBrewery, LIC402091",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2027-00013",
+      "matterId": null,
+      "matterType": "Action",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2027-00013",
+      "votes": []
+    },
+    {
+      "id": "lims-minneapolis-fileitem-3265-0",
+      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2027-01-05T13:30:00",
+      "sequence": null,
+      "agendaNumber": null,
+      "title": "Hyatt Regency Minneapolis, 1300   NICOLLET MALL     Minneapolis, MN, (Ward 7) submitted by Hyatt Corporation, BLLiqOff, LIC53981",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2027-00013",
+      "matterId": null,
+      "matterType": "Action",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2027-00013",
+      "votes": []
+    },
+    {
+      "id": "lims-minneapolis-fileitem-3266-0",
+      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2027-01-05T13:30:00",
+      "sequence": null,
+      "agendaNumber": null,
+      "title": "Hyatt Regency Minneapolis, 1300   NICOLLET MALL     Minneapolis, MN, (Ward 7) submitted by Hyatt Corporation, BLLiquor, LIC78132",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2027-00013",
+      "matterId": null,
+      "matterType": "Action",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2027-00013",
+      "votes": []
+    },
+    {
+      "id": "lims-minneapolis-fileitem-3267-0",
+      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2027-01-05T13:30:00",
+      "sequence": null,
+      "agendaNumber": null,
+      "title": "Modist Brewing Co, 505   3RD ST N Minneapolis, MN, (Ward 3) submitted by Modist Brewing LLC, BLBrewery, LIC107773",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2027-00013",
+      "matterId": null,
+      "matterType": "Action",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2027-00013",
+      "votes": []
+    },
+    {
+      "id": "lims-minneapolis-fileitem-3268-0",
+      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2027-01-05T13:30:00",
+      "sequence": null,
+      "agendaNumber": null,
+      "title": "The Bulldog Restaurant, 2549   LYNDALE AVE S Minneapolis, MN, (Ward 10) submitted by The Bulldog Restaurant Inc, BLLiquor, LIC79897",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2027-00013",
+      "matterId": null,
+      "matterType": "Action",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2027-00013",
+      "votes": []
+    },
+    {
+      "id": "lims-minneapolis-fileitem-3269-0",
+      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2027-01-05T13:30:00",
+      "sequence": null,
+      "agendaNumber": null,
+      "title": "W Minneapolis - The Foshay, 821   MARQUETTE AVE   Minneapolis, MN, (Ward 7) submitted by WMN TRS Foshay LLC, BLLiquor, LIC79327",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2027-00013",
+      "matterId": null,
+      "matterType": "Action",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2027-00013",
+      "votes": []
+    },
+    {
+      "id": "lims-minneapolis-fileitem-3270-0",
+      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2027-01-05T13:30:00",
+      "sequence": null,
+      "agendaNumber": null,
+      "title": "Black Sheep Coal Fired Pizza, 600   WASHINGTON AVE N Minneapolis, MN, (Ward 3) submitted by Black Sheep Coal Fired Pizza LLC, BLLiquor, LIC76423",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2027-00013",
+      "matterId": null,
+      "matterType": "Action",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2027-00013",
+      "votes": []
+    },
+    {
+      "id": "lims-minneapolis-fileitem-3271-0",
+      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2027-01-05T13:30:00",
+      "sequence": null,
+      "agendaNumber": null,
+      "title": "Bottle House Wine & Spirits, 150   2ND AVE S Minneapolis, MN, (Ward 3) submitted by Abraham and Ghide Inc, BLLiqOff, LIC374835",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2027-00013",
+      "matterId": null,
+      "matterType": "Action",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2027-00013",
+      "votes": []
+    },
+    {
+      "id": "lims-minneapolis-fileitem-3272-0",
+      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2027-01-05T13:30:00",
+      "sequence": null,
+      "agendaNumber": null,
+      "title": "Gay 90'S, 400   HENNEPIN AVE   Minneapolis, MN, (Ward 3) submitted by 90's Minneapolis LLC, BLLiquor, LIC80520",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2027-00013",
+      "matterId": null,
+      "matterType": "Action",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2027-00013",
+      "votes": []
+    },
+    {
+      "id": "lims-minneapolis-fileitem-3273-0",
+      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2027-01-05T13:30:00",
+      "sequence": null,
+      "agendaNumber": null,
+      "title": "Glass House, 145   HOLDEN ST N Minneapolis, MN, (Ward 5) submitted by Parallel LLC, BLLiquor, LIC351423",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2027-00013",
+      "matterId": null,
+      "matterType": "Action",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2027-00013",
+      "votes": []
+    },
+    {
+      "id": "lims-minneapolis-fileitem-3274-0",
+      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2027-01-05T13:30:00",
+      "sequence": null,
+      "agendaNumber": null,
+      "title": "Kiku Bistro, 2819   HENNEPIN AVE   Minneapolis, MN, (Ward 10) submitted by Mt Fuji Restaurant of NY II LLC, BLLiquor, LIC80319",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2027-00013",
+      "matterId": null,
+      "matterType": "Action",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2027-00013",
+      "votes": []
+    },
+    {
+      "id": "lims-minneapolis-fileitem-3275-0",
+      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2027-01-05T13:30:00",
+      "sequence": null,
+      "agendaNumber": null,
+      "title": "Merlins Rest Pub, 3601   LAKE ST E Minneapolis, MN, (Ward 2) submitted by Merlins Rest LLC, BLLiquor, LIC75924",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2027-00013",
+      "matterId": null,
+      "matterType": "Action",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2027-00013",
+      "votes": []
+    },
+    {
+      "id": "lims-minneapolis-fileitem-3276-0",
+      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2027-01-05T13:30:00",
+      "sequence": null,
+      "agendaNumber": null,
+      "title": "Modist Brewing Co, 505   3RD ST N Minneapolis, MN, (Ward 3) submitted by Modist Brewing LLC, BLBrewery, LIC337741",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2027-00013",
+      "matterId": null,
+      "matterType": "Action",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2027-00013",
+      "votes": []
+    },
+    {
+      "id": "lims-minneapolis-fileitem-3277-0",
+      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2027-01-05T13:30:00",
+      "sequence": null,
+      "agendaNumber": null,
+      "title": "Orale Mexican Eats, 5447   NICOLLET AVE   Minneapolis, MN, (Ward 11) submitted by Diamond Lake MB LLP, BLLiquor, LIC391759",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2027-00013",
+      "matterId": null,
+      "matterType": "Action",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2027-00013",
+      "votes": []
+    },
+    {
+      "id": "lims-minneapolis-fileitem-3278-0",
+      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2027-01-05T13:30:00",
+      "sequence": null,
+      "agendaNumber": null,
+      "title": "Smack Shack, 603   WASHINGTON AVE N Minneapolis, MN, (Ward 3) submitted by Bright Red Group LLC, BLLiquor, LIC77960",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2027-00013",
+      "matterId": null,
+      "matterType": "Action",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2027-00013",
+      "votes": []
+    },
+    {
+      "id": "lims-minneapolis-fileitem-3279-0",
+      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2027-01-05T13:30:00",
+      "sequence": null,
+      "agendaNumber": null,
+      "title": "Broken Clock Brewing Cooperative, 1712   MARSHALL ST NE Minneapolis, MN, (Ward 3) submitted by Broken Clock Brewing Cooperative, BLBrewery, LIC405061",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2027-00013",
+      "matterId": null,
+      "matterType": "Action",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2027-00013",
+      "votes": []
+    },
+    {
+      "id": "lims-minneapolis-fileitem-3280-0",
+      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2027-01-05T13:30:00",
+      "sequence": null,
+      "agendaNumber": null,
+      "title": "Broken Clock Brewing Cooperative, 1712   MARSHALL ST NE Minneapolis, MN, (Ward 3) submitted by Broken Clock Brewing Cooperative, BLBrewery, LIC406220",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2027-00013",
+      "matterId": null,
+      "matterType": "Action",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2027-00013",
+      "votes": []
+    },
+    {
+      "id": "lims-minneapolis-fileitem-3281-0",
+      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2027-01-05T13:30:00",
+      "sequence": null,
+      "agendaNumber": null,
+      "title": "D'Amico Hospitality at Machine Shop, 300   2ND ST SE Minneapolis, MN, (Ward 3) submitted by D'Amico Catering LLC, BLLiquor, LIC428541",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2027-00013",
+      "matterId": null,
+      "matterType": "Action",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2027-00013",
+      "votes": []
+    },
+    {
+      "id": "lims-minneapolis-fileitem-3282-0",
+      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2027-01-05T13:30:00",
+      "sequence": null,
+      "agendaNumber": null,
+      "title": "Gia, 5555   XERXES AVE S Minneapolis, MN, (Ward 13) submitted by Gia, LLC, BLLiquor, LIC411813",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2027-00013",
+      "matterId": null,
+      "matterType": "Action",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2027-00013",
+      "votes": []
+    },
+    {
+      "id": "lims-minneapolis-fileitem-3283-0",
+      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2027-01-05T13:30:00",
+      "sequence": null,
+      "agendaNumber": null,
+      "title": "IE by Travail, 4728   CEDAR AVE S Minneapolis, MN, (Ward 11) submitted by Lowry Scoops LLC, BLLiquor, LIC419459",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2027-00013",
+      "matterId": null,
+      "matterType": "Action",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2027-00013",
+      "votes": []
+    },
+    {
+      "id": "lims-minneapolis-fileitem-3284-0",
+      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2027-01-05T13:30:00",
+      "sequence": null,
+      "agendaNumber": null,
+      "title": "Leaning Tower of Pizza, 2324   LYNDALE AVE S Minneapolis, MN, (Ward 10) submitted by LTP LLC, BLLiquor, LIC397380",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2027-00013",
+      "matterId": null,
+      "matterType": "Action",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2027-00013",
+      "votes": []
+    },
+    {
+      "id": "lims-minneapolis-fileitem-3285-0",
+      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2027-01-05T13:30:00",
+      "sequence": null,
+      "agendaNumber": null,
+      "title": "Legendary Spice, 317   HURON BLVD SE Minneapolis, MN, (Ward 2) submitted by Legendary Spice LLC, BLLiquor, LIC107938",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2027-00013",
+      "matterId": null,
+      "matterType": "Action",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2027-00013",
+      "votes": []
+    },
+    {
+      "id": "lims-minneapolis-fileitem-3286-0",
+      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2027-01-05T13:30:00",
+      "sequence": null,
+      "agendaNumber": null,
+      "title": "MN Youth Athletics Services, 305   5TH AVE N Minneapolis, MN, (Ward 3) submitted by MN Youth Athletics Services, BLGeneral, LIC406054",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2027-00013",
+      "matterId": null,
+      "matterType": "Action",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2027-00013",
+      "votes": []
+    },
+    {
+      "id": "lims-minneapolis-fileitem-3287-0",
+      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2027-01-05T13:30:00",
+      "sequence": null,
+      "agendaNumber": null,
+      "title": "Ombibulous, 949   HENNEPIN AVE E Minneapolis, MN, (Ward 3) submitted by OmbiMpls LLC, BLLiqOff, LIC404839",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2027-00013",
+      "matterId": null,
+      "matterType": "Action",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2027-00013",
+      "votes": []
+    },
+    {
+      "id": "lims-minneapolis-fileitem-3288-0",
+      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2027-01-05T13:30:00",
+      "sequence": null,
+      "agendaNumber": null,
+      "title": "Picnic, 4307   UPTON AVE S Minneapolis, MN, (Ward 13) submitted by Picnic LLC, BLLiquor, LIC412284",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2027-00013",
+      "matterId": null,
+      "matterType": "Action",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2027-00013",
+      "votes": []
+    },
+    {
+      "id": "lims-minneapolis-fileitem-3289-0",
+      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2027-01-05T13:30:00",
+      "sequence": null,
+      "agendaNumber": null,
+      "title": "St. Genevieve, 5003   BRYANT AVE S Minneapolis, MN, (Ward 13) submitted by Frenchie LLC, BLLiquor, LIC375691",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2027-00013",
+      "matterId": null,
+      "matterType": "Action",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2027-00013",
+      "votes": []
+    },
+    {
+      "id": "lims-minneapolis-fileitem-3290-0",
+      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2027-01-05T13:30:00",
+      "sequence": null,
+      "agendaNumber": null,
+      "title": "THE ALIVENESS PROJECT, 990   CENTRAL AVE NE Minneapolis, MN,  submitted by THE ALIVENESS PROJECT INC, BLGeneral, LIC397368",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2027-00013",
+      "matterId": null,
+      "matterType": "Action",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2027-00013",
+      "votes": []
+    },
+    {
+      "id": "lims-minneapolis-fileitem-3291-0",
+      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2027-01-05T13:30:00",
+      "sequence": null,
+      "agendaNumber": null,
+      "title": "Tilia, 2726   43RD ST W Minneapolis, MN, (Ward 13) submitted by Tilia LLC, BLLiquor, LIC375700",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2027-00013",
+      "matterId": null,
+      "matterType": "Action",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2027-00013",
+      "votes": []
+    },
+    {
+      "id": "lims-minneapolis-fileitem-3292-0",
+      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2027-01-05T13:30:00",
+      "sequence": null,
+      "agendaNumber": null,
+      "title": "Babii Cajun, 1221   LAKE ST W Minneapolis, MN, (Ward 10) submitted by Babii Doll LLC, BLLiquor, LIC427842",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2027-00013",
+      "matterId": null,
+      "matterType": "Action",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2027-00013",
+      "votes": []
+    },
+    {
+      "id": "lims-minneapolis-fileitem-3293-0",
+      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2027-01-05T13:30:00",
+      "sequence": null,
+      "agendaNumber": null,
+      "title": "Norseman Distillery, 451   TAFT ST NE Minneapolis, MN, (Ward 1) submitted by Norseman Distillery LLC, BLDistill, LIC107243",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2027-00013",
+      "matterId": null,
+      "matterType": "Action",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2027-00013",
+      "votes": []
+    },
+    {
+      "id": "lims-minneapolis-fileitem-3294-0",
+      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2027-01-05T13:30:00",
+      "sequence": null,
+      "agendaNumber": null,
+      "title": "Norseman Distillery, 451   TAFT ST NE Minneapolis, MN, (Ward 1) submitted by Norseman Distillery LLC, BLDistill, LIC107276",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2027-00013",
+      "matterId": null,
+      "matterType": "Action",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2027-00013",
+      "votes": []
+    },
+    {
+      "id": "lims-minneapolis-fileitem-3295-0",
+      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2027-01-05T13:30:00",
+      "sequence": null,
+      "agendaNumber": null,
+      "title": "The Bulldog Downtown, 1111   HENNEPIN AVE   Minneapolis, MN, (Ward 7) submitted by The Bulldog Downtown Inc, BLLiquor, LIC79153",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2027-00013",
+      "matterId": null,
+      "matterType": "Action",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2027-00013",
+      "votes": []
+    },
+    {
+      "id": "lims-minneapolis-fileitem-3296-0",
+      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2027-01-05T13:30:00",
+      "sequence": null,
+      "agendaNumber": null,
+      "title": "Elk's Lounge, 1614   PLYMOUTH AVE N Minneapolis, MN, (Ward 5) submitted by Ames Lodge #106, BLLiquor, LIC80410",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2027-00013",
+      "matterId": null,
+      "matterType": "Action",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2027-00013",
+      "votes": []
+    },
+    {
+      "id": "lims-minneapolis-fileitem-3297-0",
+      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2027-01-05T13:30:00",
+      "sequence": null,
+      "agendaNumber": null,
+      "title": "Hoban Korean BBQ, 2939   HENNEPIN AVE   Minneapolis, MN, (Ward 10) submitted by Hoban Korean BBQ LLC, BLLiquor, LIC75944",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2027-00013",
+      "matterId": null,
+      "matterType": "Action",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2027-00013",
+      "votes": []
+    },
+    {
+      "id": "lims-minneapolis-fileitem-3298-0",
+      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2027-01-05T13:30:00",
+      "sequence": null,
+      "agendaNumber": null,
+      "title": "Target T3200, 1329   5TH ST SE Minneapolis, MN, (Ward 3) submitted by TARGET CORPORATION, BLBeerOff, LIC74839",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2027-00013",
+      "matterId": null,
+      "matterType": "Action",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2027-00013",
+      "votes": []
+    },
+    {
+      "id": "lims-minneapolis-fileitem-3299-0",
+      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2027-01-05T13:30:00",
+      "sequence": null,
+      "agendaNumber": null,
+      "title": "MN Youth Athletic Services, 207   WASHINGTON AVE N Minneapolis, MN, (Ward 3) submitted by MN Youth Athletic Services Inc, BLGeneral, LIC436087",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2027-00014",
+      "matterId": null,
+      "matterType": "Action",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2027-00014",
+      "votes": []
+    },
+    {
+      "id": "lims-minneapolis-fileitem-3300-0",
+      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2027-01-05T13:30:00",
+      "sequence": null,
+      "agendaNumber": null,
+      "title": "VFW POST 246, 2916   LYNDALE AVE S Minneapolis, MN,  submitted by VFW POST 246, BLGeneral, LIC66382",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2027-00015",
+      "matterId": null,
+      "matterType": "Action",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2027-00015",
+      "votes": []
+    },
+    {
+      "id": "lims-minneapolis-fileitem-3301-0",
+      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2027-01-05T13:30:00",
+      "sequence": null,
+      "agendaNumber": null,
+      "title": "Setting a public hearing for January 19, 2027, to consider the following appointments to the City Planning Commission: Christopher Meyer, Seat 6, Ward 3; and Steven Bugge, Seat 5, Ward 11.",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2027-00016",
+      "matterId": null,
+      "matterType": "Action",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2027-00016",
+      "votes": []
+    },
+    {
+      "id": "lims-minneapolis-fileitem-3302-0",
+      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2027-01-05T13:30:00",
+      "sequence": null,
+      "agendaNumber": null,
+      "title": "Bona Fide, 6031   PILLSBURY AVE   Minneapolis, MN, (Ward 11) submitted by Honey Dog LLC, BLBrewery, LIC432935",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2027-00017",
+      "matterId": null,
+      "matterType": "Action",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2027-00017",
+      "votes": []
+    },
+    {
+      "id": "lims-minneapolis-fileitem-3303-0",
+      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2027-01-05T13:30:00",
+      "sequence": null,
+      "agendaNumber": null,
+      "title": "Bona Fide, 6031   PILLSBURY AVE   Minneapolis, MN, (Ward 3) submitted by Honey Dog LLC, BLLiquor, LIC432932",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2027-00017",
+      "matterId": null,
+      "matterType": "Action",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2027-00017",
+      "votes": []
+    },
+    {
+      "id": "lims-minneapolis-fileitem-3304-0",
+      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2027-01-05T13:30:00",
+      "sequence": null,
+      "agendaNumber": null,
+      "title": "The Quinlan Room, 81   9TH ST S Minneapolis, MN, (Ward 7) submitted by Dakota Cooks LLC, BLEnter, LIC429921",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2027-00021",
+      "matterId": null,
+      "matterType": "Action",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2027-00021",
+      "votes": []
+    },
+    {
+      "id": "lims-minneapolis-fileitem-3305-0",
+      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2027-01-05T13:30:00",
+      "sequence": null,
+      "agendaNumber": null,
+      "title": "Kirk's Cafe, 1830   GLENWOOD AVE   Minneapolis, MN, (Ward 5) submitted by Kirk's Cafe LLC, BLLiquor, LIC430280",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2027-00022",
+      "matterId": null,
+      "matterType": "Action",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2027-00022",
+      "votes": []
+    },
+    {
+      "id": "lims-minneapolis-fileitem-3306-0",
+      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2027-01-05T13:30:00",
+      "sequence": null,
+      "agendaNumber": null,
+      "title": "Los Campeones Gym, 1324   QUINCY ST NE Minneapolis, MN, (Ward 1) submitted by Los Campeones NE LLC, BLGeneral, LIC435125",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2027-00023",
+      "matterId": null,
+      "matterType": "Action",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2027-00023",
+      "votes": []
+    },
+    {
+      "id": "lims-minneapolis-fileitem-3307-0",
+      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2027-01-05T13:30:00",
+      "sequence": null,
+      "agendaNumber": null,
+      "title": "Lake&Sky Coffee Co, 3348   HENNEPIN AVE   Minneapolis, MN, (Ward 10) submitted by Lake&Sky Coffee Company LLC, BLLiquor, LIC435660",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2027-00025",
+      "matterId": null,
+      "matterType": "Action",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2027-00025",
+      "votes": []
+    },
+    {
+      "id": "lims-minneapolis-fileitem-3308-0",
+      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2027-01-05T13:30:00",
+      "sequence": null,
+      "agendaNumber": null,
+      "title": "Lake&Sky Coffee Co, 3348   HENNEPIN AVE   Minneapolis, MN, (Ward 10) submitted by Lake&Sky Coffee Company LLC, BLFood, LIC435661",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2027-00025",
+      "matterId": null,
+      "matterType": "Action",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2027-00025",
+      "votes": []
+    },
+    {
+      "id": "lims-minneapolis-fileitem-3309-0",
+      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2027-01-05T13:30:00",
+      "sequence": null,
+      "agendaNumber": null,
+      "title": "Considering the revocation of the Tobacco Dealerand Gasoline Filling Station license for Full Stop,1818 Lowry Ave N (Ward 4), held by YHMH LLC.",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2027-00026",
+      "matterId": null,
+      "matterType": "Action",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2027-00026",
+      "votes": []
+    },
+    {
+      "id": "lims-minneapolis-fileitem-3310-0",
+      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2027-01-05T13:30:00",
+      "sequence": null,
+      "agendaNumber": null,
+      "title": "Considering the adoption of the Administrative Hearing Officer’s Findings and Conclusions.",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2027-00026",
+      "matterId": null,
+      "matterType": "Action",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2027-00026",
+      "votes": []
+    },
+    {
+      "id": "lims-minneapolis-fileitem-3311-0",
+      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2027-01-05T13:30:00",
+      "sequence": null,
+      "agendaNumber": null,
+      "title": "Approving changes to the unit affordability mix of the Grain Exchange Conversion project,located at 301 4th Ave S and 400 4th St S.",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2027-00035",
+      "matterId": null,
+      "matterType": "Action",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2027-00035",
+      "votes": []
+    },
+    {
+      "id": "lims-minneapolis-fileitem-3312-0",
+      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2027-01-05T13:30:00",
+      "sequence": null,
+      "agendaNumber": null,
+      "title": "Considering an appeal submitted by Burga & Sherman regarding the decision of the City Planning Commission approving the conditional use permit and site plan review application (PLAN22435) establishing a communications exchange use within the existing structure for the property located at 110 N5th Street.",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2027-00038",
+      "matterId": null,
+      "matterType": "Action",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2027-00038",
+      "votes": []
+    },
+    {
+      "id": "lims-minneapolis-fileitem-3313-0",
+      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2027-01-05T13:30:00",
+      "sequence": null,
+      "agendaNumber": null,
+      "title": "Authorizing the write off of uncollectable Two Percent Loan Program debt forR&C R Feeding, located at 2700 University Ave SE, in the amount of $62,367.25.",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2027-00041",
+      "matterId": null,
+      "matterType": "Action",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2027-00041",
+      "votes": []
+    },
+    {
+      "id": "lims-minneapolis-fileitem-3314-0",
+      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2027-01-05T13:30:00",
+      "sequence": null,
+      "agendaNumber": null,
+      "title": "Authorizing the write off of uncollectable Two Percent Loan Program debt for Royal Foundry Craft Spirits Corporation, located at241Fremont Ave N, in the amount of $59,367.36.",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2027-00041",
+      "matterId": null,
+      "matterType": "Action",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2027-00041",
+      "votes": []
+    },
+    {
+      "id": "lims-minneapolis-fileitem-3315-0",
+      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2027-01-05T13:30:00",
+      "sequence": null,
+      "agendaNumber": null,
+      "title": "Authorizing the write off of uncollectable Two Percent Loan Program debt for Funky Grits Flagship LLC, located at 805 E 38th St, in the amount of $65,371.37.",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2027-00041",
+      "matterId": null,
+      "matterType": "Action",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2027-00041",
+      "votes": []
+    },
+    {
+      "id": "lims-minneapolis-fileitem-3316-0",
+      "meeting_id": "lims-minneapolis-meeting-business-housing-zoning-committee-2027-01-05T13:30:00",
+      "sequence": null,
+      "agendaNumber": null,
+      "title": "Authorizing the write off of uncollectable Two Percent Loan Program debt for Meseret Market, LLC located at 3867 Minnehaha Ave, in the amount of $64,698.03.",
+      "isConsent": false,
+      "actionName": "Scheduled",
+      "passedFlagName": "Failed",
+      "matterFile": "2027-00041",
+      "matterId": null,
+      "matterType": "Action",
+      "fileUrl": "https://lims.minneapolismn.gov/File/2027-00041",
+      "votes": []
+    },
+    {
+      "id": "lims-minneapolis-fileitem-3317-0",
       "meeting_id": "lims-minneapolis-meeting-enterprise-labor-relations-committee-2027-01-04T13:30:00",
       "sequence": null,
       "agendaNumber": null,
@@ -12610,7 +14591,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-3191-0",
+      "id": "lims-minneapolis-fileitem-3318-0",
       "meeting_id": "lims-minneapolis-meeting-enterprise-labor-relations-committee-2027-01-04T13:30:00",
       "sequence": null,
       "agendaNumber": null,
@@ -12625,7 +14606,7 @@
       "votes": []
     },
     {
-      "id": "lims-minneapolis-fileitem-3192-0",
+      "id": "lims-minneapolis-fileitem-3319-0",
       "meeting_id": "lims-minneapolis-meeting-enterprise-labor-relations-committee-2027-01-04T13:30:00",
       "sequence": null,
       "agendaNumber": null,
@@ -12642,19 +14623,34 @@
   ],
   "diff": {
     "addedIds": [
-      "lims-minneapolis-meeting-business-housing-zoning-committee-2027-03-30T13:30:00",
-      "lims-minneapolis-meeting-heritage-preservation-commission-2027-03-30T16:30:00"
+      "lims-minneapolis-meeting-community-commission-on-police-oversight-2027-01-04T18:00:00",
+      "lims-minneapolis-meeting-public-health-safety-equity-2027-03-31T13:30:00"
     ],
     "removedIds": [
-      "lims-minneapolis-meeting-committee-of-the-whole-2026-12-15T13:30:00",
-      "lims-minneapolis-meeting-budget-committee-2026-12-15T13:30:00",
-      "lims-minneapolis-meeting-bicycle-advisory-committee-2026-12-15T16:00:00",
-      "lims-minneapolis-meeting-public-health-advisory-committee-2026-12-15T17:00:00",
-      "lims-minneapolis-meeting-city-council-2026-12-15T18:05:00"
+      "lims-minneapolis-meeting-minneapolis-arts-commission-2026-12-16T17:30:00"
     ],
-    "changed": []
+    "changed": [
+      {
+        "id": "lims-minneapolis-meeting-bicycle-advisory-committee-2027-01-05T16:00:00",
+        "field": "agendaUrl",
+        "from": "https://lims.minneapolismn.gov/Agenda/BAC/",
+        "to": "https://lims.minneapolismn.gov/Agenda/BAC/16429"
+      },
+      {
+        "id": "lims-minneapolis-meeting-charter-commission-government-structure-work-group-2027-01-06T15:00:00",
+        "field": "agendaUrl",
+        "from": "https://lims.minneapolismn.gov/Agenda/charter-gs/",
+        "to": "https://lims.minneapolismn.gov/Agenda/charter-gs/16428"
+      },
+      {
+        "id": "lims-minneapolis-meeting-committee-of-the-whole-2027-01-12T13:30:00",
+        "field": "agendaUrl",
+        "from": "https://lims.minneapolismn.gov/Agenda/COW/",
+        "to": "https://lims.minneapolismn.gov/Agenda/COW/16427"
+      }
+    ]
   },
-  "previousGeneratedAt": "2026-12-29T19:46:13.434Z",
+  "previousGeneratedAt": "2026-12-30T19:14:14.182Z",
   "knownGaps": [
     "Consent-agenda flagging not implemented — LIMS has no field structurally equivalent to Legistar's EventItemConsent; every agenda item ships isConsent: false rather than a guess.",
     "1 same-day, same-body meeting collision(s) in this window — FileItemSearch's LegislativeHistory carries a date but no time, so a second same-day session for the same body can't be disambiguated; the earliest session for each colliding (body, date) pair was used."
